@@ -43,8 +43,11 @@ Para chamar o modelo, use o login do Claude Code (`claude auth login`, padrão) 
 python -m src.cli check corpus/scripts/s14_pedra_funda.rpy --mode structural
 python -m src.cli check corpus/scripts/s14_pedra_funda.rpy --mode few_shot
 python -m src.cli check corpus/scripts/s14_pedra_funda.rpy --mode direct
-python -m src.web        # interface local, permite colar um script
+python -m src.cli check meu_jogo.vnproj --mode direct
+python -m src.web        # interface local, permite abrir um arquivo ou colar um script
 ```
+
+Além de roteiros do Ren'Py, a ferramenta abre projetos `.vnproj` da [engine no-code do TCC](https://github.com/ariessa-velasques/prototipo-vn-engine). Cada cena vira um nó e cada opção, uma ligação. Quem está no palco sem falar ainda não é considerado. O modo `structural` roda sem IA e sem internet; os outros enviam o texto da história ao modelo. Os números acima são só dos roteiros Ren'Py: com projetos da engine foi feito apenas um teste de funcionamento.
 
 ## Reproduzir os números
 

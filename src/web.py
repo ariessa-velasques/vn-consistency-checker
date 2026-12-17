@@ -9,7 +9,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from .llm import LLM, ROOT, LLMError
-from .parser import ParseError
+from .parser import ParseError, parse
 from .pipeline import MODES, run
 
 MAX_BODY = 200_000
@@ -46,7 +46,8 @@ class Handler(SimpleHTTPRequestHandler):
             with tempfile.TemporaryDirectory() as tmp:
                 path = Path(tmp) / "colado.rpy"
                 path.write_text(req["source"], encoding="utf-8")
-                self._json(200, run(path, mode, LLM(self.model, self.effort, self.backend)))
+                res = run(path, mode, LLM(self.model, self.effort, self.backend))
+                self._json(200, res | {"names": parse(req["source"]).characters})
         except (ParseError, LLMError) as exc:
             self._json(400, {"error": str(exc)})
         except (KeyError, TypeError, json.JSONDecodeError):

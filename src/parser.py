@@ -6,6 +6,8 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .vnproj import to_rpy
+
 LABEL = re.compile(r"^label\s+(\w+)\s*:$")
 DEFINE = re.compile(r"^define\s+(\w+)\s*=\s*Character\(\s*[\"'](.+?)[\"'].*\)$")
 DEFAULT = re.compile(r"^default\s+(\w+)\s*=\s*(.+)$")
@@ -75,6 +77,11 @@ def names_in(expr: str) -> set[str]:
 
 
 def parse(source: str, name: str = "script") -> Script:
+    if source.lstrip("\ufeff \r\n\t").startswith("{"):  # projeto da engine, em JSON
+        try:
+            source = to_rpy(source.lstrip("\ufeff"))
+        except ValueError as exc:
+            raise ParseError(f"{name}: {exc}") from exc
     lines = []
     for no, raw in enumerate(source.lstrip("﻿").splitlines(), 1):
         text = _strip_comment(raw.replace("\t", "    "))
