@@ -35,7 +35,7 @@ const X={
  demo:(t,d)=>{const k=1-ease((t-d*.3)/1.2);return `<div class="jan" style="padding:0;width:1180px"><img src="{{demo}}" style="position:absolute;width:1180px;transform-origin:0 0;transform:translate(${-10*k}px,${-365-175*k}px) scale(${1+.5*k})"></div>`},
  barras:(t,d)=>barras([t-d*.45,t-d*.68,-1]),
  barras2:(t,d)=>barras([9,9,t-d*.5]),
- fim:()=>'<h1 style="font-size:72px;top:70px">Jogue, teste<br><span>e confira</span></h1><div class="jan" style="top:270px;height:176px;width:790px;font-size:26px;font-weight:700">ariessa-velasques.github.io/vn-consistency-checker<br><span style="font-size:23px;font-weight:500">Vozes sintéticas. As histórias do teste foram escritas por IA e ainda não passaram por revisão humana.</span></div>'};
+ fim:()=>'<h1 style="font-size:72px;top:70px">Jogue, teste<br><span>e confira</span></h1><div class="jan" style="top:270px;height:176px;width:790px;font-size:26px;font-weight:700">ariessa-velasques.github.io/vn-consistency-checker<br><span style="font-size:23px;font-weight:500">Vozes sintéticas: elevenlabs.io. As histórias do teste foram escritas por IA e ainda não passaram por revisão humana.</span></div>'};
 function barras(ts){return '<div class="jan">'+['Só o mapa','IA cena por cena, com o mapa','IA lendo a história inteira'].map((n,i)=>{const o=ease(ts[i]/.9);return `<div class="bar ${i===2?'k':''}" style="opacity:${o}">${n}<span><i style="width:${V[i]*18*o}px"></i>${Math.round(V[i]*o)}</span></div>`}).join('')+'<div style="font-size:26px">Erros encontrados, de 32</div></div>'}
 let ant=-1;
 function seek(n,t,d,g){ // n: fala; t e d: segundos na fala; g: segundos no vídeo

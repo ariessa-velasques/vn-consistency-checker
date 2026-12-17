@@ -1,10 +1,11 @@
 """Gera docs/video.mp4, as legendas e o pôster: python video/build.py
 
-Vozes: "Microsoft Maria" (Mio, Lia e narração) e "Microsoft Daniel" (Marco), do
-Windows, sem enviar texto a nenhum serviço. Imagens: video.html com os desenhos de
-docs/arte, fotografado quadro a quadro no Chrome com Playwright. Montagem: ffmpeg.
+Vozes: vozes/NN.mp3, um arquivo por fala, gerados no site do ElevenLabs (ver README).
+Quem mudar o texto de uma fala precisa gerar de novo o arquivo dela. Imagens:
+video.html com os desenhos de docs/arte, fotografado quadro a quadro no Chrome com
+Playwright. Montagem: ffmpeg.
 
---audio gera só as vozes; --amostra salva dois quadros por fala em .cache/video.
+--audio prepara só as vozes; --amostra salva dois quadros por fala em .cache/video.
 """
 import json
 import subprocess
@@ -15,7 +16,6 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 TMP, DOCS, FPS = ROOT / ".cache" / "video", ROOT / "docs", 20
-TEMPO = {"Microsoft Maria": 1.1, "Microsoft Daniel": 1.1}
 
 
 def fala(quem, texto, fundo, atores, sobre=""):
@@ -38,8 +38,6 @@ FALAS = [
     fala("Mio", "Só que essa IA também escreveu as histórias do teste. Falta revisar com pessoas e testar roteiros de verdade.", "sala", [["mio_seria", 640]]),
     fala("Mio", "Agora é a sua vez. Jogue a história de Marco no site e escolha o seu caminho!", "ponte_dia", [["mio_feliz", D]], "fim"),
 ]
-# como a voz deve ler o que a tela mostra abreviado ou em outra língua
-LEITURA = {"visual novels": "vísual nóvels", "Visual novel": "Vísual nóvel", " IA": " i á", "Mio": "Mío", "32": "trinta e dois", "18": "dezoito", "11": "onze", "28": "vinte e oito"}
 
 
 def sh(*cmd) -> str:
@@ -53,17 +51,11 @@ def stamp(t: float) -> str:
 def main() -> None:
     TMP.mkdir(parents=True, exist_ok=True)
     durs = []
-    for i, f in enumerate(FALAS):
-        texto, voz = f["texto"], "Microsoft Daniel" if f["quem"] == "Marco" else "Microsoft Maria"
-        for a, b in LEITURA.items():
-            texto = texto.replace(a, b)
-        (TMP / f"n{i}.txt").write_text(texto, encoding="utf-8")
-        sh("powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", ROOT / "video" / "voz.ps1",
-           "-Texto", TMP / f"n{i}.txt", "-Saida", TMP / f"n{i}.wav", "-Voz", voz)
-        # corta o silêncio das pontas, acelera um pouco e deixa uma pausa entre as falas
-        trim = "silenceremove=start_periods=1:start_threshold=-50dB"
-        sh("ffmpeg", "-v", "error", "-y", "-i", TMP / f"n{i}.wav", "-af",
-           f"{trim},areverse,{trim},areverse,atempo={TEMPO[voz]},loudnorm=I=-17:TP=-2,adelay=250,apad=pad_dur=0.55,aresample=48000", "-ac", "1", TMP / f"c{i}.wav")
+    for i in range(len(FALAS)):
+        # corta o silêncio das pontas e deixa uma pausa entre as falas
+        trim = "silenceremove=start_periods=1:start_threshold=-45dB"
+        sh("ffmpeg", "-v", "error", "-y", "-i", ROOT / "video" / "vozes" / f"{i:02d}.mp3", "-af",
+           f"{trim},areverse,{trim},areverse,loudnorm=I=-17:TP=-2,adelay=250,apad=pad_dur=0.55,aresample=48000", "-ac", "1", TMP / f"c{i}.wav")
         durs.append(float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", TMP / f"c{i}.wav")))
     print("duração:", round(sum(durs), 1), "s", [round(d, 1) for d in durs])
     if "--audio" in sys.argv:
