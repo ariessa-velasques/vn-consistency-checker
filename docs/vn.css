@@ -1,0 +1,21 @@
+/* Peças comuns ao site, à demonstração, aos slides e ao vídeo */
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap');
+:root{color-scheme:light;--ink:#22213f;--dim:#565676;--paper:#fffaf0;--sky:#dcf1fc;--navy:#293f78;--night:#1d2350;--red:#d3352c;--gold:#ffd257;--line:#cbd3e8;
+--s1:#2f6fd0;--s2:#e2702e;--s3:#14917f;--s4:#b98500}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 18px/1.6 'M PLUS Rounded 1c','Arial Rounded MT Bold',system-ui,sans-serif}
+[hidden]{display:none!important}
+:focus-visible{outline:4px solid #2f6fd0;outline-offset:2px}
+/* caixa de diálogo */
+.caixa{position:relative;background:rgba(29,35,80,.93);color:#fff;border:3px solid #fff;border-radius:16px;box-shadow:0 0 0 3px var(--navy);padding:30px 28px 18px;text-align:left}
+.caixa p{margin:0;max-width:none}
+.caixa.sem{padding-top:20px}
+.placa{position:absolute;left:20px;top:-21px;background:var(--red);color:#fff;border:3px solid #fff;border-radius:10px;padding:1px 18px;font-weight:800;line-height:1.6;box-shadow:0 0 0 3px var(--navy)}
+.placa.marco{background:#1c766c}.placa.lia{background:#b1501c}
+/* escolhas */
+.escolha{display:block;width:100%;font:inherit;font-weight:800;color:var(--navy);background:#fff;border:3px solid var(--navy);border-radius:12px;padding:12px 20px;cursor:pointer;text-align:center;text-decoration:none}
+.escolha:hover,.escolha:focus-visible{background:var(--gold)}
+/* janela clara */
+.janela{background:#fff;border:3px solid var(--navy);border-radius:14px;overflow:hidden}
+.janela>header{background:var(--navy);color:#fff;font-weight:800;padding:6px 16px}
+.janela>div{padding:16px}

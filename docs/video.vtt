@@ -1,58 +1,40 @@
 WEBVTT
 
-00:00.350 --> 00:02.758
-Você escreveu quarenta cenas.
+00:00.250 --> 00:07.112
+Mio: O morto voltou para o jantar! Oi, eu sou a Mio, e reviso roteiros de visual novels.
 
-00:02.758 --> 00:07.656
-Em uma delas, um personagem que morreu volta para o jantar.
+00:07.662 --> 00:14.061
+Mio: Visual novel é um jogo em que você lê uma história e, às vezes, escolhe o que acontece.
 
-00:07.656 --> 00:08.736
-Você notaria?
+00:14.611 --> 00:19.342
+Marco: A ponte é o caminho mais curto. E aí, vamos por ela?
 
-00:09.686 --> 00:16.505
-Em uma história com escolhas, cada decisão abre novos caminhos, e quem escreve acaba relendo tudo à mão.
+00:19.892 --> 00:27.233
+Quem escolhe a ponte vê Marco cair no rio. Horas depois, cobrem o corpo com um lençol.
 
-00:16.505 --> 00:23.848
-Ferramentas que só olham a estrutura não entendem que cobrir o rosto de alguém significa que essa pessoa morreu.
+00:27.783 --> 00:31.472
+Marco: Oba, peixe! Alguém me passa o sal?
 
-00:24.798 --> 00:29.137
-Este projeto testa se um modelo de linguagem percebe isso.
+00:32.022 --> 00:40.468
+Mio: Espera aí! Ele não tinha morrido? A mesma cena serve aos dois caminhos, e ninguém percebeu.
 
-00:29.137 --> 00:34.448
-Ele lê cada cena e anota quem está presente, quem morreu e quem viajou.
+00:41.018 --> 00:49.790
+Mio: Histórias grandes têm caminhos demais para reler à mão. E um programa comum não entende que o lençol significa morte.
 
-00:34.448 --> 00:39.310
-Depois, um algoritmo percorre os caminhos e procura contradições.
+00:50.340 --> 00:59.492
+Mio: A ideia foi juntar uma IA, que lê cada cena e anota os fatos, com um mapa, que segue os caminhos e procura contradições.
 
-00:40.260 --> 00:45.994
-Aqui, Valter morre no mirante e, logo depois, arrasta um banco na capela.
+01:00.041 --> 01:09.889
+Mio: Cada suspeita vira um aviso, com as frases e o caminho até o problema. Quem escreve decide se é erro ou se foi de propósito.
 
-00:45.994 --> 00:50.314
-O cartão mostra o caminho e os dois trechos do roteiro.
+01:10.439 --> 01:20.392
+Mio: O teste escondeu 32 erros em 18 histórias. Só o mapa achou 11. A IA com o mapa achou 28.
 
-00:50.314 --> 00:51.885
-Quem escreve decide:
+01:20.942 --> 01:29.251
+Mio: A surpresa: a mesma IA, lendo a história inteira de uma vez, achou todos. E custou bem menos.
 
-00:51.885 --> 00:54.791
-corrige, ou marca que foi proposital.
+01:29.801 --> 01:38.363
+Mio: Só que essa IA também escreveu as histórias do teste. Falta revisar com pessoas e testar roteiros de verdade.
 
-00:55.741 --> 00:59.835
-O teste usou dezoito roteiros com trinta e dois erros.
-
-00:59.835 --> 01:01.958
-Só a estrutura revelou onze.
-
-01:01.958 --> 01:05.218
-O grafo com o modelo chegou a vinte e oito.
-
-01:05.218 --> 01:09.691
-A surpresa foi o modelo lendo o roteiro inteiro de uma vez:
-
-01:09.691 --> 01:12.951
-achou os trinta e dois, e custou bem menos.
-
-01:13.901 --> 01:19.264
-Separar a história em cenas tirou do modelo o contexto que ele precisava.
-
-01:19.264 --> 01:28.740
-Agora falta levar a ferramenta ao editor do TCC, testar um modelo local e, principalmente, avaliar roteiros escritos por pessoas.
+01:38.913 --> 01:45.360
+Mio: Agora é a sua vez. Jogue a história de Marco no site e escolha o seu caminho!

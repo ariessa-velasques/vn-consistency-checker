@@ -3,71 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Revisão de roteiro</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<title>Ferramenta de revisão de roteiro</title>
+<link rel="stylesheet" href="vn.css">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#12292d;--dim:#51686c;--line:#d5e0e0;--soft:#eef5f4;--deep:#113c43;--hot:#e8503f;--blue:#257de0}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
-header{background:var(--deep);color:#fff;padding:18px max(4vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}
-header h1{font-size:26px;line-height:1.1;margin:0;font-weight:800}
-header a{color:#fff;margin-left:auto}
-.bar{display:flex;flex-wrap:wrap;gap:12px;padding:14px max(4vw,16px);border-bottom:1px solid var(--line);align-items:end}
-label{font-size:14px;font-weight:600;display:grid;gap:4px}
-select,button,textarea{font:inherit;font-size:16px;border:1px solid #9db3b4;border-radius:6px;background:#fff;color:var(--ink);min-height:44px;padding:8px 12px}
+header.topo{background:#28306f url(arte/ponte_tarde.svg) 50% 58%/cover;padding:26px max(16px,calc(50vw - 670px)) 22px}
+.topo>div{max-width:1340px;margin:auto;display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;align-items:end}
+.topo i{height:130px;border-radius:14px;border:3px solid #fff;background:#b5e6fb url(arte/mio_normal.svg) no-repeat 50% 4%/165%}
+.topo .caixa{font-weight:700;font-size:20px;line-height:1.45;margin-top:21px;min-height:102px}
+h1{font-size:30px;line-height:1.2;margin:0 0 4px;font-weight:900;color:#fff;-webkit-text-stroke:8px var(--night);paint-order:stroke;grid-column:1/-1}
+.bar{max-width:1372px;margin:auto;display:flex;flex-wrap:wrap;gap:14px;padding:18px 16px 4px;align-items:end}
+label{font-size:16px;font-weight:800;display:grid;gap:4px}
+select,button,textarea{font:inherit;font-size:17px;font-weight:700;border:3px solid var(--navy);border-radius:10px;background:#fff;color:var(--ink);min-height:48px;padding:8px 12px}
 select{max-width:100%}
-button{cursor:pointer;font-weight:600}
-button.go{background:var(--hot);border-color:var(--hot);color:#fff}
-:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;padding:20px max(4vw,16px) 40px}
-h2{font-size:20px;margin:0 0 10px}
-.graph{overflow:auto;background:var(--soft);border-radius:8px;max-height:640px}
+button{cursor:pointer}button:hover{background:var(--gold)}
+button.go{background:var(--red);color:#fff}
+.bar a{color:var(--navy);margin-left:auto;font-weight:700;padding:12px 0}
+main{max-width:1372px;margin:auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;padding:16px 16px 48px;align-items:start}
+h2{font-size:24px;font-weight:900;color:var(--navy);margin:0 0 10px}
+.graph{overflow:auto;background:var(--sky);border:3px solid var(--navy);border-radius:14px;max-height:640px}
 .graph svg{display:block;margin:auto}
-.node rect{fill:#fff;stroke:#9db3b4}
-.node.end rect{stroke:var(--deep);stroke-width:2.5}
-.node.bad rect{fill:#ffe9e5;stroke:var(--hot);stroke-width:2.5}
-.node.on rect{fill:var(--deep);stroke:var(--deep)}
-.node.on text{fill:#fff}
 .node{cursor:pointer}
-.node text{font:600 13px Figtree,sans-serif;fill:var(--ink);text-anchor:middle}
-.edge{fill:none;stroke:#9db3b4;stroke-width:1.5}
-.edge.on{stroke:var(--hot);stroke-width:3}
-.card{border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:12px;cursor:pointer;background:#fff}
-.card:hover,.card.on{border-color:var(--hot)}
-.card h3{margin:0 0 4px;font-size:16px}
+.node rect{fill:#fff;stroke:#8fa6cf;stroke-width:2}
+.node.end rect{stroke:var(--navy);stroke-width:3}
+.node.bad rect{fill:#ffe5e1;stroke:var(--red);stroke-width:3}
+.node.on rect{fill:var(--navy);stroke:var(--navy)}
+.node.on text{fill:#fff}
+.node text{font:800 14px 'M PLUS Rounded 1c',sans-serif;fill:var(--ink);text-anchor:middle}
+.edge{fill:none;stroke:#8fa6cf;stroke-width:2}
+.edge.on{stroke:var(--red);stroke-width:4}
+.leg{font-size:16px;margin:8px 0 24px;display:flex;flex-wrap:wrap;gap:4px 18px}
+.leg i{display:inline-block;width:20px;height:14px;border:3px solid var(--navy);border-radius:4px;margin-right:6px}
+.card{border:3px solid #8fa6cf;border-radius:14px;margin-bottom:16px;cursor:pointer;background:#fff;overflow:hidden}
+.card>h3{margin:0;font-size:18px;font-weight:800;background:#e4eaf7;color:var(--navy);padding:8px 16px}
+.card.on{border-color:var(--red)}.card.on>h3{background:var(--red);color:#fff}
+.card>div{padding:12px 16px 14px}
 .card p{margin:0 0 8px}
-.card blockquote{margin:0 0 6px;padding:6px 10px;background:var(--soft);border-radius:4px;font-size:15px}
-.card .path{font-size:14px;color:var(--dim);overflow-wrap:anywhere}
-.card.off{opacity:.6}
-.card button{margin-top:8px}
-#count{margin:0 0 12px;color:var(--dim)}
-pre{overflow:auto;background:#0f2b30;color:#e7f3f2;border-radius:8px;padding:14px;font:14px/1.55 'JetBrains Mono',monospace;max-height:420px;margin:0}
-pre span{display:block;white-space:pre-wrap}
-pre .hit{background:#7a2c23}
+.card blockquote{margin:0 0 6px;padding:6px 12px;background:var(--paper);border-radius:6px;font-size:17px}
+.card .path{font-size:16px;color:var(--dim);overflow-wrap:anywhere}
+.card.off{opacity:.65}
+.card button{margin-top:10px}
+#count{margin:0 0 12px;font-weight:700}
+.falas{background:#28306f url(arte/ponte_tarde.svg) 40% 100%/cover;border:3px solid var(--navy);border-radius:14px;padding:16px;display:grid;gap:16px}
+.falas .caixa{font-size:17px;padding:14px 18px}.falas .caixa.com{padding-top:26px;margin-top:16px}
+.falas .placa{font-size:16px}
+.falas .caixa.hit{border-color:var(--gold);background:#5a1f2b}
+.falas .op{background:#fff;color:var(--navy);border:3px solid var(--navy);border-radius:10px;font-weight:800;padding:8px 14px;text-align:center;font-size:17px}
+.falas .op small{display:block;font-size:15px;font-weight:700;color:var(--dim)}
+.falas .nota{background:#fff;color:var(--ink);border-radius:8px;padding:6px 14px;font-size:16px;font-weight:700}
+#cru{margin-top:12px}
+#src{font:15px/1.5 'JetBrains Mono',monospace;width:100%;min-height:220px}
+#text{overflow:auto;background:#14183a;color:#eef1ff;border-radius:10px;padding:14px;font:15px/1.55 'JetBrains Mono',monospace;max-height:420px;margin:10px 0 0}
+#text span{display:block;white-space:pre-wrap}#text .hit{background:#7a2c23}
 #paste{grid-column:1/-1}
-#paste textarea{width:100%;min-height:220px;font:14px/1.5 'JetBrains Mono',monospace}
-#msg{color:var(--hot);font-weight:600}
-[hidden]{display:none!important}
-@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}header a{margin-left:0}}
+#msg{color:var(--red);font-weight:800}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.topo>div{grid-template-columns:84px minmax(0,1fr);gap:12px}.topo i{height:96px}.topo .caixa{font-size:17px;padding:26px 16px 14px}.bar label{width:100%}.bar a{margin:0}}
 </style>
 </head>
 <body>
-<header><h1>Revisão de roteiro</h1><span id="sub"></span><a href="index.html">Sobre o projeto</a></header>
+<header class="topo"><div><h1>Ferramenta de revisão</h1><i></i><div class="caixa"><div class="placa">Mio</div><p id="dica" role="status"></p></div></div></header>
 <div class="bar">
   <label>História<select id="script"></select></label>
-  <label>Verificador<select id="mode"></select></label>
-  <button id="toggle" hidden>Colar meu script</button>
+  <label>Quem confere<select id="mode"></select></label>
+  <button id="toggle" hidden>Colar meu roteiro</button>
+  <a href="index.html">Voltar ao site</a>
 </div>
 <main>
   <section id="paste" hidden>
-    <label for="src">Seu script Ren'Py</label>
+    <label for="src">Seu roteiro no formato do Ren'Py</label>
     <textarea id="src" spellcheck="false"></textarea>
-    <button class="go" id="send">Verificar</button> <span id="msg" role="status"></span>
+    <button class="go" id="send">Conferir</button> <span id="msg" role="status"></span>
   </section>
-  <section><h2>Caminhos da história</h2><div class="graph" id="graph"></div>
-    <h2 style="margin-top:20px">Texto da passagem <span id="where"></span></h2><pre id="text" tabindex="0"></pre></section>
-  <section><h2>Pontos para revisar</h2><p id="count"></p><div id="cards"></div></section>
+  <section><h2>Avisos</h2><p id="count"></p><div id="cards"></div></section>
+  <section><h2>Mapa da história</h2><div class="graph" id="graph"></div>
+    <div class="leg"><span><i style="background:#fff"></i>Cena (borda escura: final)</span><span><i style="background:#ffe5e1;border-color:var(--red)"></i>Tem aviso</span><span><i style="background:var(--navy)"></i>Cena aberta</span><span><i style="background:var(--red);border-color:var(--red);height:5px;vertical-align:middle"></i>Caminho até o problema</span></div>
+    <h2 style="margin-top:28px">Cena <span id="where"></span></h2><div class="falas" id="falas"></div>
+    <button id="cru" aria-expanded="false">Ver como está no arquivo</button><pre id="text" tabindex="0" hidden></pre></section>
 </main>
 <script src="data.js"></script>
 <script>
@@ -78,6 +88,7 @@ const el=(t,p={},...k)=>{const e=document.createElement(t);Object.assign(e,p);e.
 const sv=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.append(e);return e};
 let store={};try{store=JSON.parse(localStorage.getItem('proposital')||'{}')}catch{}
 let cur,run,active=null,node;
+const nome=n=>n==='start'?'início':n.replaceAll('_',' ');
 
 for(const s of DATA.scripts)$('script').append(el('option',{value:s.id,textContent:s.title}));
 for(const m in DATA.modes)$('mode').append(el('option',{value:m,textContent:DATA.modes[m]}));
@@ -95,10 +106,10 @@ function draw(){
   const g=cur.graph,rows=layout(g),W=150,H=38,GX=18,GY=52,wide=Math.max(...rows.map(r=>r.length));
   const w=Math.max(wide*(W+GX)+40,320),h=rows.length*(H+GY)+10,pos={};
   rows.forEach((r,y)=>r.forEach((n,x)=>pos[n]={x:w/2+(x-(r.length-1)/2)*(W+GX),y:20+y*(H+GY)+H/2,d:y}));
-  const s=sv('svg',{width:w,height:h,viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':'Grafo de passagens'});
+  const s=sv('svg',{width:w,height:h,viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':'Mapa das cenas'});
   const path=active?.path||[],on=new Set(path.slice(1).map((n,i)=>path[i]+'>'+n));
   const df=sv('defs',{},s);
-  for(const [id,c] of [['a','#9db3b4'],['b','#e8503f']]){const m=sv('marker',{id,viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:7,markerHeight:7,orient:'auto',markerUnits:'userSpaceOnUse'},df);sv('path',{d:'M0 0 8 4 0 8z',fill:c},m)}
+  for(const [id,c] of [['a','#8fa6cf'],['b','#d3352c']]){const m=sv('marker',{id,viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:7,markerHeight:7,orient:'auto',markerUnits:'userSpaceOnUse'},df);sv('path',{d:'M0 0 8 4 0 8z',fill:c},m)}
   const seen=new Set();
   for(const e of [...g.edges].sort((a,b)=>on.has(a.from+'>'+a.to)-on.has(b.from+'>'+b.to))){
     const a=pos[e.from],b=pos[e.to],k=e.from+'>'+e.to;if(!b||seen.has(k))continue;seen.add(k);
@@ -113,48 +124,69 @@ function draw(){
   for(const n in pos){
     const p=pos[n],t=sv('g',{class:'node'+(g.nodes[n].is_ending?' end':'')+(bad.has(n)?' bad':'')+(n===node?' on':''),tabindex:0,role:'button'},s);
     sv('rect',{x:p.x-W/2,y:p.y-H/2,width:W,height:H,rx:6},t);
-    sv('text',{x:p.x,y:p.y+4.5},t).textContent=n.length>19?n.slice(0,18)+'…':n;
-    sv('title',{},t).textContent=n+(g.nodes[n].is_ending?' (final)':'');
+    sv('text',{x:p.x,y:p.y+4.5},t).textContent=nome(n).length>17?nome(n).slice(0,16)+'…':nome(n);
+    sv('title',{},t).textContent=nome(n)+(g.nodes[n].is_ending?' (final)':'');
     t.onclick=()=>{node=n;active=null;render()};t.onkeydown=e=>{if(e.key==='Enter')t.onclick()};
   }
   $('graph').replaceChildren(s);
 }
 const key=a=>cur.id+'|'+a.id, off=a=>!!store[key(a)];
 function text(){
-  $('where').textContent=node?`“${node}”`:'';
-  const ev=(active?.evidence||[]).map(x=>x.toLowerCase());
+  $('where').textContent=node?`“${nome(node)}”`:'';
+  const ev=(active?.evidence||[]).map(x=>x.toLowerCase()),hit=l=>ev.some(x=>x&&l.toLowerCase().includes(x));
   const lines=(cur.graph.nodes[node]?.text||'').split('\n');
-  $('text').replaceChildren(...lines.map(l=>el('span',{textContent:l||' ',className:ev.some(x=>x&&l.toLowerCase().includes(x))?'hit':''})));
+  $('text').replaceChildren(...lines.map(l=>el('span',{textContent:l||' ',className:hit(l)?'hit':''})));
+  // a mesma cena, como apareceria no jogo
+  const out=[];
+  for(const l of lines){
+    const t=l.trim();let m;
+    if(!t||t==='menu:'||t==='return'||t==='pass')continue;
+    if(m=t.match(/^(\w+)?\s*"(.*)"$/)){const q=m[1]&&(cur.names?.[m[1]]||m[1]);out.push(el('div',{className:'caixa'+(q?' com':'')+(hit(l)?' hit':'')},...(q?[el('div',{className:'placa',textContent:q})]:[]),el('p',{textContent:m[2].replaceAll('\\"','"')})))}
+    else if(m=t.match(/^"(.*)"(?:\s+if\s+(.*))?:$/))out.push(el('div',{className:'op'},m[1],...(m[2]?[el('small',{textContent:'só aparece se: '+m[2]})]:[])));
+    else if(m=t.match(/^jump\s+(\w+)/)){const u=out.at(-1);if(u?.className==='op')u.append(el('small',{textContent:'leva para: '+nome(m[1])}));else out.push(el('div',{className:'nota',textContent:'A história segue para: '+nome(m[1])}))}
+    else if(m=t.match(/^(?:\$|default)\s*(\w+)\s*=\s*(.+)/))out.push(el('div',{className:'nota',textContent:`O jogo anota: ${nome(m[1])} = ${({True:'sim',False:'não'})[m[2]]||m[2]}`}));
+    else if(m=t.match(/^(?:el)?if\s+(.+):$/))out.push(el('div',{className:'nota',textContent:'Se '+nome(m[1])+':'}));
+    else if(t==='else:')out.push(el('div',{className:'nota',textContent:'Caso contrário:'}));
+    else out.push(el('div',{className:'nota',textContent:t}));
+  }
+  $('falas').replaceChildren(...out);
+}
+function dica(){
+  const a=active;
+  $('dica').textContent=!run.alerts.length?'Nenhum aviso aqui. Pode ser que a história esteja certa, ou que este jeito de conferir não tenha percebido o erro. Troque em “Quem confere” e compare.'
+    :a?`${DATA.categories[a.category][1]} Aqui, olhe a cena “${nome(a.node)}”. É erro ou foi proposital? Quem decide é você.`
+    :'Clique em um aviso para ver o caminho que leva até o problema.';
 }
 function cards(){
   const a=run.alerts,left=a.filter(x=>!off(x)).length;
-  $('count').textContent=a.length?`${left} em aberto, ${a.length-left} marcado(s) como proposital.`:'Nenhuma inconsistência encontrada por este verificador.';
+  $('count').textContent=a.length?`${left} para revisar, ${a.length-left} marcado${a.length-left===1?'':'s'} como proposital.`:'Nada encontrado por este jeito de conferir.';
   $('cards').replaceChildren(...a.map(x=>{
     const c=el('article',{className:'card'+(off(x)?' off':'')+(active===x?' on':'')},
-      el('h3',{textContent:DATA.categories[x.category]}),el('p',{textContent:x.message}),
+      el('h3',{textContent:DATA.categories[x.category][0]}),el('div',{},el('p',{textContent:x.message.replace(/\bflag\b/g,'informação')}),
       ...x.evidence.map(e=>el('blockquote',{textContent:'“'+e+'”'})),
-      el('div',{className:'path',textContent:x.path.length?'Caminho: '+x.path.join(' → '):''}));
+      ...(x.path.length?[el('div',{className:'path',textContent:'Caminho: '+x.path.map(nome).join(' → ')})]:[])));
     const b=el('button',{textContent:off(x)?'Reabrir':'Foi proposital'});
     b.onclick=e=>{e.stopPropagation();off(x)?delete store[key(x)]:store[key(x)]=1;try{localStorage.setItem('proposital',JSON.stringify(store))}catch{}render()};
-    c.append(b);c.onclick=()=>{active=x;node=cur.graph.nodes[x.node]?x.node:node;render()};return c}));
+    c.lastChild.append(b);c.onclick=()=>{active=x;node=cur.graph.nodes[x.node]?x.node:node;render()};return c}));
 }
-function render(){draw();cards();text()}
+function render(){draw();cards();text();dica()}
 function pick(){
   cur=DATA.scripts.find(s=>s.id===$('script').value);if(!cur)return;
   run=cur.runs[$('mode').value]||{alerts:[]};
-  $('sub').textContent=cur.genre||'';active=run.alerts.findLast(a=>a.path.length>1)||run.alerts[0]||null;node=active?.node||cur.graph.start;render();
+  active=run.alerts.find(a=>a.path.length>1)||run.alerts[0]||null;node=active?.node||cur.graph.start;render();
 }
 $('script').onchange=$('mode').onchange=()=>{$('paste').hidden=true;pick()};
 pick();
 // a verificação de scripts colados só existe no servidor local (python -m src.web)
 if(['localhost','127.0.0.1'].includes(location.hostname))fetch('/api/ping').then(r=>{if(r.ok)$('toggle').hidden=false}).catch(()=>{});
+$('cru').onclick=()=>{const t=$('text');t.hidden=!t.hidden;$('cru').setAttribute('aria-expanded',!t.hidden);$('cru').textContent=t.hidden?'Ver como está no arquivo':'Esconder o arquivo'};
 $('toggle').onclick=()=>{$('paste').hidden=!$('paste').hidden;$('src').focus()};
 $('send').onclick=async()=>{
-  $('msg').textContent='Lendo as passagens…';$('send').disabled=true;
+  $('msg').textContent='Lendo as cenas…';$('send').disabled=true;
   try{
     const r=await fetch('/api/check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source:$('src').value,mode:$('mode').value})});
     const j=await r.json();if(!r.ok)throw Error(j.error);
-    cur={id:'colado',title:'Meu script',graph:j.graph,runs:{}};run=j;active=j.alerts[0]||null;node=active?.node||j.graph.start;$('sub').textContent='script colado';$('msg').textContent='';render();
+    cur={id:'colado',title:'Meu roteiro',names:Object.fromEntries([...$('src').value.matchAll(/define (\w+) = Character\(\s*["'](.+?)["']/g)].map(m=>[m[1],m[2]])),graph:j.graph,runs:{}};run=j;active=j.alerts[0]||null;node=active?.node||j.graph.start;$('msg').textContent='';render();
   }catch(e){$('msg').textContent=e.message}
   $('send').disabled=false;
 };

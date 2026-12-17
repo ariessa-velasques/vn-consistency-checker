@@ -1,8 +1,12 @@
-# Verificador de consistência narrativa para visual novels
+# O morto voltou para o jantar
 
-Lê roteiros ramificados em um subconjunto do Ren'Py e aponta contradições: personagem morto que reaparece, viagem sem volta, objeto que nunca foi obtido, beco sem saída. A ferramenta só avisa; não reescreve.
+![Mio, a revisora de roteiros, apresenta o projeto](docs/poster.jpg)
 
-**[Site](https://ariessa-velasques.github.io/vn-consistency-checker/)** · **[Demonstração](https://ariessa-velasques.github.io/vn-consistency-checker/demo.html)** · **[Slides](https://ariessa-velasques.github.io/vn-consistency-checker/slides.pdf)**
+**Visual novel** é um jogo em que se lê uma história com imagens e falas e, às vezes, se escolhe o que acontece. Cada escolha cria outro caminho, e fica fácil deixar passar uma contradição: alguém morre na ponte e, três cenas depois, pede o sal no jantar.
+
+Este projeto é um verificador de consistência narrativa. Ele lê roteiros escritos no formato do Ren'Py (programa gratuito para criar visual novels) e aponta contradições: personagem morto que reaparece, viagem sem volta, objeto que nunca foi obtido, história que para no meio. A ferramenta só avisa; não reescreve.
+
+**[Site, com uma mini visual novel jogável](https://ariessa-velasques.github.io/vn-consistency-checker/)** · **[Demonstração](https://ariessa-velasques.github.io/vn-consistency-checker/demo.html)** · **[Slides](https://ariessa-velasques.github.io/vn-consistency-checker/slides.pdf)**
 
 Projeto de Ariessa para o Laboratório de Inteligência Artificial Aplicada 2026/2 (PPGES/Unipampa, Prof. Diego Kreutz).
 
@@ -16,6 +20,8 @@ Projeto de Ariessa para o Laboratório de Inteligência Artificial Aplicada 2026
 | Grafo + LLM zero-shot | 0,93 | 0,84 | 0,89 | 0,141 |
 | Grafo + LLM few-shot | 0,90 | 0,88 | 0,89 | 0,182 |
 | LLM direto, roteiro inteiro | 1,00 | 1,00 | 1,00 | 0,021 |
+
+“Baseline estrutural” olha só o mapa de cenas, sem IA. “Grafo + LLM” usa uma IA para ler cena por cena e o mapa para conferir os caminhos. “LLM direto” entrega a história inteira à IA. O F1 resume acertos e alarmes falsos em uma nota de 0 a 1.
 
 A hipótese era que o grafo com extração cena por cena seria melhor. Não foi: dar a história inteira ao modelo funcionou melhor e custou menos.
 
@@ -51,6 +57,8 @@ python -m src.agreement            # concordância entre as duas anotações
 python -m pytest
 ```
 
+Para gerar de novo as páginas e os slides: `python -m src.arte`, `python -m src.build_site` e `python -m src.build_slides`.
+
 Sem `--offline` e com o cache apagado, os modelos são consultados de novo e os números podem variar.
 
 ## Organização
@@ -65,4 +73,4 @@ Sem `--offline` e com o cache apagado, os modelos são consultados de novo e os 
 
 ## Uso de IA
 
-Código, corpus, site, slides e vídeo foram produzidos com Claude Code (`claude-opus-5-5`) a partir da especificação da autora. A segunda anotação do corpus usou um Claude Sonnet. Detalhes do vídeo em [`video/README.md`](video/README.md).
+Código, corpus, site, desenhos, slides e vídeo foram produzidos com Claude Code (`claude-opus-5-5`) a partir da especificação da autora. A segunda anotação do corpus usou um Claude Sonnet. Detalhes do vídeo em [`video/README.md`](video/README.md).

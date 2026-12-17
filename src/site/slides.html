@@ -1,39 +1,81 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slides do verificador</title>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slides: O morto voltou para o jantar</title>
+<link rel="stylesheet" href="vn.css">
 <style>
 @page{size:1280px 720px;margin:0}
-*{box-sizing:border-box}
-html,body{margin:0;background:#fff;color:#000;font:34px/1.35 Figtree,Arial,sans-serif}
-section{width:1280px;height:720px;padding:56px 72px;position:relative;overflow:hidden;break-after:page;background:#fff;display:flex;flex-direction:column}
-h1{font-size:60px;line-height:1.08;margin:0 0 24px;font-weight:800;text-wrap:balance}
-h2{font-size:48px;line-height:1.1;margin:0 0 28px;font-weight:800;text-wrap:balance}
-p{margin:0 0 18px}
-.n{position:absolute;right:36px;bottom:22px;font-size:32px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;flex:1;min-height:0}
-svg,img{max-width:100%;display:block}
-.path{display:flex;align-items:center;justify-content:space-between;flex:1}
-.box{width:500px;border:4px solid #113c43;border-radius:10px;padding:24px}
-.box b{display:block;margin-bottom:10px}.box.bad{border-color:#e8503f;background:#ffe9e5}
-.arr{font-size:70px}
-dl{display:grid;grid-template-columns:430px 1fr;gap:26px 36px;margin:0}dt{font-weight:800}dd{margin:0}
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:16px}.flow div{border-top:10px solid #00b894;padding-top:16px;font-size:32px}.flow b{font-size:36px;display:block;margin-bottom:8px}
-.bar{display:grid;grid-template-columns:440px 1fr;gap:24px;align-items:center;margin-bottom:24px}
-.bar i{display:flex;align-items:center;height:64px;border-radius:0 8px 8px 0;background:#9db3b4}.bar.k i{background:#e8503f}
-.bar span{display:flex;align-items:center;gap:18px;font-weight:800;font-size:44px}
-ul{margin:0;padding-left:36px}li{margin-bottom:20px}
-@media screen{body{background:#d5dddd}section{margin:0 auto 20px}.one section{display:none}.one section.on{display:flex;margin:0;transform-origin:0 0}.one{overflow:hidden;background:#fff}}
+html,body{margin:0;font-size:31px;line-height:1.35;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:1280px;height:720px;position:relative;overflow:hidden;break-after:page;background:#fff}
+section>.bg{position:absolute;inset:0;width:1280px;height:720px;object-fit:cover}
+section>.ator{position:absolute;height:690px;width:460px;right:-10px;top:120px}
+h1{position:absolute;left:60px;top:64px;margin:0;font-weight:900;font-size:98px;line-height:1.06;color:var(--red);paint-order:stroke;-webkit-text-stroke:16px #fff;filter:drop-shadow(0 5px 0 var(--navy))}
+h1 span{color:var(--navy)}
+h2{position:absolute;left:44px;right:44px;top:28px;margin:0;font-size:46px;line-height:1.15;font-weight:900;color:var(--navy);paint-order:stroke;-webkit-text-stroke:12px #fff}
+.p{position:absolute;left:44px;top:108px;width:850px;height:390px;background:#fffdf7;border:4px solid var(--navy);border-radius:18px;padding:22px 28px}
+.p.l{width:1192px}
+.p p{margin:0 0 14px}
+section>.caixa{position:absolute;left:44px;right:44px;bottom:26px;height:164px;padding:32px 30px 10px;font-weight:700;font-size:32px;line-height:1.35}
+.placa{font-size:26px}
+.n{position:absolute;right:62px;bottom:36px;color:#fff;font-size:24px;font-weight:800;z-index:2}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 26px;margin:0}dt{font-weight:900;color:var(--red)}dd{margin:0}
+.ops{position:absolute;left:60px;top:150px;width:560px;display:grid;gap:22px}
+.g{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:20px;font-size:28px}
+.g b{display:block;font-size:31px;font-weight:900;color:var(--red);margin-bottom:6px}
+.bar{display:grid;grid-template-columns:400px 1fr;gap:20px;align-items:center;margin-bottom:22px;font-weight:700}
+.bar span{display:flex;align-items:center;gap:16px;font-weight:900;font-size:46px}
+.bar i{height:56px;border-radius:0 8px 8px 0;background:#8fa6cf}.bar.k i{background:var(--red)}
+.par{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;height:100%}
+.par .q{border:4px solid var(--navy);border-radius:14px;padding:20px;height:270px;background:#fff}.par .q.x{border-color:var(--red);background:#ffe5e1}
+.par b{display:block;font-weight:900;margin-bottom:8px}.par .ar{font-size:50px;font-weight:900;text-align:center}
+ul{margin:0;padding-left:34px}li{margin-bottom:14px}
+@media screen{body{background:var(--night)}section{margin:0 auto 20px}.one section{display:none}.one section.on{display:block;margin:0;transform-origin:0 0}.one{overflow:hidden}}
 </style></head><body>
-<section><div class="two"><div><h1>O personagem morreu na ponte. Por que ele está no jantar?</h1><p>Verificador de consistência narrativa para visual novels</p><p><b>Ariessa</b><br>LIAA 2026/2, Unipampa</p></div>{{scene}}</div></section>
-<section><h2>Quem escreve não consegue reler todos os caminhos</h2><div class="path"><div class="box"><b>mirante</b>“Nádia tirou o casaco e cobriu o rosto dele.”</div><div class="arr">→</div><div class="box bad"><b>capela</b>“Valter arrastou o banco mais pesado contra a porta.”</div></div><p>Um programa que só vê a estrutura não percebe que Valter morreu.</p></section>
-<section><h2>Nos trabalhos que levantei, falta ler a prosa e só avisar</h2><dl><dt>Veloso e Prada, 2021</dt><dd>Métricas de caminho em Twine</dd><dt>Puchalski e Woźna-Szcześniak, 2026</dt><dd>Estado no nome das passagens; o LLM reescreve</dd><dt>Li et al., 2026</dt><dd>Contradições em histórias lineares</dd><dt>Este projeto</dt><dd>Estado da prosa livre, história ramificada, sem reescrever</dd></dl></section>
-<section><h2>A proposta: o LLM lê cada cena e o grafo confere os caminhos</h2><div class="flow"><div><b>Parser</b>Script vira grafo</div><div><b>Extrator</b>LLM anota vida, lugar, emoção e objetos</div><div><b>Verificador</b>Percorre os caminhos</div><div><b>Cartão</b>Trecho, caminho e “foi proposital”</div></div><p style="margin-top:56px">Todo fato precisa citar um trecho literal do roteiro.</p></section>
-<section><h2>O teste: 18 roteiros, 32 erros, 10 categorias</h2><dl><dt>Baseline estrutural</dt><dd>Só o grafo, sem LLM</dd><dt>LLM direto</dt><dd>Lê o roteiro inteiro, sem grafo</dd><dt>Grafo + LLM</dt><dd>Cena por cena, zero-shot e few-shot</dd><dt>Modelos</dt><dd>claude-opus-5-5 e claude-haiku-5-5, esforço low, plano pago</dd></dl><p style="margin-top:36px">Ajustes só em 3 roteiros separados.</p></section>
-<section><h2>Ler a história inteira venceu o grafo</h2><div style="flex:1"><div class="bar"><div>Só estrutura</div><span><i style="width:{{w0}}px"></i>{{v0}}</span></div><div class="bar"><div>Grafo + LLM few-shot</div><span><i style="width:{{w1}}px"></i>{{v1}}</span></div><div class="bar k"><div>LLM direto</div><span><i style="width:{{w2}}px"></i>{{v2}}</span></div><p>Erros encontrados, de 32. claude-opus-5-5.</p><p>O LLM direto custou US$ {{c2}} por roteiro; o grafo + LLM, US$ {{c1}}.</p></div></section>
-<section><h2>Separar em cenas tirou o contexto do modelo</h2><div class="path"><div class="box"><b>Na mesa</b>“Consegui o emprego em Lisboa.”</div><div class="arr">→</div><div class="box"><b>O extrator anotou</b>Rafael já partiu</div></div><p>As duas cenas seguintes viraram alarmes falsos.</p></section>
-<section><h2>Demonstração</h2><img src="demo.png" alt="Interface de revisão" style="height:450px;width:auto;align-self:flex-start;border:2px solid #9db3b4"><p style="margin-top:20px">{{demo_url}}</p></section>
-<section><h2>O 100% pede cautela</h2><ul><li>O corpus foi escrito pelo mesmo modelo avaliado.</li><li>Um segundo modelo validou o gabarito às cegas. Falta a revisão humana.</li><li>São roteiros curtos. Reunidos em um arquivo de 173 passagens, o F1 médio foi {{scale}}.</li></ul></section>
-<section><h2>O que fica e o que vem</h2><ul><li><b>Contribuição:</b> corpus anotado, quatro sistemas comparados, ferramenta que só avisa.</li><li><b>Achado:</b> dar a história inteira ao modelo vale mais que cruzar fatos isolados.</li><li><b>Próximo:</b> botão no editor do TCC, modelo local e roteiros de pessoas.</li></ul><p style="margin-top:auto">{{site_url}}</p></section>
+<section><img class="bg" src="arte/ponte_dia.svg" alt=""><img class="ator" src="arte/mio_feliz.svg" alt="Mio, a revisora" style="top:60px;right:20px"><h1>O morto voltou<br><span>para o jantar</span></h1>
+<div class="p" style="top:312px;width:720px;height:150px;font-weight:700">Um programa que encontra contradições em histórias com escolhas</div>
+<div class="caixa"><div class="placa">Ariessa</div>Laboratório de Inteligência Artificial Aplicada 2026/2<br>PPGES, Unipampa</div></section>
+
+<section><img class="bg" src="arte/ponte_tarde.svg" alt=""><img class="ator" src="arte/lia_normal.svg" alt="" style="right:290px"><img class="ator" src="arte/marco_feliz.svg" alt="" style="right:-20px">
+<div class="ops"><div class="escolha">Atravessar a ponte</div><div class="escolha">Dar a volta pela rua</div></div>
+<h2>Visual novel: você lê e escolhe o caminho</h2>
+<div class="caixa"><div class="placa marco">Marco</div>A ponte é o caminho mais curto. E aí, vamos por ela?</div></section>
+
+<section><img class="bg" src="arte/jantar.svg" alt=""><img class="ator" src="arte/mio_surpresa.svg" alt="" style="right:700px"><img class="ator" src="arte/marco_fantasma.svg" alt="" style="right:120px">
+<h2>O mesmo jantar, mas na ponte Marco morreu</h2>
+<div class="caixa"><div class="placa">Mio</div>O texto só dizia: “cobriram o corpo com um lençol”. Você entende que ele morreu. Um programa comum, não.</div></section>
+
+<section><img class="bg" src="arte/sala.svg" alt=""><img class="ator" src="arte/mio_normal.svg" alt="">
+<h2>O que já existia</h2>
+<div class="p"><dl><dt>Veloso e Prada<br>2021</dt><dd>Medem os caminhos, sem ler o texto</dd><dt>Puchalski e Woźna-<br>Szcześniak, 2026</dt><dd>Acham o problema, mas a IA reescreve a história</dd><dt>Li et al., 2026</dt><dd>Histórias sem escolhas</dd></dl></div>
+<div class="caixa"><div class="placa">Mio</div>Aqui, a ferramenta lê o texto, segue as escolhas e só avisa. Quem escreve decide.</div></section>
+
+<section><img class="bg" src="arte/sala.svg" alt="">
+<h2>A aposta: a IA lê, e o mapa confere</h2>
+<div class="p l"><div class="g"><div><b>1. Mapa</b>Descobrir quais cenas levam a quais</div><div><b>2. Leitura</b>A IA anota quem morreu, viajou, sente ou carrega algo</div><div><b>3. Conferência</b>Um algoritmo segue cada caminho e compara</div><div><b>4. Aviso</b>Cartão com a frase e o caminho até o erro</div></div><p style="margin-top:34px;font-weight:700">Cada anotação precisa citar uma frase do texto.</p></div>
+<div class="caixa"><div class="placa">Mio</div>A IA não decide o que é erro. Ela só anota o que leu, e o mapa faz a comparação.</div></section>
+
+<section><img class="bg" src="arte/sala.svg" alt=""><img class="ator" src="arte/mio_seria.svg" alt="">
+<h2>O teste: 18 histórias, 32 erros escondidos</h2>
+<div class="p"><p style="font-weight:900">Três jeitos de conferir:</p><ul><li>Só o mapa, sem IA</li><li>IA cena por cena, com o mapa</li><li>IA lendo a história inteira, sem o mapa</li></ul><p style="font-size:26px;margin-top:18px">claude-opus-5-5 e claude-haiku-5-5, esforço low. Ajustes feitos em 3 histórias separadas.</p></div>
+<div class="caixa"><div class="placa">Mio</div>É uma prova com gabarito. Tem até pegadinha, como uma morte fingida.</div></section>
+
+<section><img class="bg" src="arte/sala.svg" alt="">
+<h2>Reviravolta: ler a história inteira venceu</h2>
+<div class="p l"><div class="bar"><div>Só o mapa</div><span><i style="width:{{w0}}px"></i>{{v0}}</span></div><div class="bar"><div>IA cena por cena + mapa</div><span><i style="width:{{w1}}px"></i>{{v1}}</span></div><div class="bar k"><div>IA lendo tudo</div><span><i style="width:{{w2}}px"></i>{{v2}}</span></div><p>Erros encontrados, de 32. Custo por história com IA: US$ {{c1}} cena por cena e US$ {{c2}} lendo tudo.</p></div>
+<div class="caixa"><div class="placa">Mio</div>A aposta do projeto ficou em segundo lugar. O jeito mais simples achou todos, e mais barato.</div></section>
+
+<section><img class="bg" src="arte/sala.svg" alt=""><img class="ator" src="arte/mio_surpresa.svg" alt="" style="right:-40px">
+<h2>Cena por cena, a IA perde o contexto</h2>
+<div class="p"><div class="par"><div class="q"><b>Rafael, à mesa</b>“Consegui o emprego em Lisboa.”</div><div class="ar">→</div><div class="q x"><b>A IA anotou</b>Rafael já viajou</div></div></div>
+<div class="caixa"><div class="placa">Mio</div>Ele só deu a notícia! As duas cenas seguintes, com ele em casa, viraram alarmes falsos.</div></section>
+
+<section><img class="bg" src="arte/ponte_dia.svg" alt="">
+<h2>Hora de testar a ferramenta</h2>
+<img src="demo.png" alt="Ferramenta de revisão com avisos à esquerda e mapa à direita" style="position:absolute;left:44px;top:108px;height:400px;border:4px solid var(--navy);border-radius:14px"><img class="ator" src="arte/mio_feliz.svg" alt="">
+<div class="caixa"><div class="placa">Mio</div>Clique em um aviso e veja o caminho até o erro.<br><span style="font-size:26px">{{demo_url}}</span></div></section>
+
+<section><img class="bg" src="arte/ponte_tarde.svg" alt=""><img class="ator" src="arte/mio_normal.svg" alt="">
+<h2>Cuidados e próximos capítulos</h2>
+<div class="p"><ul style="font-size:30px"><li><b>Cuidado:</b> a mesma IA escreveu as histórias e fez o teste. Falta revisão humana.</li><li><b>Histórias curtas:</b> 18 juntas em um arquivo, F1 médio de {{scale}}.</li><li><b>A seguir:</b> histórias de pessoas, IA sem internet e um botão no editor do TCC.</li></ul></div>
+<div class="caixa"><div class="placa">Mio</div>A lição até aqui: dê a história inteira para a IA ler. Obrigada!<br><span style="font-size:26px">{{site_url}}</span></div></section>
 <script>
 {
 const S=[...document.querySelectorAll('section')];S.forEach((s,i)=>{if(i){const n=document.createElement('div');n.className='n';n.textContent=i+1;s.append(n)}});

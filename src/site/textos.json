@@ -1,27 +1,43 @@
 {
  "example": ["s14_pedra_funda", "E6"],
  "cli_note": "2.1.323",
- "headline": "O LLM achou o que a estrutura não vê, mas o grafo não ajudou",
- "headline_text": "A hipótese era que extrair o estado cena por cena e cruzar tudo em um grafo seria melhor. Não foi. O mesmo modelo, lendo o roteiro inteiro de uma vez, encontrou todos os erros do corpus, sem alarme falso e por cerca de um oitavo do custo.",
  "bignums": [
-  ["11 de 32", "erros achados só pela estrutura, nenhum deles na prosa"],
-  ["28 de 32", "pelo pipeline grafo + LLM few-shot, com 3 alarmes falsos"],
-  ["32 de 32", "pelo LLM lendo o roteiro inteiro, sem alarme falso"]
+  ["11 de 32", "Computador olhando só o mapa da história, sem ler as falas"],
+  ["28 de 32", "IA lendo uma cena por vez, com o mapa conferindo os caminhos"],
+  ["32 de 32", "IA lendo a história inteira de uma vez"]
  ],
- "table_note": "Uma execução por sistema no conjunto de teste. O intervalo vem de reamostragem dos 18 roteiros. Custo estimado pela tabela de preços da API; as chamadas usaram um plano de assinatura. Os segundos somam chamadas feitas em sequência. Os exemplos few-shot quase não mudaram o resultado (F1 0,89 nos dois casos). As linhas “LLM direto” também procuram os erros estruturais.",
- "scale_text": "Teste exploratório, feito depois do principal. As mesmas histórias foram reunidas em arquivos cada vez maiores e lidas pelo LLM direto, três vezes em cada tamanho. A vantagem se manteve com o Opus; o Haiku oscilou mais. São histórias independentes no mesmo arquivo, então isto mede volume de texto, não enredos longos e entrelaçados.",
+ "categories": {
+  "E1": ["Final impossível", "Existe um final escrito, mas nenhuma escolha leva até ele."],
+  "E2": ["História que para no meio", "O caminho acaba de repente, sem chegar a um final."],
+  "E3": ["Volta sem saída", "As mesmas cenas se repetem para sempre."],
+  "E4": ["Detalhe anotado e esquecido", "O jogo guarda uma informação, como “ouviu o assobio”, e nunca a usa."],
+  "E5": ["Detalhe cobrado sem ter sido anotado", "O jogo consulta uma informação que nunca guardou."],
+  "E6": ["Morto que reaparece", "O personagem morreu e, mais adiante, age normalmente."],
+  "E7": ["Viajou e nunca voltou", "O personagem foi embora e aparece sem que a volta seja contada."],
+  "E8": ["Emoção que some", "Uma briga séria em uma cena é ignorada na cena seguinte."],
+  "E9": ["Caminhos que não combinam", "Dois caminhos se juntam em uma cena que só faz sentido para um deles."],
+  "E10": ["Objeto que surge do nada", "Alguém usa uma chave que nunca encontrou."]
+ },
+ "modes": {
+  "structural": "Só o mapa, sem IA",
+  "direct": "IA lendo a história inteira",
+  "zero_shot": "IA cena por cena, sem exemplos",
+  "few_shot": "IA cena por cena, com exemplos"
+ },
+ "table_note": "Uma execução por sistema. O intervalo do F1 vem de reamostragem dos 18 roteiros. O custo é estimado pela tabela de preços da API; as chamadas usaram um plano de assinatura. Os segundos somam chamadas feitas em sequência. A IA lendo a história inteira também procurou os erros de mapa.",
+ "scale_text": "Teste extra, feito depois do principal. As mesmas histórias foram reunidas em arquivos cada vez maiores e lidas de uma vez, três vezes em cada tamanho. O Opus manteve o acerto; o Haiku oscilou mais. Como são histórias separadas no mesmo arquivo, isso mede volume de texto, e não um enredo longo e entrelaçado.",
  "why": [
-  ["Falta de contexto", "Em “Domingo em casa”, Rafael anuncia um emprego em Lisboa. Lendo só aquela cena, o extrator registrou a partida ali, e as duas cenas seguintes viraram alarmes falsos."],
-  ["Erro que se propaga", "Na festa, meses depois, Rafael acende as velas. O extrator entendeu isso como retorno, e o verificador, que confia nos fatos, deixou o erro passar."],
-  ["O que o grafo ainda oferece", "Os erros estruturais são achados de graça, sem LLM e sempre do mesmo jeito. E cada cartão traz o caminho que leva ao problema, que o LLM direto não devolve."]
+  ["Faltou contexto", "Em “Domingo em casa”, Rafael conta que conseguiu um emprego em Lisboa. Lendo só aquela cena, a IA anotou que ele já tinha viajado. As duas cenas seguintes viraram alarmes falsos."],
+  ["Um engano puxou outro", "Meses depois, Rafael aparece na festa acendendo velas. A IA supôs que ele tinha voltado, e o erro de verdade passou sem aviso."],
+  ["O mapa ainda ajuda", "Ele acha os erros de caminho de graça, sem IA e sempre do mesmo jeito. E mostra quais escolhas levam ao problema."]
  ],
  "limits": [
-  ["O corpus pode favorecer o modelo", "Os roteiros e o gabarito foram escritos por IA, com o mesmo modelo Opus que depois foi avaliado. Um modelo pode reconhecer com facilidade erros que ele mesmo escreveria. O 100% deve ser lido com essa ressalva."],
-  ["Gabarito sem revisão humana", "Um segundo modelo (Claude Sonnet) anotou tudo às cegas e encontrou os 32 erros, mais 2 que estavam errados (F1 de 0,97 entre as anotações). São modelos da mesma família, então isso não substitui uma pessoa."],
-  ["Corpus pequeno e sintético", "São 18 roteiros de até 11 passagens, com 4 ou 5 exemplos por tipo de erro de estado. Uma visual novel comercial tem centenas de cenas e prosa menos previsível."],
-  ["Regra ambígua em E8", "Em três roteiros, a quebra emocional só ocorre em um dos ramos. As diretrizes não tratam desse caso; as duas anotações o contaram como erro."],
-  ["Um só fornecedor", "Os dois modelos testados são da Anthropic e rodam na nuvem. Não dá para concluir nada sobre modelos abertos ou locais."],
-  ["Comparação desigual", "O LLM direto recebeu as definições das categorias. O extrator não, porque seu papel é registrar fatos. Parte da diferença pode vir daí."]
+  ["A prova pode ter sido fácil demais", "As histórias e as respostas certas foram escritas pela mesma IA que depois fez o teste. Ela pode reconhecer com facilidade erros que ela mesma escreveria."],
+  ["Nenhuma pessoa revisou as respostas", "Outra IA (Claude Sonnet) procurou os erros sem ver as respostas. Achou os mesmos 32 e mais 2 que estavam errados. Isso ajuda, mas não substitui uma pessoa."],
+  ["As histórias são curtas", "São 18 roteiros de até 11 cenas. Uma visual novel comercial tem centenas de cenas e um texto menos previsível."],
+  ["Uma regra ficou em aberto", "Em três histórias, a emoção que some só acontece em um dos caminhos. As regras não previam isso, e as duas anotações contaram como erro."],
+  ["Só uma empresa", "As duas IAs testadas são da Anthropic e funcionam pela internet. Nada se conclui sobre outras, nem sobre as que rodam no próprio computador."],
+  ["A comparação foi desigual", "A IA que leu tudo recebeu a lista de erros a procurar. A que leu cena por cena só anotava fatos. Parte da diferença pode vir daí."]
  ],
- "review_status": "Tabelas e gráficos são gerados a partir dos arquivos de resultados. A revisão humana do corpus pela autora ainda não foi feita."
+ "review_status": "Tabelas e gráficos são gerados a partir dos arquivos de resultados. A revisão humana das histórias pela autora ainda não foi feita."
 }
