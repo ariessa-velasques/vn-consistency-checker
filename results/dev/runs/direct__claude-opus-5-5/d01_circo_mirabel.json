@@ -1,0 +1,198 @@
+{
+ "script": "d01_circo_mirabel.rpy",
+ "mode": "direct",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E10",
+   "node": "noite",
+   "message": "Pedrito usa o apito para acalmar Sultão, mas no caminho pela jaula ele nunca recebeu o apito de dona Mirabel.",
+   "subject": "apito",
+   "path": [],
+   "evidence": [
+    "Pedrito soprou o apito. O leão se sentou, ofendido."
+   ],
+   "dismissed": false,
+   "id": "4710421774"
+  },
+  {
+   "category": "E6",
+   "node": "estrada_nova",
+   "message": "Zilá morre no picadeiro e, um mês depois, aparece viva rasgando ingressos em Orlândia em todos os caminhos, sem explicação.",
+   "subject": "Zilá",
+   "path": [],
+   "evidence": [
+    "Zilá tinha morrido ali mesmo.",
+    "Na entrada, Zilá rasgava os ingressos e devolvia o canhoto às crianças, uma a uma."
+   ],
+   "dismissed": false,
+   "id": "3ac31031e1"
+  }
+ ],
+ "stats": {
+  "requests": 1,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 1,
+  "input_tokens": 3133,
+  "output_tokens": 281,
+  "cost_usd": 0.018152,
+  "latency_s": 7.45,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"O Circo Mirabel armou a lona no terreno baldio da cidade de Ipuã. Pedrito, o palhaço, pintava o rosto em frente ao espelho rachado.\"\nzi \"Hoje faço o salto triplo. Sem rede.\"\n\"Zilá era a trapezista, e ninguém discutia com ela.\"\nmenu:\n    \"Ajudar dona Mirabel na bilheteria\":\n        jump bilheteria\n    \"Limpar a jaula do leão\":\n        jump jaula",
+    "speakers": [
+     "Zilá"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "bilheteria": {
+    "text": "\"A fila dava a volta no quarteirão.\"\ndon \"Tome, guarde este apito. Era do meu avô domador. O leão só obedece a ele.\"\n\"Pedrito pendurou o apito no suspensório.\"\njump picadeiro",
+    "speakers": [
+     "Dona Mirabel"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 15
+   },
+   "jaula": {
+    "text": "\"O leão Sultão bocejou. Tinha quatro dentes e ótima reputação.\"\nped \"Você e eu, velho. Dois profissionais.\"\njump picadeiro",
+    "speakers": [
+     "Pedrito"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 21
+   },
+   "picadeiro": {
+    "text": "\"O tambor rufou. Zilá soltou a barra, girou uma, duas, três vezes, e a mão do parceiro fechou no vazio.\"\n\"O médico da plateia se levantou, se ajoelhou na serragem e balançou a cabeça. Zilá tinha morrido ali mesmo.\"\n\"Cancelaram o espetáculo e velaram a moça sob a lona.\"\nmenu:\n    \"Cuidar dos bichos durante a noite\":\n        jump noite\n    \"Assistir às fitas antigas com dona Mirabel\":\n        jump trailer",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 26
+   },
+   "noite": {
+    "text": "\"De madrugada, Sultão arrebentou o trinco e apareceu no meio do picadeiro.\"\n\"Pedrito soprou o apito. O leão se sentou, ofendido.\"\nped \"Bom menino. Agora volta.\"\njump estrada_nova",
+    "speakers": [
+     "Pedrito"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 36
+   },
+   "trailer": {
+    "text": "\"Na televisão do trailer, Zilá acenava para a câmera, com dezesseis anos e um maiô de lantejoulas.\"\nzi \"Olha, Mirabel! Estou voando!\"\n\"Dona Mirabel rebobinou a fita e assistiu de novo, três vezes.\"\njump estrada_nova",
+    "speakers": [
+     "Zilá"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 42
+   },
+   "estrada_nova": {
+    "text": "\"Um mês depois, o circo estreou em Orlândia. Ainda doía, mas a lona subiu.\"\n\"Na entrada, Zilá rasgava os ingressos e devolvia o canhoto às crianças, uma a uma.\"\ndon \"Casa cheia, Pedrito. Faça alguém rir.\"\nreturn",
+    "speakers": [
+     "Dona Mirabel"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 48
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "bilheteria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ajudar dona Mirabel na bilheteria",
+    "line": 11
+   },
+   {
+    "from": "start",
+    "to": "jaula",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Limpar a jaula do leão",
+    "line": 13
+   },
+   {
+    "from": "bilheteria",
+    "to": "picadeiro",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 19
+   },
+   {
+    "from": "jaula",
+    "to": "picadeiro",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 24
+   },
+   {
+    "from": "picadeiro",
+    "to": "noite",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Cuidar dos bichos durante a noite",
+    "line": 32
+   },
+   {
+    "from": "picadeiro",
+    "to": "trailer",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Assistir às fitas antigas com dona Mirabel",
+    "line": 34
+   },
+   {
+    "from": "noite",
+    "to": "estrada_nova",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 40
+   },
+   {
+    "from": "trailer",
+    "to": "estrada_nova",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 46
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

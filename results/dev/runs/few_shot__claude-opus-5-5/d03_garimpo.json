@@ -1,0 +1,370 @@
+{
+ "script": "d03_garimpo.rpy",
+ "mode": "few_shot",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E9",
+   "node": "barranco",
+   "message": "Damião morre em 'galeria' em parte dos caminhos e está presente em 'barranco'.",
+   "subject": "Damião",
+   "path": [
+    "start",
+    "galeria",
+    "venda",
+    "barranco"
+   ],
+   "evidence": [
+    "já era tarde para Damião",
+    "Damião enfiou a bateia na lama"
+   ],
+   "dismissed": false,
+   "id": "fa6950a877"
+  }
+ ],
+ "stats": {
+  "requests": 7,
+  "invalid_json": 0,
+  "facts": 18,
+  "ungrounded": 0,
+  "calls": 7,
+  "input_tokens": 24492,
+  "output_tokens": 1478,
+  "cost_usd": 0.127528,
+  "latency_s": 43.71,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Em 1934, o garimpo do Córrego Fundo tinha mais buraco do que gente. Elza e Damião dividiam um barranco e uma dívida.\"\n\"Firmino, o irmão de Elza, tinha ido tentar a vida em Belém no começo do ano.\"\ndm \"O veio desce mais. Dá para sentir no cheiro.\"\nmenu:\n    \"Deixar Damião entrar na galeria\":\n        jump galeria\n    \"Mandar escorar o túnel antes\":\n        jump escora",
+    "speakers": [
+     "Damião"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "galeria": {
+    "text": "\"As tábuas gemeram ao meio-dia. Primeiro caiu terra, depois caiu o resto.\"\n\"Quando abriram passagem, já era tarde para Damião. Elza lhe pôs o chapéu no peito.\"\njump venda",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 15
+   },
+   "escora": {
+    "text": "\"Passaram o dia serrando tora. Damião reclamou de cada uma.\"\ndm \"Está bonito. Dá até para morar.\"\njump venda",
+    "speakers": [
+     "Damião"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 20
+   },
+   "venda": {
+    "text": "\"Na venda do povoado havia o único telefone da região, e ele tocou para Elza.\"\nfr \"Mana? É o Firmino, aqui de Belém! Arrumei serviço no porto. Está tudo bem por aí?\"\nel \"Está como Deus quer, Firmino. Fala logo que é caro.\"\njump barranco",
+    "speakers": [
+     "Elza",
+     "Firmino"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 25
+   },
+   "barranco": {
+    "text": "\"Na segunda-feira, a água do córrego baixou e deixou o cascalho à mostra.\"\n\"Damião enfiou a bateia na lama, girou devagar e assobiou: no fundo, brilhava uma pepita do tamanho de um feijão.\"\nmenu:\n    \"Pagar a dívida\":\n        jump final_quites\n    \"Comprar passagem para Belém\":\n        jump final_belem",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 31
+   },
+   "final_quites": {
+    "text": "\"O dono da venda riscou o nome dela do caderno. Elza pediu para ver o risco de perto.\"\nel \"Faz outro por cima. Para garantir.\"\nreturn",
+    "speakers": [
+     "Elza"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 40
+   },
+   "final_belem": {
+    "text": "\"O vapor levou nove dias. No porto, Firmino a esperava com um buquê de ervas, porque flor ele achou caro.\"\nel \"Você engordou.\"\nfr \"É o açaí.\"\nreturn",
+    "speakers": [
+     "Elza",
+     "Firmino"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 45
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "galeria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Deixar Damião entrar na galeria",
+    "line": 11
+   },
+   {
+    "from": "start",
+    "to": "escora",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Mandar escorar o túnel antes",
+    "line": 13
+   },
+   {
+    "from": "galeria",
+    "to": "venda",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 18
+   },
+   {
+    "from": "escora",
+    "to": "venda",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 23
+   },
+   {
+    "from": "venda",
+    "to": "barranco",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 29
+   },
+   {
+    "from": "barranco",
+    "to": "final_quites",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pagar a dívida",
+    "line": 36
+   },
+   {
+    "from": "barranco",
+    "to": "final_belem",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Comprar passagem para Belém",
+    "line": 38
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 8,
+     "evidence": "O veio desce mais.",
+     "character": "Damião",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 7,
+     "evidence": "Firmino, o irmão de Elza, tinha ido tentar a vida em Belém",
+     "character": "Firmino",
+     "to": "away",
+     "place": "Belém"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "galeria": {
+   "characters_present": [
+    {
+     "line": 17,
+     "evidence": "Elza lhe pôs o chapéu no peito",
+     "character": "Elza",
+     "mode": "physical"
+    },
+    {
+     "line": 17,
+     "evidence": "já era tarde para Damião",
+     "character": "Damião",
+     "mode": "memory"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 17,
+     "evidence": "já era tarde para Damião",
+     "character": "Damião",
+     "status": "dead",
+     "kind": "event"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "escora": {
+   "characters_present": [
+    {
+     "line": 21,
+     "evidence": "Damião reclamou de cada uma",
+     "character": "Damião",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 21,
+     "evidence": "Damião reclamou de cada uma",
+     "character": "Damião",
+     "emotion": "incômodo",
+     "valence": "negative",
+     "intensity": "mild"
+    },
+    {
+     "line": 22,
+     "evidence": "Está bonito. Dá até para morar.",
+     "character": "Damião",
+     "emotion": "satisfação",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "venda": {
+   "characters_present": [
+    {
+     "line": 26,
+     "evidence": "ele tocou para Elza",
+     "character": "Elza",
+     "mode": "physical"
+    },
+    {
+     "line": 27,
+     "evidence": "Mana? É o Firmino, aqui de Belém!",
+     "character": "Firmino",
+     "mode": "remote"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "barranco": {
+   "characters_present": [
+    {
+     "line": 33,
+     "evidence": "Damião enfiou a bateia na lama",
+     "character": "Damião",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 33,
+     "evidence": "assobiou",
+     "character": "Damião",
+     "emotion": "satisfação",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 33,
+     "evidence": "brilhava uma pepita do tamanho de um feijão",
+     "name": "pepita",
+     "action": "acquire"
+    }
+   ]
+  },
+  "final_quites": {
+   "characters_present": [
+    {
+     "line": 41,
+     "evidence": "Elza pediu para ver o risco de perto",
+     "character": "Elza",
+     "mode": "physical"
+    },
+    {
+     "line": 41,
+     "evidence": "O dono da venda riscou o nome dela do caderno",
+     "character": "dono da venda",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_belem": {
+   "characters_present": [
+    {
+     "line": 46,
+     "evidence": "No porto, Firmino a esperava",
+     "character": "Firmino",
+     "mode": "physical"
+    },
+    {
+     "line": 47,
+     "evidence": "Você engordou.",
+     "character": "Elza",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 46,
+     "evidence": "No porto, Firmino a esperava",
+     "character": "Firmino",
+     "to": "back",
+     "place": "Belém"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

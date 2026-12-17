@@ -1,0 +1,6 @@
+system,script,kind,category,node,text
+structural,d01_circo_mirabel.rpy,FN,E10,noite,Pedrito sopra o apito que só recebeu em 'bilheteria'; pelo caminho de 'jaula' ele não o tem.
+structural,d01_circo_mirabel.rpy,FN,E6,estrada_nova,Zilá morre em 'picadeiro' (passagem obrigatória) e aqui recebe os ingressos na entrada do circo.
+structural,d02_time_da_vila.rpy,FN,E8,churrasco,"Em 'prorrogacao' Tati treme de medo e não quer mais ficar no gol; em 'churrasco', logo a seguir, pede chutes mais fortes às gargalhadas, sem causa narrada."
+structural,d02_time_da_vila.rpy,FN,E7,final_jogo,Kelly se muda para Goiânia em 'vestiario' (passagem obrigatória) e aqui defende o gol da Vila sem retorno narrado.
+structural,d03_garimpo.rpy,FN,E9,barranco,Damião morre soterrado em 'galeria' mas continua vivo em 'escora'; 'barranco' o mostra garimpando.

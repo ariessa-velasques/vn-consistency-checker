@@ -1,0 +1,388 @@
+{
+ "script": "d01_circo_mirabel.rpy",
+ "mode": "zero_shot",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E10",
+   "node": "noite",
+   "message": "'apito' é usado em 'noite', mas há caminho em que não foi obtido.",
+   "subject": "apito",
+   "path": [
+    "start",
+    "jaula",
+    "picadeiro",
+    "noite"
+   ],
+   "evidence": [
+    "Pedrito soprou o apito."
+   ],
+   "dismissed": false,
+   "id": "4710421774"
+  },
+  {
+   "category": "E6",
+   "node": "estrada_nova",
+   "message": "Zilá morre em 'picadeiro' e está presente em 'estrada_nova'.",
+   "subject": "Zilá",
+   "path": [
+    "start",
+    "bilheteria",
+    "picadeiro",
+    "noite",
+    "estrada_nova"
+   ],
+   "evidence": [
+    "Zilá tinha morrido ali mesmo.",
+    "Zilá rasgava os ingressos e devolvia o canhoto às crianças"
+   ],
+   "dismissed": false,
+   "id": "3ac31031e1"
+  }
+ ],
+ "stats": {
+  "requests": 7,
+  "invalid_json": 0,
+  "facts": 18,
+  "ungrounded": 0,
+  "calls": 7,
+  "input_tokens": 17182,
+  "output_tokens": 1439,
+  "cost_usd": 0.097508,
+  "latency_s": 43.07,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"O Circo Mirabel armou a lona no terreno baldio da cidade de Ipuã. Pedrito, o palhaço, pintava o rosto em frente ao espelho rachado.\"\nzi \"Hoje faço o salto triplo. Sem rede.\"\n\"Zilá era a trapezista, e ninguém discutia com ela.\"\nmenu:\n    \"Ajudar dona Mirabel na bilheteria\":\n        jump bilheteria\n    \"Limpar a jaula do leão\":\n        jump jaula",
+    "speakers": [
+     "Zilá"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "bilheteria": {
+    "text": "\"A fila dava a volta no quarteirão.\"\ndon \"Tome, guarde este apito. Era do meu avô domador. O leão só obedece a ele.\"\n\"Pedrito pendurou o apito no suspensório.\"\njump picadeiro",
+    "speakers": [
+     "Dona Mirabel"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 15
+   },
+   "jaula": {
+    "text": "\"O leão Sultão bocejou. Tinha quatro dentes e ótima reputação.\"\nped \"Você e eu, velho. Dois profissionais.\"\njump picadeiro",
+    "speakers": [
+     "Pedrito"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 21
+   },
+   "picadeiro": {
+    "text": "\"O tambor rufou. Zilá soltou a barra, girou uma, duas, três vezes, e a mão do parceiro fechou no vazio.\"\n\"O médico da plateia se levantou, se ajoelhou na serragem e balançou a cabeça. Zilá tinha morrido ali mesmo.\"\n\"Cancelaram o espetáculo e velaram a moça sob a lona.\"\nmenu:\n    \"Cuidar dos bichos durante a noite\":\n        jump noite\n    \"Assistir às fitas antigas com dona Mirabel\":\n        jump trailer",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 26
+   },
+   "noite": {
+    "text": "\"De madrugada, Sultão arrebentou o trinco e apareceu no meio do picadeiro.\"\n\"Pedrito soprou o apito. O leão se sentou, ofendido.\"\nped \"Bom menino. Agora volta.\"\njump estrada_nova",
+    "speakers": [
+     "Pedrito"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 36
+   },
+   "trailer": {
+    "text": "\"Na televisão do trailer, Zilá acenava para a câmera, com dezesseis anos e um maiô de lantejoulas.\"\nzi \"Olha, Mirabel! Estou voando!\"\n\"Dona Mirabel rebobinou a fita e assistiu de novo, três vezes.\"\njump estrada_nova",
+    "speakers": [
+     "Zilá"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 42
+   },
+   "estrada_nova": {
+    "text": "\"Um mês depois, o circo estreou em Orlândia. Ainda doía, mas a lona subiu.\"\n\"Na entrada, Zilá rasgava os ingressos e devolvia o canhoto às crianças, uma a uma.\"\ndon \"Casa cheia, Pedrito. Faça alguém rir.\"\nreturn",
+    "speakers": [
+     "Dona Mirabel"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 48
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "bilheteria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ajudar dona Mirabel na bilheteria",
+    "line": 11
+   },
+   {
+    "from": "start",
+    "to": "jaula",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Limpar a jaula do leão",
+    "line": 13
+   },
+   {
+    "from": "bilheteria",
+    "to": "picadeiro",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 19
+   },
+   {
+    "from": "jaula",
+    "to": "picadeiro",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 24
+   },
+   {
+    "from": "picadeiro",
+    "to": "noite",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Cuidar dos bichos durante a noite",
+    "line": 32
+   },
+   {
+    "from": "picadeiro",
+    "to": "trailer",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Assistir às fitas antigas com dona Mirabel",
+    "line": 34
+   },
+   {
+    "from": "noite",
+    "to": "estrada_nova",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 40
+   },
+   {
+    "from": "trailer",
+    "to": "estrada_nova",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 46
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 6,
+     "evidence": "Pedrito, o palhaço, pintava o rosto em frente ao espelho rachado.",
+     "character": "Pedrito",
+     "mode": "physical"
+    },
+    {
+     "line": 7,
+     "evidence": "Hoje faço o salto triplo. Sem rede.",
+     "character": "Zilá",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "bilheteria": {
+   "characters_present": [
+    {
+     "line": 17,
+     "evidence": "Tome, guarde este apito.",
+     "character": "Dona Mirabel",
+     "mode": "physical"
+    },
+    {
+     "line": 18,
+     "evidence": "Pedrito pendurou o apito no suspensório.",
+     "character": "Pedrito",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 18,
+     "evidence": "Pedrito pendurou o apito no suspensório.",
+     "name": "apito",
+     "action": "acquire"
+    }
+   ]
+  },
+  "jaula": {
+   "characters_present": [
+    {
+     "line": 22,
+     "evidence": "O leão Sultão bocejou.",
+     "character": "Sultão",
+     "mode": "physical"
+    },
+    {
+     "line": 23,
+     "evidence": "Você e eu, velho. Dois profissionais.",
+     "character": "Pedrito",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "picadeiro": {
+   "characters_present": [
+    {
+     "line": 27,
+     "evidence": "Zilá soltou a barra, girou uma, duas, três vezes",
+     "character": "Zilá",
+     "mode": "physical"
+    },
+    {
+     "line": 28,
+     "evidence": "O médico da plateia se levantou, se ajoelhou na serragem e balançou a cabeça.",
+     "character": "médico da plateia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 28,
+     "evidence": "Zilá tinha morrido ali mesmo.",
+     "character": "Zilá",
+     "status": "dead",
+     "kind": "event"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "noite": {
+   "characters_present": [
+    {
+     "line": 37,
+     "evidence": "Sultão arrebentou o trinco e apareceu no meio do picadeiro",
+     "character": "Sultão",
+     "mode": "physical"
+    },
+    {
+     "line": 38,
+     "evidence": "Pedrito soprou o apito.",
+     "character": "Pedrito",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 38,
+     "evidence": "O leão se sentou, ofendido.",
+     "character": "Sultão",
+     "emotion": "ofendido",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 38,
+     "evidence": "Pedrito soprou o apito.",
+     "name": "apito",
+     "action": "use"
+    }
+   ]
+  },
+  "trailer": {
+   "characters_present": [
+    {
+     "line": 43,
+     "evidence": "Na televisão do trailer, Zilá acenava para a câmera",
+     "character": "Zilá",
+     "mode": "memory"
+    },
+    {
+     "line": 45,
+     "evidence": "Dona Mirabel rebobinou a fita e assistiu de novo, três vezes.",
+     "character": "Dona Mirabel",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "estrada_nova": {
+   "characters_present": [
+    {
+     "line": 50,
+     "evidence": "Zilá rasgava os ingressos e devolvia o canhoto às crianças",
+     "character": "Zilá",
+     "mode": "physical"
+    },
+    {
+     "line": 51,
+     "evidence": "Casa cheia, Pedrito. Faça alguém rir.",
+     "character": "Dona Mirabel",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

@@ -99,6 +99,7 @@ class StateChecker:
         self.checks: dict[tuple[str, str, str], Check] = {}
         self.truncated = False
         self.facts = {label: self._index(st) for label, st in states.items()}
+        self.obtainable = {self.what(o.name) for st in states.values() for o in st.objects if o.action == "acquire"}
 
     def who(self, name: str) -> str:
         return self.people.setdefault(norm(name), name)
@@ -280,6 +281,9 @@ class StateChecker:
             elif kind == "mood":
                 cat, msg = "E8", f"{who} vai de {origin[1]} em '{origin[0]}' para {origin[2]} em '{node}' sem explicação."
             else:
+                # sem nenhuma obtenção na história, o mais provável é objeto do cenário ou de ofício
+                if who not in self.obtainable:
+                    continue
                 cat, msg = "E10", f"'{who}' é usado em '{node}'" + (
                     ", mas há caminho em que não foi obtido." if c.ok else " sem ter sido obtido antes.")
             a = Alert(cat, node, msg, who, list(path), ev)

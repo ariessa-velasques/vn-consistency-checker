@@ -1,0 +1,53 @@
+system,mode,model,effort,rep,group,name,tp,fp,fn,precision,recall,f1,f1_lo,f1_hi
+structural,structural,,,1,E1,Final inalcançável,0,0,0,0.0,0.0,0.0,,
+structural,structural,,,1,E2,Beco sem saída,0,0,0,0.0,0.0,0.0,,
+structural,structural,,,1,E3,Ciclo sem saída,0,0,0,0.0,0.0,0.0,,
+structural,structural,,,1,E4,Flag nunca checada,0,0,0,0.0,0.0,0.0,,
+structural,structural,,,1,E5,Flag checada sem definição,0,0,0,0.0,0.0,0.0,,
+structural,structural,,,1,E6,Personagem morto reaparece,0,0,1,0.0,0.0,0.0,,
+structural,structural,,,1,E7,Viajou e nunca voltou,0,0,1,0.0,0.0,0.0,,
+structural,structural,,,1,E8,Quebra de continuidade emocional,0,0,1,0.0,0.0,0.0,,
+structural,structural,,,1,E9,Convergência inconsistente,0,0,1,0.0,0.0,0.0,,
+structural,structural,,,1,E10,Objeto usado sem ter sido obtido,0,0,1,0.0,0.0,0.0,,
+structural,structural,,,1,Todas,Todas,0,0,5,0.0,0.0,0.0,0.0,0.0
+structural,structural,,,1,Estruturais (E1–E5),Estruturais (E1–E5),0,0,0,0.0,0.0,0.0,0.0,0.0
+structural,structural,,,1,De estado (E6–E10),De estado (E6–E10),0,0,5,0.0,0.0,0.0,0.0,0.0
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E1,Final inalcançável,0,0,0,0.0,0.0,0.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E2,Beco sem saída,0,0,0,0.0,0.0,0.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E3,Ciclo sem saída,0,0,0,0.0,0.0,0.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E4,Flag nunca checada,0,0,0,0.0,0.0,0.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E5,Flag checada sem definição,0,0,0,0.0,0.0,0.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E6,Personagem morto reaparece,1,0,0,1.0,1.0,1.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E7,Viajou e nunca voltou,1,0,0,1.0,1.0,1.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E8,Quebra de continuidade emocional,1,0,0,1.0,1.0,1.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E9,Convergência inconsistente,1,0,0,1.0,1.0,1.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,E10,Objeto usado sem ter sido obtido,1,0,0,1.0,1.0,1.0,,
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,Todas,Todas,5,0,0,1.0,1.0,1.0,1.0,1.0
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,Estruturais (E1–E5),Estruturais (E1–E5),0,0,0,0.0,0.0,0.0,0.0,0.0
+direct@claude-opus-5-5,direct,claude-opus-5-5,low,1,De estado (E6–E10),De estado (E6–E10),5,0,0,1.0,1.0,1.0,1.0,1.0
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E1,Final inalcançável,0,0,0,0.0,0.0,0.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E2,Beco sem saída,0,0,0,0.0,0.0,0.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E3,Ciclo sem saída,0,0,0,0.0,0.0,0.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E4,Flag nunca checada,0,0,0,0.0,0.0,0.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E5,Flag checada sem definição,0,0,0,0.0,0.0,0.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E6,Personagem morto reaparece,1,0,0,1.0,1.0,1.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E7,Viajou e nunca voltou,1,0,0,1.0,1.0,1.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E8,Quebra de continuidade emocional,1,0,0,1.0,1.0,1.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E9,Convergência inconsistente,1,0,0,1.0,1.0,1.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,E10,Objeto usado sem ter sido obtido,1,0,0,1.0,1.0,1.0,,
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,Todas,Todas,5,0,0,1.0,1.0,1.0,1.0,1.0
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,Estruturais (E1–E5),Estruturais (E1–E5),0,0,0,0.0,0.0,0.0,0.0,0.0
+zero_shot@claude-opus-5-5,zero_shot,claude-opus-5-5,low,1,De estado (E6–E10),De estado (E6–E10),5,0,0,1.0,1.0,1.0,1.0,1.0
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E1,Final inalcançável,0,0,0,0.0,0.0,0.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E2,Beco sem saída,0,0,0,0.0,0.0,0.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E3,Ciclo sem saída,0,0,0,0.0,0.0,0.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E4,Flag nunca checada,0,0,0,0.0,0.0,0.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E5,Flag checada sem definição,0,0,0,0.0,0.0,0.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E6,Personagem morto reaparece,1,0,0,1.0,1.0,1.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E7,Viajou e nunca voltou,1,0,0,1.0,1.0,1.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E8,Quebra de continuidade emocional,1,0,0,1.0,1.0,1.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E9,Convergência inconsistente,1,0,0,1.0,1.0,1.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,E10,Objeto usado sem ter sido obtido,1,0,0,1.0,1.0,1.0,,
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,Todas,Todas,5,0,0,1.0,1.0,1.0,1.0,1.0
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,Estruturais (E1–E5),Estruturais (E1–E5),0,0,0,0.0,0.0,0.0,0.0,0.0
+few_shot@claude-opus-5-5,few_shot,claude-opus-5-5,low,1,De estado (E6–E10),De estado (E6–E10),5,0,0,1.0,1.0,1.0,1.0,1.0

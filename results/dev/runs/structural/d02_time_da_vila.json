@@ -1,0 +1,175 @@
+{
+ "script": "d02_time_da_vila.rpy",
+ "mode": "structural",
+ "model": null,
+ "effort": null,
+ "rep": 1,
+ "alerts": [],
+ "stats": {
+  "requests": 0,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "latency_s": 0,
+  "models_used": [],
+  "dates": []
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"O time de futsal da Vila Aparecida tinha sete jogadoras, cinco camisas iguais e uma vaga na semifinal.\"\ntr \"Quem quiser ganhar, fica até mais tarde.\"\n\"Rosana, a capitã, amarrou a chuteira de novo.\"\nmenu:\n    \"Ficar e treinar pênalti\":\n        $ treinou_penalti = True\n        \"Kelly, a goleira, pegou todos. Todos.\"\n        jump vestiario\n    \"Ir para casa descansar\":\n        jump vestiario",
+    "speakers": [
+     "Treinador Nilo"
+    ],
+    "flag_sets": {
+     "treinou_penalti": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 7
+   },
+   "vestiario": {
+    "text": "\"Na quarta-feira, Kelly, a goleira, juntou o time no vestiário.\"\nke \"O clube de Goiânia me contratou. Me mudo amanhã, já tem até alojamento.\"\n\"No dia seguinte, o time inteiro foi vê-la embarcar. Ela levou as luvas e deixou a camisa um pendurada no gancho.\"\njump semifinal",
+    "speakers": [
+     "Kelly"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 19
+   },
+   "semifinal": {
+    "text": "\"Sem goleira, improvisaram com a Tati, que tinha medo de bola.\"\ntr \"É só abrir os braços, Tati. O resto a gente reza.\"\nif treinou_penalti:\n    jump penaltis\nelse:\n    jump prorrogacao",
+    "speakers": [
+     "Treinador Nilo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "treinou_penalti"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 25
+   },
+   "penaltis": {
+    "text": "\"Empate, pênaltis. Rosana bateu o último no canto que tinha treinado, e a bola entrou chorando.\"\nro \"Final! A gente está na final!\"\njump final_jogo",
+    "speakers": [
+     "Rosana"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 33
+   },
+   "prorrogacao": {
+    "text": "\"Na prorrogação, Tati levou uma bolada no rosto e caiu encolhida na linha do gol.\"\ntt \"Me tirem daqui. Toda vez que alguém corre para mim, eu acho que vou morrer. Nunca mais, ouviram? Nunca mais.\"\n\"Tremia tanto que duas colegas a carregaram para o banco. A Vila ganhou assim mesmo, com um gol contra da zagueira adversária.\"\njump churrasco",
+    "speakers": [
+     "Tati"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 38
+   },
+   "churrasco": {
+    "text": "\"Do ginásio foram direto para o churrasco, na rua do treinador. Tati se plantou entre dois tijolos e abriu os braços, às gargalhadas.\"\ntt \"Mais forte! Chuta na minha cara, que eu adoro!\"\ntr \"Alguém dê uma linguiça para essa menina.\"\njump final_jogo",
+    "speakers": [
+     "Tati",
+     "Treinador Nilo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 44
+   },
+   "final_jogo": {
+    "text": "\"Ginásio lotado na final. Faltando dez segundos, a atacante delas chutou no ângulo.\"\n\"Kelly voou e espalmou para fora. O apito soou por cima do grito da torcida.\"\nro \"Campeãs! Vila Aparecida é campeã!\"\nreturn",
+    "speakers": [
+     "Rosana"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 50
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "vestiario",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ficar e treinar pênalti",
+    "line": 15
+   },
+   {
+    "from": "start",
+    "to": "vestiario",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir para casa descansar",
+    "line": 17
+   },
+   {
+    "from": "vestiario",
+    "to": "semifinal",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 23
+   },
+   {
+    "from": "semifinal",
+    "to": "penaltis",
+    "type": "conditional",
+    "condition": "treinou_penalti",
+    "choice_text": null,
+    "line": 29
+   },
+   {
+    "from": "semifinal",
+    "to": "prorrogacao",
+    "type": "conditional",
+    "condition": "else",
+    "choice_text": null,
+    "line": 31
+   },
+   {
+    "from": "penaltis",
+    "to": "final_jogo",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 36
+   },
+   {
+    "from": "prorrogacao",
+    "to": "churrasco",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 42
+   },
+   {
+    "from": "churrasco",
+    "to": "final_jogo",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 48
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

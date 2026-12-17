@@ -4,6 +4,7 @@ Exemplos
 Entrada:
 Personagens: Dália, Heitor
 Objetos já nomeados: bússola de latão
+Partidas já registradas: (nenhuma)
 Passagem "farol":
 L40: "A maré levou Heitor antes que a corda chegasse. Não houve grito."
 L41: dalia "A culpa é sua! Nunca mais fale comigo!"
@@ -20,6 +21,7 @@ Saída:
 Entrada:
 Personagens: Dália, Heitor, Noel
 Objetos já nomeados: bússola de latão, medalhão
+Partidas já registradas: (nenhuma)
 Passagem "carta":
 L61: "Noel embarcou ontem para o continente, por dois anos. Da janela, ainda vejo o porto."
 L62: "No sonho daquela noite, Heitor sentava na beira da cama e ria."
@@ -29,4 +31,4 @@ L65: "O ponteiro de latão me mostra o norte, e sigo a trilha."
 L66: jump trilha
 
 Saída:
-{"characters_present":[{"character":"protagonista","mode":"physical","line":61,"evidence":"ainda vejo o porto"},{"character":"Heitor","mode":"memory","line":62,"evidence":"No sonho daquela noite, Heitor"},{"character":"Noel","mode":"remote","line":63,"evidence":"(na mensagem de voz)"},{"character":"Dália","mode":"physical","line":64,"evidence":"Pensei muito esses dias"}],"life_status":[],"locations":[{"character":"Noel","to":"away","line":61,"evidence":"Noel embarcou ontem para o continente"}],"emotions":[],"resolutions":[{"character":"Dália","line":64,"evidence":"Me desculpa pelo que eu disse"}],"objects":[{"name":"bússola de latão","action":"use","line":65,"evidence":"O ponteiro de latão me mostra o norte"}]}
+{"characters_present":[{"character":"protagonista","mode":"physical","line":61,"evidence":"ainda vejo o porto"},{"character":"Heitor","mode":"memory","line":62,"evidence":"No sonho daquela noite, Heitor"},{"character":"Noel","mode":"remote","line":63,"evidence":"(na mensagem de voz)"},{"character":"Dália","mode":"physical","line":64,"evidence":"Pensei muito esses dias"}],"life_status":[],"locations":[{"character":"Noel","to":"away","place":"continente","line":61,"evidence":"Noel embarcou ontem para o continente"}],"emotions":[],"resolutions":[{"character":"Dália","line":64,"evidence":"Me desculpa pelo que eu disse"}],"objects":[{"name":"bússola de latão","action":"use","line":65,"evidence":"O ponteiro de latão me mostra o norte"}]}

@@ -34,6 +34,7 @@ class Life(Fact):
 class Location(Fact):
     character: str
     to: Literal["away", "back"]
+    place: str = ""
 
 
 class Emotion(Fact):
@@ -125,15 +126,17 @@ def _ground(state: PassageState, p: Passage, stats: dict) -> PassageState:
 
 
 def extract(script: Script, llm: LLM, mode: str, stats: dict) -> dict[str, PassageState]:
-    system, objects, out = system_prompt(mode), [], {}
+    system, objects, gone, out = system_prompt(mode), [], {}, {}
     people = ", ".join(script.characters.values()) or "(nenhum definido)"
     for label, p in script.passages.items():
         user = (f"Personagens: {people}\nObjetos já nomeados: {', '.join(objects) or '(nenhum)'}\n"
+                f"Partidas já registradas: {', '.join(f'{k} ({v})' for k, v in gone.items()) or '(nenhuma)'}\n"
                 f'Passagem "{label}":\n{render(p)}')
         state = _ground(ask(llm, system, user, PassageState, stats), p, stats)
         for o in state.objects:
             if o.name not in objects:
                 objects.append(o.name)
+        gone.update({f.character: f.place or "destino não dito" for f in state.locations if f.to == "away"})
         out[label] = state
     return out
 
