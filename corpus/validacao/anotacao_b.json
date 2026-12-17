@@ -1,0 +1,68 @@
+{
+"s01_ultima_fileira": [
+ {"category":"E4","node":"intervalo","subject":"emprestou_caderno","description":"A variavel emprestou_caderno e atribuida e nunca lida em condicao.","confidence":"alta"},
+ {"category":"E7","node":"formatura","subject":"Bia","description":"Bia se muda para Manaus em despedida e esta presente na formatura sem retorno narrado.","confidence":"alta"},
+ {"category":"E8","node":"patio","subject":"Caio","description":"Caio manda Nina nao procura-lo mais em corredor e na passagem seguinte a abraca e danca alegre sem reconciliacao.","confidence":"media"}
+],
+"s02_casarao_vilhena": [
+ {"category":"E6","node":"final_clarice","subject":"Osvaldo","description":"Osvaldo morre envenenado no jantar e aparece vivo acompanhando a patroa ate o carro.","confidence":"alta"},
+ {"category":"E10","node":"cofre","subject":"chavinha de prata","description":"Helena usa a chavinha no cofre mas so a obteve no ramo da sala; pelo escritorio nao a tem.","confidence":"alta"}
+],
+"s03_coroa_de_cinzas": [
+ {"category":"E3","node":"nevoeiro","subject":"nevoeiro/clareira/riacho","description":"Nevoeiro, clareira e riacho saltam entre si sem nenhum caminho para um final.","confidence":"alta"},
+ {"category":"E9","node":"torre","subject":"Bram","description":"Bram morre na ponte mas na torre empurra o portao; vivo so no ramo do desfiladeiro.","confidence":"alta"}
+],
+"s04_domingo_em_casa": [
+ {"category":"E2","node":"silencio","subject":"silencio","description":"O label termina em fala sem jump, menu ou return.","confidence":"alta"},
+ {"category":"E7","node":"aniversario","subject":"Rafael","description":"Rafael mudou para Lisboa e esta presente na festa de aniversario sem retorno narrado.","confidence":"alta"}
+],
+"s05_cegonha": [
+ {"category":"E5","node":"reator","subject":"codigo_reator","description":"codigo_reator so e atribuida em ponte_comando e nao tem default; o ramo da enfermaria chega sem definicao.","confidence":"alta"},
+ {"category":"E6","node":"final_pouso","subject":"Juno","description":"Juno morre no reator e desce a rampa vivo no pouso.","confidence":"alta"}
+],
+"s06_cafe_da_esquina": [],
+"s07_casa_treze": [
+ {"category":"E2","node":"porta_fundos","subject":"quintal_de_tras","description":"Opcao salta para label inexistente quintal_de_tras.","confidence":"alta"},
+ {"category":"E10","node":"escada","subject":"medalha de prata","description":"Lia ergue a medalha mas so a pegou no ramo do sotao.","confidence":"alta"}
+],
+"s08_lanternas_de_julho": [
+ {"category":"E8","node":"fogueira","subject":"Julio","description":"Julio expulsa Sofia aos prantos em cozinha_escola e na passagem seguinte a abraca e brinda sem reconciliacao.","confidence":"media"},
+ {"category":"E9","node":"lanternas","subject":"Henrique","description":"Henrique viaja para Curitiba em rodoviaria mas esta fisicamente no rio; ficou no ramo do terraco.","confidence":"alta"}
+],
+"s09_caso_bastos": [
+ {"category":"E5","node":"barco","subject":"chamou_reforco","description":"chamou_reforco sem default so e atribuida no ramo do reforco; ir sozinha chega indefinida.","confidence":"alta"},
+ {"category":"E10","node":"marina","subject":"recibo","description":"Norma mostra o recibo carimbado mas so o achou no ramo do escritorio.","confidence":"alta"},
+ {"category":"E1","node":"final_irene","subject":"final_irene","description":"Nenhum caminho a partir de start chega a final_irene.","confidence":"alta"}
+],
+"s10_padeira_e_dragao": [],
+"s11_casa_de_praia": [
+ {"category":"E8","node":"sala","subject":"Mirela","description":"Mirela sente nojo do pai em sotao e na passagem seguinte brinda ao melhor pai do mundo sem causa narrada.","confidence":"media"},
+ {"category":"E7","node":"final_rede","subject":"Tia Celeste","description":"Tia Celeste se muda para Recife em mare e passa o cafe na casa de praia sem retorno.","confidence":"alta"}
+],
+"s12_colonia_de_areia": [
+ {"category":"E5","node":"votacao","subject":"viu_registros","description":"viu_registros sem default so e atribuida no ramo do arquivo.","confidence":"alta"},
+ {"category":"E5","node":"votacao","subject":"naomi_aliada","description":"naomi_aliada nunca e atribuida nem tem default.","confidence":"alta"},
+ {"category":"E9","node":"assembleia","subject":"Ravi","description":"Assembleia trata Ravi como morto mas ele foi resgatado vivo no ramo da comporta.","confidence":"alta"}
+],
+"s13_republica": [],
+"s14_pedra_funda": [
+ {"category":"E4","node":"cabana","subject":"ouviu_assobio","description":"ouviu_assobio e atribuida e nunca lida.","confidence":"alta"},
+ {"category":"E9","node":"trilha","subject":"Tome","description":"Tome morre afogado no ramo do lago mas segue na frente da fila na trilha; vivo no ramo da cabana.","confidence":"alta"},
+ {"category":"E6","node":"capela","subject":"Valter","description":"Valter morre no mirante e arrasta o banco na capela vivo.","confidence":"alta"}
+],
+"s15_bilhetes_na_estante": [],
+"s16_mare_de_sal": [
+ {"category":"E10","node":"rochedos","subject":"bussola de osso","description":"Ines usa a bussola mas so a comprou no ramo do mercado.","confidence":"alta"},
+ {"category":"E7","node":"ilha","subject":"Salomao","description":"Salomao deixa a tripulacao para ir a Montalvo e desenha o contorno da ilha ao lado de Pipo.","confidence":"alta"},
+ {"category":"E3","node":"calmaria","subject":"calmaria/sargaco","description":"Calmaria e sargaco saltam entre si sem saida para final.","confidence":"alta"}
+],
+"s17_segundo_movimento": [
+ {"category":"E2","node":"ensaio_geral","subject":"if achou_partitura","description":"O if sem else deixa o fluxo sem destino quando a flag e falsa.","confidence":"alta"},
+ {"category":"E8","node":"camarim","subject":"Paula","description":"Paula em desespero jura nunca mais pisar num palco e na passagem seguinte rodopia alegre sem causa narrada.","confidence":"alta"}
+],
+"s18_noturno_da_serra": [
+ {"category":"E6","node":"estacao","subject":"Coronel Prado","description":"Prado e declarado morto no corredor e esta vivo na fila da estacao.","confidence":"alta"},
+ {"category":"E10","node":"vagao_leito","subject":"gotas para o coracao","description":"Agnes usa as gotas mas so as pegou no ramo da cabine.","confidence":"alta"},
+ {"category":"E1","node":"final_ponte","subject":"final_ponte","description":"Nenhum caminho chega a final_ponte.","confidence":"alta"}
+]
+}
