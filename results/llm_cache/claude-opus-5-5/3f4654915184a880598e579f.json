@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Teo\", \"mode\": \"physical\", \"line\": 49, \"evidence\": \"Teo se levantou e ficou parado na porta\"}, {\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 53, \"evidence\": \"Dedé desfez o nó e refez\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 138,
+ "input_tokens": 2496,
+ "cli_cost_usd": 0.0114334,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.86,
+ "date": "2026-12-17T02:14:13+00:00",
+ "cost_usd": 0.012744
+}

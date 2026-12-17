@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Li os números sem levantar a voz.\"},\n    {\"character\": \"Governadora Peçanha\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Quando terminei, a governadora já tinha se sentado.\"},\n    {\"character\": \"Naomi\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"na \\\"Um ano. Me deem um ano e eu dou comida e água.\\\"\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1109,
+ "input_tokens": 2620,
+ "cli_cost_usd": 0.0008033700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.54,
+ "date": "2026-12-17T02:18:18+00:00",
+ "cost_usd": 0.0008165
+}

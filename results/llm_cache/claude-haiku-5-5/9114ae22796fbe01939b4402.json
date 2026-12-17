@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":55,\"evidence\":\"Helena tirou a chavinha do bolso\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"chavinha de prata\",\"action\":\"use\",\"line\":55,\"evidence\":\"Helena tirou a chavinha do bolso\"},{\"name\":\"testamento\",\"action\":\"acquire\",\"line\":56,\"evidence\":\"um testamento que deixava Clarice sem um centavo\"},{\"name\":\"promissórias\",\"action\":\"acquire\",\"line\":56,\"evidence\":\"promissórias assinadas por Tito\"}]}",
+ "output_tokens": 1077,
+ "input_tokens": 3643,
+ "cli_cost_usd": 0.00078886,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.22,
+ "date": "2026-12-17T02:22:29+00:00",
+ "cost_usd": 0.0009027999999999999
+}

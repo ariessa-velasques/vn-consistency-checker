@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Júlio\",\"mode\":\"physical\",\"line\":52,\"evidence\":\"Júlio abriu espaço no banco\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":52,\"evidence\":\"encheu minha mão de amendoim\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"lanterna\",\"action\":\"acquire\",\"line\":54,\"evidence\":\"Era a hora de soltar a minha\"}]}",
+ "output_tokens": 1535,
+ "input_tokens": 3647,
+ "cli_cost_usd": 0.00101866,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.99,
+ "date": "2026-12-17T02:22:30+00:00",
+ "cost_usd": 0.0011322
+}

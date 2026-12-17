@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Rafael\", \"mode\": \"physical\", \"line\": 6, \"evidence\": \"Rafael esperou todo mundo se servir.\"},\n    {\"character\": \"Dona Lourdes\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Dona Lourdes continuou mexendo o arroz, que já estava pronto fazia tempo.\"},\n    {\"character\": \"Tânia\", \"mode\": \"physical\", \"line\": 11, \"evidence\": \"Vai, Rafa. Alguém desta família tem que conhecer o mar do outro lado.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [\n    {\"character\": \"Rafael\", \"to\": \"away\", \"place\": \"Lisboa\", \"line\": 7, \"evidence\": \"Consegui o emprego em Lisboa.\"}\n  ],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1298,
+ "input_tokens": 2573,
+ "cli_cost_usd": 0.0011634,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.3,
+ "date": "2026-12-17T02:16:11+00:00",
+ "cost_usd": 0.0009063
+}

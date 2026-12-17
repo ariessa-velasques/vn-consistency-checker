@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Bia me acenava da janela, guardando lugar.\"},\n    {\"character\": \"Bia\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Bia me acenava da janela, guardando lugar.\"},\n    {\"character\": \"aluno novo\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"o aluno novo lia um mangá de cabeça baixa.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1223,
+ "input_tokens": 2554,
+ "cli_cost_usd": 0.0011221,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.23,
+ "date": "2026-12-17T02:16:11+00:00",
+ "cost_usd": 0.0008669
+}

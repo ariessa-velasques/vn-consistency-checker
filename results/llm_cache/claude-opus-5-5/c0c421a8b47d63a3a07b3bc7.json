@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"final_jogo\", \"subject\": \"Kelly\", \"message\": \"Kelly se mudou para Goiânia e aparece defendendo na final em todos os caminhos sem retorno narrado.\", \"evidence\": [\"Me mudo amanhã, já tem até alojamento.\", \"Kelly voou e espalmou para fora.\"]}, {\"category\": \"E8\", \"node\": \"churrasco\", \"subject\": \"Tati\", \"message\": \"Tati sai aterrorizada da bolada e, na passagem seguinte, pede chutes no rosto às gargalhadas sem causa narrada.\", \"evidence\": [\"Toda vez que alguém corre para mim, eu acho que vou morrer. Nunca mais, ouviram? Nunca mais.\", \"Chuta na minha cara, que eu adoro!\"]}]}",
+ "output_tokens": 285,
+ "input_tokens": 3187,
+ "cli_cost_usd": 0.020736,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.32,
+ "date": "2026-12-17T02:08:51+00:00",
+ "cost_usd": 0.018448
+}

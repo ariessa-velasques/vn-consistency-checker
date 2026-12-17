@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"intervalo\", \"subject\": \"emprestou_caderno\", \"message\": \"A flag é atribuída com `$` na escolha de emprestar o caderno, mas nenhuma condição do roteiro a lê.\", \"evidence\": [\"$ emprestou_caderno = True\"]}, {\"category\": \"E7\", \"node\": \"formatura\", \"subject\": \"Bia\", \"message\": \"Bia se muda para Manaus na despedida, passagem que todos os caminhos percorrem, e depois aparece fisicamente presente na formatura sem retorno narrado.\", \"evidence\": [\"O pai tinha sido transferido e a família inteira ia morar em Manaus.\", \"b \\\"Pronto. Agora parece gente formada.\\\"\"]}, {\"category\": \"E8\", \"node\": \"patio\", \"subject\": \"Caio\", \"message\": \"Em corredor, Caio pede com raiva que Nina não o procure mais; na passagem seguinte, patio, ele a recebe com afeto e alegria, sem desculpa ou explicação narrada.\", \"evidence\": [\"c \\\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\\\"\", \"c \\\"Nina! Estava te procurando. Essa música é a nossa cara, vem!\\\"\"]}]}",
+ "output_tokens": 2360,
+ "input_tokens": 3863,
+ "cli_cost_usd": 0.0016978,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 18.17,
+ "date": "2026-12-17T02:13:10+00:00",
+ "cost_usd": 0.0015662999999999999
+}

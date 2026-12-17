@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"Capitã Inês\", \"mode\": \"physical\", \"line\": 59, \"evidence\": \"Inês abriu na palma a tampa de osso.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [{\"name\": \"bússola de osso\", \"action\": \"use\", \"line\": 59, \"evidence\": \"Inês abriu na palma a tampa de osso.\"}]\n}",
+ "output_tokens": 548,
+ "input_tokens": 2533,
+ "cli_cost_usd": 0.0005054699999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.16,
+ "date": "2026-12-17T02:18:22+00:00",
+ "cost_usd": 0.0005273
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 69, \"evidence\": \"Sentei e toquei antes que a plateia terminasse de tossir.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 568,
+ "input_tokens": 2464,
+ "cli_cost_usd": 0.0005016700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.62,
+ "date": "2026-12-17T02:18:43+00:00",
+ "cost_usd": 0.0005304
+}

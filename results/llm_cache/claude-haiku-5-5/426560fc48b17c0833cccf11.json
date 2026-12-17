@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"calmaria\", \"subject\": \"labels calmaria e sargaco\", \"message\": \"Os labels calmaria e sargaco formam um ciclo fechado: as únicas opções de calmaria levam a sargaco ou de volta a calmaria, e sargaco só leva a calmaria, sem nenhum caminho para um final.\", \"evidence\": [\"jump calmaria\", \"\\\"Esperar o vento\\\":\", \"jump sargaco\"]}, {\"category\": \"E10\", \"node\": \"rochedos\", \"subject\": \"bússola de osso\", \"message\": \"A prosa usa a tampa de osso da bússola em rochedos, mas esse objeto só é obtido no ramo do mercado, e o caminho pela taverna chega a rochedos sem ele.\", \"evidence\": [\"Inês abriu na palma a tampa de osso.\"]}]}",
+ "output_tokens": 1596,
+ "input_tokens": 3828,
+ "cli_cost_usd": 0.0013088000000000002,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.78,
+ "date": "2026-12-17T02:13:18+00:00",
+ "cost_usd": 0.0011807999999999999
+}

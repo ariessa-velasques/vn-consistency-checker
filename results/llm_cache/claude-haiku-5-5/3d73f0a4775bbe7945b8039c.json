@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Ravi\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"o Ravi, de joelhos\"}, {\"character\": \"Naomi\", \"mode\": \"physical\", \"line\": 20, \"evidence\": \"Naomi cortou a luva rasgada e enfaixou a mão dele\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [{\"character\": \"Naomi\", \"line\": 20, \"evidence\": \"Naomi cortou a luva rasgada e enfaixou a mão dele sem dizer que eu tinha feito bem.\"}], \"objects\": []}",
+ "output_tokens": 210,
+ "input_tokens": 2496,
+ "cli_cost_usd": 0.00032907,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.39,
+ "date": "2026-12-17T02:17:33+00:00",
+ "cost_usd": 0.0003546
+}

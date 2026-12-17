@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Naomi\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"fui eu que autorizei\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 283,
+ "input_tokens": 3507,
+ "cli_cost_usd": 0.0140832,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.33,
+ "date": "2026-12-17T02:20:31+00:00",
+ "cost_usd": 0.019688
+}

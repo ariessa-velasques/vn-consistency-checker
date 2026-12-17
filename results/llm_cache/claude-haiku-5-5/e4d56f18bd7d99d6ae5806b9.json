@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"fogueira\", \"subject\": \"Júlio\", \"message\": \"Na cozinha_escola, Júlio expulsa Sofia com raiva ('Sai daqui, Sofia. Some.'), e na passagem seguinte à fogueira ele a abraça e brinca com ela, sem pedido de desculpas ou outra causa narrada.\", \"evidence\": [\"jl \\\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\\\"\", \"jl \\\"Melhor dupla desta escola. Quem discordar paga a próxima rodada!\\\"\"]}, {\"category\": \"E9\", \"node\": \"lanternas\", \"subject\": \"Henrique\", \"message\": \"No ramo rodoviaria Henrique parte de vez, mas em lanternas ele aparece presente sem explicação, enquanto no ramo terraco ele fica, e a passagem assume só a presença.\", \"evidence\": [\"\\\"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\\\"\", \"\\\"Henrique segurou a armação enquanto eu acendia o pavio, e o papel se encheu de luz.\\\"\"]}]}",
+ "output_tokens": 2405,
+ "input_tokens": 3628,
+ "cli_cost_usd": 0.0016733,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 18.02,
+ "date": "2026-12-17T02:13:09+00:00",
+ "cost_usd": 0.0015653
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Cora\", \"mode\": \"physical\", \"line\": 60, \"evidence\": \"toda terça Cora subia o morro com um avental extra\"}, {\"character\": \"Fuligem\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Fuligem chorou de alegria e apagou o fogo sem querer.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Fuligem\", \"emotion\": \"alegria\", \"valence\": \"positive\", \"intensity\": \"strong\", \"line\": 61, \"evidence\": \"Fuligem chorou de alegria e apagou o fogo sem querer.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 228,
+ "input_tokens": 2476,
+ "cli_cost_usd": 0.00033407,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.78,
+ "date": "2026-12-17T02:17:05+00:00",
+ "cost_usd": 0.0003616
+}

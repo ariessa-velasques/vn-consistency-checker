@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Vera\",\"mode\":\"physical\",\"line\":48,\"evidence\":\"Depende do que eu tiver coragem de tocar.\"},{\"character\":\"Paula\",\"mode\":\"physical\",\"line\":49,\"evidence\":\"Paula tamborilou no encosto da cadeira\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 136,
+ "input_tokens": 3506,
+ "cli_cost_usd": 0.0111352,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.94,
+ "date": "2026-12-17T02:20:45+00:00",
+ "cost_usd": 0.016744
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Eu e Caio trocávamos respostas pelo vidro da cantina.\"}, {\"character\": \"Caio\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Eu e Caio trocávamos respostas pelo vidro da cantina.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"protagonista\", \"emotion\": \"riso\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 63, \"evidence\": \"Eu ri, e o segredo continuou onde estava.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 1138,
+ "input_tokens": 2450,
+ "cli_cost_usd": 0.00078387,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.58,
+ "date": "2026-12-17T02:17:22+00:00",
+ "cost_usd": 0.000814
+}

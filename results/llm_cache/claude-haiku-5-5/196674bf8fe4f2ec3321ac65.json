@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Nina\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"A beca pinicava e o capelo não parava na minha cabeça.\"}, {\"character\": \"Bia\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"Bia prendeu tudo com dois grampos e me virou para o espelho.\"}, {\"character\": \"Caio\", \"mode\": \"physical\", \"line\": 78, \"evidence\": \"Lá de fora, Caio gritou nossos nomes.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 206,
+ "input_tokens": 2473,
+ "cli_cost_usd": 0.00032247,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.78,
+ "date": "2026-12-17T02:17:33+00:00",
+ "cost_usd": 0.0003503
+}

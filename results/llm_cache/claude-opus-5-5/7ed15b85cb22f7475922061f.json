@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Kelly\",\"mode\":\"physical\",\"line\":21,\"evidence\":\"O clube de Goiânia me contratou.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Kelly\",\"to\":\"away\",\"place\":\"Goiânia\",\"line\":21,\"evidence\":\"O clube de Goiânia me contratou. Me mudo amanhã\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 298,
+ "input_tokens": 3541,
+ "cli_cost_usd": 0.0146552,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.19,
+ "date": "2026-12-17T02:11:46+00:00",
+ "cost_usd": 0.020124
+}

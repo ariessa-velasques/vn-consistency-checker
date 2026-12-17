@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Tia Celeste\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"tia Celeste embrulhou as panelas em jornal\"}],\"life_status\":[],\"locations\":[{\"character\":\"Tia Celeste\",\"to\":\"away\",\"place\":\"Recife\",\"line\":39,\"evidence\":\"Recife é quente demais para amarelo\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 147,
+ "input_tokens": 3616,
+ "cli_cost_usd": 0.0122352,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.48,
+ "date": "2026-12-17T02:20:31+00:00",
+ "cost_usd": 0.017404
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":48,\"evidence\":\"empurrando a caixa de lenços para o meu lado\"},{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":49,\"evidence\":\"Não precisa dessa cara, filha.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 139,
+ "input_tokens": 3569,
+ "cli_cost_usd": 0.0116992,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.27,
+ "date": "2026-12-17T02:19:53+00:00",
+ "cost_usd": 0.017056
+}

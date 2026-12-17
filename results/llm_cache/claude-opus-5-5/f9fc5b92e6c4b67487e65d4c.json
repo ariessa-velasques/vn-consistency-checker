@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Zilá\", \"mode\": \"physical\", \"line\": 50, \"evidence\": \"Zilá rasgava os ingressos\"}, {\"character\": \"Dona Mirabel\", \"mode\": \"physical\", \"line\": 51, \"evidence\": \"Casa cheia, Pedrito. Faça alguém rir.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [{\"character\": \"Zilá\", \"line\": 49, \"evidence\": \"Um mês depois\"}], \"objects\": []}",
+ "output_tokens": 178,
+ "input_tokens": 2343,
+ "cli_cost_usd": 0.011649,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.62,
+ "date": "2026-12-17T02:09:32+00:00",
+ "cost_usd": 0.012932
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Otávio assinou sem avisar\"},{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Mirela soube pelo rapaz do cartório\"}],\"life_status\":[{\"character\":\"Mirela\",\"status\":\"alive\",\"kind\":\"event\",\"line\":20,\"evidence\":\"Não tenho mais irmão. Entendeu? Enterrei dois.\"}],\"locations\":[],\"emotions\":[{\"character\":\"Mirela\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":18,\"evidence\":\"Você não esperou nem as flores murcharem!\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 253,
+ "input_tokens": 3552,
+ "cli_cost_usd": 0.00035866,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.32,
+ "date": "2026-12-17T02:22:46+00:00",
+ "cost_usd": 0.00048170000000000005
+}

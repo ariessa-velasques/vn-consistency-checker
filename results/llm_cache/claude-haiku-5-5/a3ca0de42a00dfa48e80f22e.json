@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Miriam\",\"mode\":\"physical\",\"line\":52,\"evidence\":\"Miriam tinha caído entre as poltronas\"},{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":53,\"evidence\":\"Agnes sustentou a nuca dela\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"vidrinho de gotas para o coração\",\"action\":\"use\",\"line\":53,\"evidence\":\"contou doze gotas debaixo da língua\"}]}",
+ "output_tokens": 827,
+ "input_tokens": 3656,
+ "cli_cost_usd": 0.00066646,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.87,
+ "date": "2026-12-17T02:23:55+00:00",
+ "cost_usd": 0.0007791
+}

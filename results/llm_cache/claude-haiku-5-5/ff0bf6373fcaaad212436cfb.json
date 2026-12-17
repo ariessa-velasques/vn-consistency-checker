@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":70,\"evidence\":\"Agnes pendurou a lanterna ao lado do quepe\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"lanterna\",\"action\":\"use\",\"line\":70,\"evidence\":\"Agnes pendurou a lanterna ao lado do quepe\"}]}",
+ "output_tokens": 983,
+ "input_tokens": 3555,
+ "cli_cost_usd": 0.00072426,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.51,
+ "date": "2026-12-17T02:24:14+00:00",
+ "cost_usd": 0.000847
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Bram\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"Bram torceu o tornozelo na última curva\"},{\"character\":\"Iara\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"Só conto quando for rainha.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Bram\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":24,\"evidence\":\"xingou três gerações de deuses\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 781,
+ "input_tokens": 3543,
+ "cli_cost_usd": 0.00062086,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.0,
+ "date": "2026-12-17T02:21:54+00:00",
+ "cost_usd": 0.0007448
+}

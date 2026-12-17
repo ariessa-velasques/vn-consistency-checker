@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 47, \"evidence\": \"Reli a linha até ter certeza, e depois mais uma vez, até ter medo.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"protagonista\", \"emotion\": \"medo\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 47, \"evidence\": \"Reli a linha até ter certeza, e depois mais uma vez, até ter medo.\"}], \"resolutions\": [], \"objects\": [{\"name\": \"caderno\", \"action\": \"use\", \"line\": 45, \"evidence\": \"Três meses de números. Na quarta página, a residência oficial bebia por doze pessoas.\"}]}",
+ "output_tokens": 243,
+ "input_tokens": 2444,
+ "cli_cost_usd": 0.00033517,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.27,
+ "date": "2026-12-17T02:18:02+00:00",
+ "cost_usd": 0.0003659
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 50, \"evidence\": \"Adormeci no sofá com a televisão ligada.\"}, {\"character\": \"Jô\", \"mode\": \"memory\", \"line\": 50, \"evidence\": \"Jô estava sentada no braço do móvel, descascando uma tangerina.\"}, {\"character\": \"Bel\", \"mode\": \"physical\", \"line\": 52, \"evidence\": \"Troquei. Você ainda está em Florianópolis?\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 202,
+ "input_tokens": 2482,
+ "cli_cost_usd": 0.0126014,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.43,
+ "date": "2026-12-17T02:15:12+00:00",
+ "cost_usd": 0.013968
+}

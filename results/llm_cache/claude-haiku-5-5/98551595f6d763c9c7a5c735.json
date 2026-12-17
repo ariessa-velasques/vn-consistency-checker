@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Otávio e Mirela abriram a casa de praia\"},{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Otávio e Mirela abriram a casa de praia\"},{\"character\":\"Tia Celeste\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"já estava com o café passado\"}],\"life_status\":[{\"character\":\"pai\",\"status\":\"dead\",\"kind\":\"reference\",\"line\":6,\"evidence\":\"Uma semana depois do enterro do pai\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 887,
+ "input_tokens": 3634,
+ "cli_cost_usd": 0.00069206,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.2,
+ "date": "2026-12-17T02:22:39+00:00",
+ "cost_usd": 0.0008069
+}

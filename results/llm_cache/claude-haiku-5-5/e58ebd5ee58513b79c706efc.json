@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Domingo era dia de frango com quiabo na casa da mãe\"},{\"character\":\"Rafael\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Rafael esperou todo mundo se servir.\"},{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Dona Lourdes continuou mexendo o arroz\"},{\"character\":\"Tânia\",\"mode\":\"physical\",\"line\":11,\"evidence\":\"Vai, Rafa.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Rafael\",\"to\":\"away\",\"place\":\"Lisboa\",\"line\":7,\"evidence\":\"Consegui o emprego em Lisboa. Contrato de três anos.\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 289,
+ "input_tokens": 3644,
+ "cli_cost_usd": 0.0008731,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.33,
+ "date": "2026-12-17T02:21:33+00:00",
+ "cost_usd": 0.0005089000000000001
+}

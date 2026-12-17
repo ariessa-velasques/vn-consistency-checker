@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Norma\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Norma acreditou nele\"},{\"character\":\"Leônidas\",\"mode\":\"physical\",\"line\":59,\"evidence\":\"Se a senhora me prender, não chego vivo ao julgamento.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 873,
+ "input_tokens": 3564,
+ "cli_cost_usd": 0.00067106,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.66,
+ "date": "2026-12-17T02:22:36+00:00",
+ "cost_usd": 0.0007929000000000001
+}

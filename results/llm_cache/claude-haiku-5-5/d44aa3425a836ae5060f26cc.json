@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_ponte\", \"subject\": \"final da ponte\", \"message\": \"O label final_ponte tem return, mas nenhum caminho a partir de start chega a ele, pois não há jump nem menu que o alcance.\", \"evidence\": [\"label final_ponte:\", \"L80: \\\"No meio da ponte, o trem parou por conta própria. Lá embaixo, o rio não se via, só se ouvia.\\\"\"]}, {\"category\": \"E6\", \"node\": \"estacao\", \"subject\": \"coronel Prado\", \"message\": \"Prado morre em corredor (Agnes fecha seus olhos e cobre o corpo) e, em todos os caminhos depois disso, reaparece vivo na estação sem explicação.\", \"evidence\": [\"L31: \\\"Prado estava recostado no leito, com a xícara ainda morna no pires. Agnes fechou-lhe os olhos e puxou o lençol até em cima.\\\"\", \"L64: \\\"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\\\"\"]}, {\"category\": \"E10\", \"node\": \"vagao_leito\", \"subject\": \"gotas para o coração\", \"message\": \"Agnes usa as gotas de Miriam em vagao_leito, mas no caminho pelo restaurante ela nunca as obteve, pois o vidrinho só aparece no ramo da cabine.\", \"evidence\": [\"L24: \\\"No banco ficou um vidrinho de gotas para o coração. Agnes o guardou na bolsa para devolver assim que a visse.\\\"\", \"L53: \\\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua. Esperou. A cor foi voltando, devagar.\\\"\"]}]}",
+ "output_tokens": 3175,
+ "input_tokens": 3935,
+ "cli_cost_usd": 0.0021197,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 19.32,
+ "date": "2026-12-17T02:13:29+00:00",
+ "cost_usd": 0.001981
+}

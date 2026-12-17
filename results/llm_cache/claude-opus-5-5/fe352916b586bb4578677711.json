@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 74, \"evidence\": \"Vaga doze. Vazia faz mês.\"}, {\"character\": \"Vigia\", \"mode\": \"physical\", \"line\": 75, \"evidence\": \"Foi o que eu disse.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 220,
+ "input_tokens": 2396,
+ "cli_cost_usd": 0.0122734,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.53,
+ "date": "2026-12-17T02:14:29+00:00",
+ "cost_usd": 0.013984
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":58,\"evidence\":\"Entramos correndo.\"},{\"character\":\"Valter\",\"mode\":\"physical\",\"line\":59,\"evidence\":\"Valter arrastou o banco mais pesado contra a porta\"},{\"character\":\"Nádia\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Silêncio agora. Silêncio.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 712,
+ "input_tokens": 3565,
+ "cli_cost_usd": 0.00059076,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.64,
+ "date": "2026-12-17T02:23:52+00:00",
+ "cost_usd": 0.0007125
+}

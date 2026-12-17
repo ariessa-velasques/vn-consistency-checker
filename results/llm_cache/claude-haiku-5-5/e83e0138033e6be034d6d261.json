@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"Tia Celeste\", \"mode\": \"physical\", \"line\": 38, \"evidence\": \"tia Celeste embrulhou as panelas em jornal\"}],\n  \"life_status\": [],\n  \"locations\": [{\"character\": \"Tia Celeste\", \"to\": \"away\", \"place\": \"\", \"line\": 40, \"evidence\": \"subiu sem olhar para o mar\"}],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 924,
+ "input_tokens": 2574,
+ "cli_cost_usd": 0.0007016699999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.02,
+ "date": "2026-12-17T02:17:39+00:00",
+ "cost_usd": 0.0007194000000000001
+}

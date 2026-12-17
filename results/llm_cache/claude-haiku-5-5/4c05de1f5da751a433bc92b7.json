@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 50, \"evidence\": \"Adormeci no sofá com a televisão ligada.\"},\n    {\"character\": \"Jô\", \"mode\": \"physical\", \"line\": 50, \"evidence\": \"Jô estava sentada no braço do móvel, descascando uma tangerina.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1398,
+ "input_tokens": 2507,
+ "cli_cost_usd": 0.00092527,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.14,
+ "date": "2026-12-17T02:18:10+00:00",
+ "cost_usd": 0.0009497
+}

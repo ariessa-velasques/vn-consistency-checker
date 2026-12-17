@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 25, \"evidence\": \"apesar dos meus avisos sobre a alfândega.\"}, {\"character\": \"Dona Lourdes\", \"mode\": \"physical\", \"line\": 25, \"evidence\": \"a mãe enfiou um pote de doce de leite na mochila dele\"}, {\"character\": \"Rafael\", \"mode\": \"physical\", \"line\": 26, \"evidence\": \"São três anos. Passa voando.\"}], \"life_status\": [], \"locations\": [{\"character\": \"Rafael\", \"to\": \"away\", \"place\": \"\", \"line\": 27, \"evidence\": \"O avião subiu às dez e quarenta.\"}], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 1806,
+ "input_tokens": 2538,
+ "cli_cost_usd": 0.00113547,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.25,
+ "date": "2026-12-17T02:16:32+00:00",
+ "cost_usd": 0.0011568
+}

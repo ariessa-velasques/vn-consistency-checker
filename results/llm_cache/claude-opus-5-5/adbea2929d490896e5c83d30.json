@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Teo\", \"mode\": \"physical\", \"line\": 59, \"evidence\": \"Teo voltou com a gravata no bolso\"}, {\"character\": \"Marli\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Ele sai às quatro.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Teo\", \"emotion\": \"alegria\", \"valence\": \"positive\", \"intensity\": \"strong\", \"line\": 59, \"evidence\": \"um sorriso que não cabia na rua\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 195,
+ "input_tokens": 2413,
+ "cli_cost_usd": 0.0119094,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.27,
+ "date": "2026-12-17T02:14:19+00:00",
+ "cost_usd": 0.013552
+}

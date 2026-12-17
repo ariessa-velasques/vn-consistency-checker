@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Mirela veio cantarolando da cozinha\"},{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":62,\"evidence\":\"Beberam olhando a maré\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Mirela\",\"emotion\":\"carinho\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":60,\"evidence\":\"Deu um beijo no retrato do pai\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1154,
+ "input_tokens": 3618,
+ "cli_cost_usd": 0.0008223600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.51,
+ "date": "2026-12-17T02:23:46+00:00",
+ "cost_usd": 0.0009387999999999999
+}

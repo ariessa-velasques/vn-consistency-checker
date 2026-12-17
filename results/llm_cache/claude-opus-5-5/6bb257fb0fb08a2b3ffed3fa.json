@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Burgomestre\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Coincidência nenhuma. Ele roubou o nosso fogo!\"},{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Cora, que acordava às três para fazer pão, achou que valia perguntar ao dragão.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Burgomestre\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":8,\"evidence\":\"Ele roubou o nosso fogo!\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 533,
+ "input_tokens": 3577,
+ "cli_cost_usd": 0.0196432,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.53,
+ "date": "2026-12-17T02:19:09+00:00",
+ "cost_usd": 0.024968
+}

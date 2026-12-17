@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Elza\", \"mode\": \"physical\", \"line\": 26, \"evidence\": \"ele tocou para Elza\"}, {\"character\": \"Firmino\", \"mode\": \"remote\", \"line\": 27, \"evidence\": \"Mana? É o Firmino, aqui de Belém!\"}], \"life_status\": [], \"locations\": [{\"character\": \"Firmino\", \"to\": \"away\", \"line\": 27, \"evidence\": \"aqui de Belém! Arrumei serviço no porto.\"}], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 319,
+ "input_tokens": 2344,
+ "cli_cost_usd": 0.014477,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.69,
+ "date": "2026-12-17T02:09:14+00:00",
+ "cost_usd": 0.015756
+}

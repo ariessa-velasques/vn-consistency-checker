@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 73, \"evidence\": \"A corda caiu na água sem fazer barulho.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 93,
+ "input_tokens": 2431,
+ "cli_cost_usd": 0.00025757,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.79,
+ "date": "2026-12-17T02:17:27+00:00",
+ "cost_usd": 0.00028960000000000005
+}

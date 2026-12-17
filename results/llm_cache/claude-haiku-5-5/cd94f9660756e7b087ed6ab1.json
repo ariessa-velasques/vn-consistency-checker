@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":46,\"evidence\":\"Passei a tarde em cima de uma escada\"},{\"character\":\"Professora Marta\",\"mode\":\"physical\",\"line\":47,\"evidence\":\"Um pouco mais para a esquerda. A outra esquerda.\"},{\"character\":\"Júlio\",\"mode\":\"physical\",\"line\":48,\"evidence\":\"Lá embaixo, Júlio atravessou o pátio\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 614,
+ "input_tokens": 3549,
+ "cli_cost_usd": 0.00053856,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.07,
+ "date": "2026-12-17T02:22:19+00:00",
+ "cost_usd": 0.0006619000000000001
+}

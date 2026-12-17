@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":86,\"evidence\":\"Esses eu conheço.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":87,\"evidence\":\"Fiquei do lado dela até a última página.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1136,
+ "input_tokens": 3506,
+ "cli_cost_usd": 0.0007909600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.77,
+ "date": "2026-12-17T02:23:20+00:00",
+ "cost_usd": 0.0009186
+}

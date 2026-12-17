@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Tia Celeste\", \"mode\": \"physical\", \"line\": 71, \"evidence\": \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas, uma para cada mão estendida.\"}, {\"character\": \"Otávio\", \"mode\": \"physical\", \"line\": 72, \"evidence\": \"ot \\\"O mar está subindo. Daqui a cem anos, isso aqui é peixe.\\\"\"}, {\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 73, \"evidence\": \"mi \\\"Então senta logo.\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 231,
+ "input_tokens": 2499,
+ "cli_cost_usd": 0.00034017,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.43,
+ "date": "2026-12-17T02:18:10+00:00",
+ "cost_usd": 0.0003654
+}

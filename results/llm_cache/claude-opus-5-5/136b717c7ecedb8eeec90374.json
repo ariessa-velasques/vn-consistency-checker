@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Júlio\",\"mode\":\"physical\",\"line\":52,\"evidence\":\"Júlio abriu espaço no banco\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":52,\"evidence\":\"passou o braço pelos meus ombros\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Júlio\",\"emotion\":\"carinho\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":52,\"evidence\":\"passou o braço pelos meus ombros e encheu minha mão de amendoim\"},{\"character\":\"Júlio\",\"emotion\":\"alegria\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":53,\"evidence\":\"Melhor dupla desta escola.\"}],\"resolutions\":[],\"objects\":[{\"name\":\"lanterna\",\"action\":\"acquire\",\"line\":54,\"evidence\":\"Alguém começou a distribuir as lanternas, uma para cada um.\"}]}",
+ "output_tokens": 491,
+ "input_tokens": 3621,
+ "cli_cost_usd": 0.0191552,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.2,
+ "date": "2026-12-17T02:19:49+00:00",
+ "cost_usd": 0.024304
+}

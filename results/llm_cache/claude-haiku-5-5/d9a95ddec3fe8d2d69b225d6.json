@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Agnes\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"Agnes percorreu a fila com a lanterna do chefe do trem\"}, {\"character\": \"Baltazar\", \"mode\": \"physical\", \"line\": 63, \"evidence\": \"Baltazar mandou descer todo mundo para a contagem.\"}, {\"character\": \"Coronel Prado\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"}, {\"character\": \"Miriam\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"Miriam enrolada na manta\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"lanterna\", \"action\": \"use\", \"line\": 64, \"evidence\": \"Agnes percorreu a fila com a lanterna do chefe do trem\"}]}",
+ "output_tokens": 319,
+ "input_tokens": 2537,
+ "cli_cost_usd": 0.00039177,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.33,
+ "date": "2026-12-17T02:18:33+00:00",
+ "cost_usd": 0.00041320000000000007
+}

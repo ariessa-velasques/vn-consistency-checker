@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Leônidas\", \"mode\": \"memory\", \"line\": 8, \"evidence\": \"O carro do empresário Leônidas Bastos despencou do píer na sexta.\"}, {\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 9, \"evidence\": \"o caso caiu na mesa da inspetora Norma\"}], \"life_status\": [{\"character\": \"Leônidas\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 8, \"evidence\": \"No domingo, enterraram um caixão lacrado.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"bilhete\", \"action\": \"acquire\", \"line\": 9, \"evidence\": \"com o bilhete nervoso de uma seguradora grampeado em cima.\"}]}",
+ "output_tokens": 268,
+ "input_tokens": 2516,
+ "cli_cost_usd": 0.0006370000000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.54,
+ "date": "2026-12-17T02:16:06+00:00",
+ "cost_usd": 0.00038560000000000005
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Dona Cida\", \"mode\": \"physical\", \"line\": 57, \"evidence\": \"Dona Cida montou a festa no quintal\"}, {\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 58, \"evidence\": \"Murilo ficou encarregado da fogueira e de não queimar o varal.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 152,
+ "input_tokens": 2477,
+ "cli_cost_usd": 0.00029627,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.56,
+ "date": "2026-12-17T02:18:16+00:00",
+ "cost_usd": 0.00032370000000000006
+}

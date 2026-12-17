@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 70, \"evidence\": \"Desci os quatro degraus que faltavam.\"}, {\"character\": \"Duda\", \"mode\": \"physical\", \"line\": 71, \"evidence\": \"Duda ainda chama o meu nome, de vez em quando.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 282,
+ "input_tokens": 2427,
+ "cli_cost_usd": 0.0137614,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.14,
+ "date": "2026-12-17T02:14:30+00:00",
+ "cost_usd": 0.015348
+}

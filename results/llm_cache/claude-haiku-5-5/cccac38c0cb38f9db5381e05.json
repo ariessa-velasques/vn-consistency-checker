@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Comandante Adra\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"ad \\\"Se a automação cair, você vai precisar disto. Decore, não anote.\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"sequência de desligamento\", \"action\": \"acquire\", \"line\": 18, \"evidence\": \"Ela ditou a sequência de desligamento: doze dígitos e uma letra.\"}]}",
+ "output_tokens": 986,
+ "input_tokens": 2459,
+ "cli_cost_usd": 0.00070967,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.62,
+ "date": "2026-12-17T02:16:15+00:00",
+ "cost_usd": 0.0007389
+}

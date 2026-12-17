@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 38, \"evidence\": \"Dedé prendeu a respiração e inclinou a leiteira.\"}, {\"character\": \"Teo\", \"mode\": \"physical\", \"line\": 39, \"evidence\": \"Isso é para mim?\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"leiteira\", \"action\": \"use\", \"line\": 38, \"evidence\": \"Dedé prendeu a respiração e inclinou a leiteira.\"}]}",
+ "output_tokens": 192,
+ "input_tokens": 2443,
+ "cli_cost_usd": 0.00030947000000000006,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.84,
+ "date": "2026-12-17T02:16:36+00:00",
+ "cost_usd": 0.00034030000000000003
+}

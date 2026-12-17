@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Paula\",\"mode\":\"physical\",\"line\":37,\"evidence\":\"Paula rodopiava diante do espelho do camarim\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Paula\",\"emotion\":\"euforia\",\"valence\":\"positive\",\"intensity\":\"strong\",\"line\":38,\"evidence\":\"Nasci para usar isto! Mal posso esperar para as luzes acenderem.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 164,
+ "input_tokens": 3587,
+ "cli_cost_usd": 0.0123432,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.86,
+ "date": "2026-12-17T02:20:39+00:00",
+ "cost_usd": 0.017628
+}

@@ -1,0 +1,644 @@
+{
+ "script": "s11_casa_de_praia.rpy",
+ "mode": "few_shot",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E8",
+   "node": "sala",
+   "message": "Mirela vai de nojo em 'sotao' para carinho em 'sala' sem explicação.",
+   "subject": "Mirela",
+   "path": [
+    "start",
+    "varanda",
+    "mare",
+    "sotao",
+    "sala"
+   ],
+   "evidence": [
+    "Eu tenho nojo dele, Otávio. Nojo.",
+    "Deu um beijo no retrato do pai"
+   ],
+   "dismissed": false,
+   "id": "bf4a26bbec"
+  },
+  {
+   "category": "E7",
+   "node": "final_rede",
+   "message": "Tia Celeste parte em 'mare' e aparece em 'final_rede' sem ter voltado.",
+   "subject": "Tia Celeste",
+   "path": [
+    "start",
+    "varanda",
+    "mare",
+    "telhado",
+    "sala",
+    "final_rede"
+   ],
+   "evidence": [
+    "subiu sem olhar para o mar",
+    "Tia Celeste passou o café"
+   ],
+   "dismissed": false,
+   "id": "117c07cc2d"
+  }
+ ],
+ "stats": {
+  "requests": 10,
+  "invalid_json": 0,
+  "facts": 42,
+  "ungrounded": 1,
+  "calls": 10,
+  "input_tokens": 35805,
+  "output_tokens": 9243,
+  "cost_usd": 0.008202000000000001,
+  "latency_s": 88.99,
+  "models_used": [
+   "claude-haiku-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Uma semana depois do enterro do pai, Otávio e Mirela abriram a casa de praia. Tinha areia até dentro do açucareiro.\"\n\"Tia Celeste, que morava no chalé dos fundos havia vinte anos, já estava com o café passado.\"\nce \"Comam primeiro. Dinheiro se discute de barriga cheia.\"\not \"Tem um comprador, Mirela. Ele quer resposta.\"\nmenu:\n    \"Assinar a autorização de venda\":\n        jump cartorio\n    \"Deixar o comprador esperando\":\n        jump varanda",
+    "speakers": [
+     "Otávio",
+     "Tia Celeste"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "cartorio": {
+    "text": "\"Otávio assinou sem avisar. Mirela soube pelo rapaz do cartório.\"\nmi \"Você não esperou nem as flores murcharem!\"\n\"Ela jogou a pasta no peito dele. Tremia inteira.\"\nmi \"Não tenho mais irmão. Entendeu? Enterrei dois.\"\njump cozinha",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "cozinha": {
+    "text": "\"Ele passou a noite sentado do lado de fora do quarto dela. Lá pelas quatro, falou com a porta.\"\not \"Eu fiz errado. Estou devendo dinheiro e tive vergonha de contar. Me perdoa.\"\n\"A porta demorou, mas abriu. Conversaram até clarear, e ele rasgou a autorização na frente dela.\"\n\"De manhã Mirela fritou dois ovos e deu a ele o de gema inteira.\"\njump mare",
+    "speakers": [
+     "Otávio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 23
+   },
+   "varanda": {
+    "text": "\"Ficaram na varanda contando barcos, que era o que o pai fazia quando não queria decidir alguma coisa.\"\nmi \"Ele ia deixar a casa cair antes de vender.\"\not \"Ia. E ia dizer que o problema era a maresia.\"\n\"Riram baixo, os dois, sem olhar um para o outro.\"\njump mare",
+    "speakers": [
+     "Mirela",
+     "Otávio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 30
+   },
+   "mare": {
+    "text": "\"Naquela semana, tia Celeste embrulhou as panelas em jornal, deu o gato à vizinha e entregou o chalé ao novo inquilino.\"\nce \"A Lígia já pintou o quarto para mim. Amarelo. Recife é quente demais para amarelo, mas vá dizer isso a ela.\"\n\"O ônibus das seis parou na estrada. Ela beijou a testa de cada um e subiu sem olhar para o mar.\"\nmenu:\n    \"Consertar o telhado\":\n        jump telhado\n    \"Mexer nas coisas do pai\":\n        jump sotao",
+    "speakers": [
+     "Tia Celeste"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 37
+   },
+   "telhado": {
+    "text": "\"Trocaram quarenta telhas. Otávio descobriu que tinha medo de altura na vigésima.\"\nmi \"Desce daí, eu termino. Você segura a escada e me elogia.\"\n\"No fim da tarde, choveu. Só uma goteira. Consideraram vitória.\"\njump sala",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 47
+   },
+   "sotao": {
+    "text": "\"Num baú, embaixo das redes, Mirela achou um maço de cartas. Outra mulher, outra cidade, um menino chamado Davi.\"\n\"Leu todas em pé. Depois rasgou uma por uma, soluçando, com as mãos cheias de papel picado.\"\nmi \"Quarenta anos de mentira. Eu tenho nojo dele, Otávio. Nojo. Não fala o nome desse homem perto de mim.\"\njump sala",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 53
+   },
+   "sala": {
+    "text": "\"Mirela veio cantarolando da cozinha com uma garrafa de vinho. Deu um beijo no retrato do pai e o endireitou na parede.\"\nmi \"Ao melhor pai que alguém já teve! Anda, Otávio, levanta esse copo.\"\n\"Beberam olhando a maré. Faltava decidir o que fazer com a casa.\"\nmenu:\n    \"Ficar com ela\":\n        jump final_rede\n    \"Vender, de comum acordo\":\n        jump final_placa",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 59
+   },
+   "final_rede": {
+    "text": "\"Em dezembro penduraram a rede nova, e a casa encheu de gente.\"\n\"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas, uma para cada mão estendida.\"\not \"O mar está subindo. Daqui a cem anos, isso aqui é peixe.\"\nmi \"Então senta logo.\"\nreturn",
+    "speakers": [
+     "Mirela",
+     "Otávio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 69
+   },
+   "final_placa": {
+    "text": "\"A placa de vendida ficou torta, e nenhum dos dois quis arrumar.\"\n\"Mirela encheu um vidro com areia do açucareiro. Otávio trancou a porta e, por costume, escondeu a chave embaixo do vaso.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 76
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "cartorio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Assinar a autorização de venda",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "varanda",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Deixar o comprador esperando",
+    "line": 14
+   },
+   {
+    "from": "cartorio",
+    "to": "cozinha",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 21
+   },
+   {
+    "from": "cozinha",
+    "to": "mare",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 28
+   },
+   {
+    "from": "varanda",
+    "to": "mare",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 35
+   },
+   {
+    "from": "mare",
+    "to": "telhado",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Consertar o telhado",
+    "line": 43
+   },
+   {
+    "from": "mare",
+    "to": "sotao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Mexer nas coisas do pai",
+    "line": 45
+   },
+   {
+    "from": "telhado",
+    "to": "sala",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 51
+   },
+   {
+    "from": "sotao",
+    "to": "sala",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 57
+   },
+   {
+    "from": "sala",
+    "to": "final_rede",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ficar com ela",
+    "line": 65
+   },
+   {
+    "from": "sala",
+    "to": "final_placa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Vender, de comum acordo",
+    "line": 67
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 6,
+     "evidence": "Otávio e Mirela abriram a casa de praia",
+     "character": "Otávio",
+     "mode": "physical"
+    },
+    {
+     "line": 6,
+     "evidence": "Otávio e Mirela abriram a casa de praia",
+     "character": "Mirela",
+     "mode": "physical"
+    },
+    {
+     "line": 7,
+     "evidence": "já estava com o café passado",
+     "character": "Tia Celeste",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 6,
+     "evidence": "Uma semana depois do enterro do pai",
+     "character": "pai",
+     "status": "dead",
+     "kind": "reference"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "cartorio": {
+   "characters_present": [
+    {
+     "line": 17,
+     "evidence": "Otávio assinou sem avisar",
+     "character": "Otávio",
+     "mode": "physical"
+    },
+    {
+     "line": 17,
+     "evidence": "Mirela soube pelo rapaz do cartório",
+     "character": "Mirela",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 20,
+     "evidence": "Não tenho mais irmão. Entendeu? Enterrei dois.",
+     "character": "Mirela",
+     "status": "alive",
+     "kind": "event"
+    }
+   ],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 18,
+     "evidence": "Você não esperou nem as flores murcharem!",
+     "character": "Mirela",
+     "emotion": "raiva",
+     "valence": "negative",
+     "intensity": "strong"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "cozinha": {
+   "characters_present": [
+    {
+     "line": 24,
+     "evidence": "Ele passou a noite sentado do lado de fora do quarto dela",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 24,
+     "evidence": "do lado de fora do quarto dela",
+     "character": "Mirela",
+     "mode": "physical"
+    },
+    {
+     "line": 25,
+     "evidence": "Eu fiz errado.",
+     "character": "Otávio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [
+    {
+     "line": 26,
+     "evidence": "A porta demorou, mas abriu. Conversaram até clarear",
+     "character": "Mirela"
+    },
+    {
+     "line": 26,
+     "evidence": "ele rasgou a autorização na frente dela.",
+     "character": "Otávio"
+    }
+   ],
+   "objects": [
+    {
+     "line": 26,
+     "evidence": "ele rasgou a autorização na frente dela.",
+     "name": "autorização",
+     "action": "lose"
+    }
+   ]
+  },
+  "varanda": {
+   "characters_present": [
+    {
+     "line": 32,
+     "evidence": "Ele ia deixar a casa cair antes de vender.",
+     "character": "Mirela",
+     "mode": "physical"
+    },
+    {
+     "line": 33,
+     "evidence": "Ia. E ia dizer que o problema era a maresia.",
+     "character": "Otávio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 34,
+     "evidence": "Riram baixo, os dois",
+     "character": "Mirela",
+     "emotion": "riso",
+     "valence": "positive",
+     "intensity": "mild"
+    },
+    {
+     "line": 34,
+     "evidence": "Riram baixo, os dois",
+     "character": "Otávio",
+     "emotion": "riso",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "mare": {
+   "characters_present": [
+    {
+     "line": 38,
+     "evidence": "tia Celeste embrulhou as panelas em jornal",
+     "character": "Tia Celeste",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 40,
+     "evidence": "subiu sem olhar para o mar",
+     "character": "Tia Celeste",
+     "to": "away",
+     "place": ""
+    }
+   ],
+   "emotions": [
+    {
+     "line": 39,
+     "evidence": "Recife é quente demais para amarelo",
+     "character": "Tia Celeste",
+     "emotion": "irritação",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "telhado": {
+   "characters_present": [
+    {
+     "line": 48,
+     "evidence": "Otávio descobriu que tinha medo de altura na vigésima.",
+     "character": "Otávio",
+     "mode": "physical"
+    },
+    {
+     "line": 49,
+     "evidence": "Desce daí, eu termino.",
+     "character": "Mirela",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 48,
+     "evidence": "medo de altura na vigésima",
+     "character": "Otávio",
+     "emotion": "medo de altura",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "sotao": {
+   "characters_present": [
+    {
+     "line": 54,
+     "evidence": "Mirela achou um maço de cartas",
+     "character": "Mirela",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 55,
+     "evidence": "soluçando",
+     "character": "Mirela",
+     "emotion": "desespero",
+     "valence": "negative",
+     "intensity": "strong"
+    },
+    {
+     "line": 56,
+     "evidence": "Quarenta anos de mentira.",
+     "character": "Mirela",
+     "emotion": "raiva",
+     "valence": "negative",
+     "intensity": "strong"
+    },
+    {
+     "line": 56,
+     "evidence": "Eu tenho nojo dele, Otávio. Nojo.",
+     "character": "Mirela",
+     "emotion": "nojo",
+     "valence": "negative",
+     "intensity": "strong"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 54,
+     "evidence": "Mirela achou um maço de cartas",
+     "name": "maço de cartas",
+     "action": "acquire"
+    },
+    {
+     "line": 55,
+     "evidence": "Leu todas em pé",
+     "name": "maço de cartas",
+     "action": "use"
+    },
+    {
+     "line": 55,
+     "evidence": "rasgou uma por uma",
+     "name": "maço de cartas",
+     "action": "lose"
+    }
+   ]
+  },
+  "sala": {
+   "characters_present": [
+    {
+     "line": 60,
+     "evidence": "Mirela veio cantarolando da cozinha",
+     "character": "Mirela",
+     "mode": "physical"
+    },
+    {
+     "line": 62,
+     "evidence": "Beberam olhando a maré",
+     "character": "Otávio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 60,
+     "evidence": "Deu um beijo no retrato do pai",
+     "character": "Mirela",
+     "emotion": "carinho",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_rede": {
+   "characters_present": [
+    {
+     "line": 71,
+     "evidence": "Tia Celeste passou o café",
+     "character": "Tia Celeste",
+     "mode": "physical"
+    },
+    {
+     "line": 72,
+     "evidence": "O mar está subindo.",
+     "character": "Otávio",
+     "mode": "physical"
+    },
+    {
+     "line": 73,
+     "evidence": "Então senta logo.",
+     "character": "Mirela",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 71,
+     "evidence": "reclamou do pó",
+     "character": "Tia Celeste",
+     "emotion": "irritação",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_placa": {
+   "characters_present": [
+    {
+     "line": 78,
+     "evidence": "Mirela encheu um vidro com areia do açucareiro",
+     "character": "Mirela",
+     "mode": "physical"
+    },
+    {
+     "line": 78,
+     "evidence": "Otávio trancou a porta",
+     "character": "Otávio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 78,
+     "evidence": "escondeu a chave embaixo do vaso",
+     "name": "chave",
+     "action": "use"
+    }
+   ]
+  }
+ }
+}

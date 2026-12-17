@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 42, \"evidence\": \"Sovei massa até os braços reclamarem.\"}, {\"character\": \"mãe\", \"mode\": \"physical\", \"line\": 43, \"evidence\": \"a mãe tinha posto três pratos na mesa\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"protagonista\", \"emotion\": \"raiva contida\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 42, \"evidence\": \"ninguém estranha se você bate em alguma coisa\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 212,
+ "input_tokens": 2435,
+ "cli_cost_usd": 0.0124254,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.38,
+ "date": "2026-12-17T02:14:05+00:00",
+ "cost_usd": 0.01398
+}

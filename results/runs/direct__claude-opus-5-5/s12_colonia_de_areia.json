@@ -1,0 +1,266 @@
+{
+ "script": "s12_colonia_de_areia.rpy",
+ "mode": "direct",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E5",
+   "node": "votacao",
+   "message": "A condição do menu lê naomi_aliada, que nunca é atribuída nem declarada com default em nenhum caminho.",
+   "subject": "naomi_aliada",
+   "path": [],
+   "evidence": [
+    "\"Pedir que Naomi defenda a estufa\" if naomi_aliada:"
+   ],
+   "dismissed": false,
+   "id": "253600b972"
+  },
+  {
+   "category": "E9",
+   "node": "assembleia",
+   "message": "Ravi só morre no ramo 'espera'; no ramo 'comporta' ele entra vivo, mas a assembleia o trata como morto em ambos os caminhos.",
+   "subject": "Ravi",
+   "path": [],
+   "evidence": [
+    "go \"Antes da pauta, um minuto pelo nosso colega Ravi, que o deserto levou.\"",
+    "\"Abri. Entraram duas toneladas de poeira e, no meio delas, o Ravi, de joelhos.\""
+   ],
+   "dismissed": false,
+   "id": "36f42dc82a"
+  }
+ ],
+ "stats": {
+  "requests": 1,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 1,
+  "input_tokens": 3671,
+  "output_tokens": 398,
+  "cost_usd": 0.022644,
+  "latency_s": 7.75,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Em Marte, a tempestade não faz barulho de chuva. Faz barulho de lixa.\"\n\"Eu estava no controle da comporta leste quando o rádio chiou.\"\nrv \"Aqui é o Ravi. Estou a cem metros. Não enxergo a minha própria mão.\"\nna \"Se você abrir agora, entra areia no filtro de todo mundo. Pense bem.\"\nmenu:\n    \"Abrir a comporta\":\n        jump comporta\n    \"Esperar o vento baixar\":\n        jump espera",
+    "speakers": [
+     "Naomi",
+     "Ravi"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "comporta": {
+    "text": "\"Abri. Entraram duas toneladas de poeira e, no meio delas, o Ravi, de joelhos.\"\nrv \"Cem metros. Eu contei errado. Eram trezentos.\"\n\"Naomi cortou a luva rasgada e enfaixou a mão dele sem dizer que eu tinha feito bem. Sem dizer que eu tinha feito mal, também.\"\njump refeitorio",
+    "speakers": [
+     "Ravi"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 17
+   },
+   "espera": {
+    "text": "\"O vento baixou depois de nove horas. O rádio tinha parado na segunda.\"\n\"Seguimos o sinal do traje até uma duna que não existia na véspera. Cavamos em turnos.\"\n\"Naomi se ajoelhou, desligou o localizador e anotou um horário no caderno.\"\njump refeitorio",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 23
+   },
+   "refeitorio": {
+    "text": "\"No refeitório, a ração de água caiu para dois copos. Ninguém reclamou alto, o que era pior.\"\ngo \"Alguém nesta colônia está gastando mais do que declara. Quero saber quem, antes da assembleia.\"\nmenu:\n    \"Inspecionar a estufa\":\n        jump estufa\n    \"Ler os registros do encanamento\":\n        jump arquivo",
+    "speakers": [
+     "Governadora Peçanha"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 29
+   },
+   "estufa": {
+    "text": "\"Os tomates estavam lindos. Lindos demais. A terra chegava a brilhar de tão molhada.\"\nna \"Antes que pergunte: fui eu que autorizei. Sem tomate, escorbuto.\"\n\"Ela tinha razão, e ter razão não enchia copo.\"\njump assembleia",
+    "speakers": [
+     "Naomi"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 38
+   },
+   "arquivo": {
+    "text": "\"Três meses de números. Na quarta página, a residência oficial bebia por doze pessoas.\"\n$ viu_registros = True\n\"Reli a linha até ter certeza, e depois mais uma vez, até ter medo.\"\njump assembleia",
+    "speakers": [],
+    "flag_sets": {
+     "viu_registros": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 44
+   },
+   "assembleia": {
+    "text": "\"Todos os noventa e um lugares do salão estavam marcados. A governadora pediu silêncio.\"\ngo \"Antes da pauta, um minuto pelo nosso colega Ravi, que o deserto levou.\"\n\"Alguém tinha posto um capacete sobre a cadeira vazia. Durante um minuto, só se ouviu o filtro de ar.\"\njump votacao",
+    "speakers": [
+     "Governadora Peçanha"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 50
+   },
+   "votacao": {
+    "text": "go \"A proposta é simples. Racionar por mais um ano ou evacuar para a estação orbital.\"\n\"Os olhos foram parando em mim, um a um, porque eu ainda não tinha levantado a mão.\"\nmenu:\n    \"Ler em voz alta o consumo da residência oficial\" if viu_registros:\n        \"Li os números sem levantar a voz. Quando terminei, a governadora já tinha se sentado.\"\n        jump final_cupula\n    \"Pedir que Naomi defenda a estufa\" if naomi_aliada:\n        na \"Um ano. Me deem um ano e eu dou comida e água.\"\n        jump final_cupula\n    \"Votar pela evacuação\":\n        jump final_orbita",
+    "speakers": [
+     "Governadora Peçanha",
+     "Naomi"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "naomi_aliada",
+     "viu_registros"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 56
+   },
+   "final_cupula": {
+    "text": "\"No verão seguinte, a colônia elegeu um conselho de cinco e um tomateiro honorário.\"\n\"A água continuou pouca. Mas agora a conta ficava pregada na porta do refeitório, para quem quisesse ler.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 69
+   },
+   "final_orbita": {
+    "text": "\"Da estação, Marte parecia uma moeda esquecida no fundo do bolso.\"\nna \"Trouxe sementes. Não conte a ninguém.\"\n\"Não contei. Reguei, inclusive.\"\nreturn",
+    "speakers": [
+     "Naomi"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 74
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "comporta",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Abrir a comporta",
+    "line": 13
+   },
+   {
+    "from": "start",
+    "to": "espera",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Esperar o vento baixar",
+    "line": 15
+   },
+   {
+    "from": "comporta",
+    "to": "refeitorio",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 21
+   },
+   {
+    "from": "espera",
+    "to": "refeitorio",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 27
+   },
+   {
+    "from": "refeitorio",
+    "to": "estufa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Inspecionar a estufa",
+    "line": 34
+   },
+   {
+    "from": "refeitorio",
+    "to": "arquivo",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ler os registros do encanamento",
+    "line": 36
+   },
+   {
+    "from": "estufa",
+    "to": "assembleia",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 42
+   },
+   {
+    "from": "arquivo",
+    "to": "assembleia",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 48
+   },
+   {
+    "from": "assembleia",
+    "to": "votacao",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 54
+   },
+   {
+    "from": "votacao",
+    "to": "final_cupula",
+    "type": "choice",
+    "condition": "viu_registros",
+    "choice_text": "Ler em voz alta o consumo da residência oficial",
+    "line": 62
+   },
+   {
+    "from": "votacao",
+    "to": "final_cupula",
+    "type": "choice",
+    "condition": "naomi_aliada",
+    "choice_text": "Pedir que Naomi defenda a estufa",
+    "line": 65
+   },
+   {
+    "from": "votacao",
+    "to": "final_orbita",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Votar pela evacuação",
+    "line": 67
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Juno\",\"mode\":\"physical\",\"line\":69,\"evidence\":\"Juno foi na frente, testando o chão com a ponta da bota\"},{\"character\":\"Comandante Adra\",\"mode\":\"physical\",\"line\":70,\"evidence\":\"Acordem os outros. Com calma.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 140,
+ "input_tokens": 3509,
+ "cli_cost_usd": 0.0112392,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.51,
+ "date": "2026-12-17T02:19:57+00:00",
+ "cost_usd": 0.016836
+}

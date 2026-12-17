@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":47,\"evidence\":\"Digitei os doze dígitos sem errar\"},{\"character\":\"VEGA\",\"mode\":\"remote\",\"line\":48,\"evidence\":\"É um erre.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 123,
+ "input_tokens": 3508,
+ "cli_cost_usd": 0.00028486,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.96,
+ "date": "2026-12-17T02:22:23+00:00",
+ "cost_usd": 0.0004123
+}

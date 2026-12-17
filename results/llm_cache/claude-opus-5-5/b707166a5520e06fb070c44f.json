@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 38, \"evidence\": \"Dedé prendeu a respiração e inclinou a leiteira.\"}, {\"character\": \"Teo\", \"mode\": \"physical\", \"line\": 39, \"evidence\": \"Isso é para mim?\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Dedé\", \"emotion\": \"carinho\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 40, \"evidence\": \"É para dar sorte. Ou para dar risada, o que vier primeiro.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 215,
+ "input_tokens": 2423,
+ "cli_cost_usd": 0.0123894,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.45,
+ "date": "2026-12-17T02:14:01+00:00",
+ "cost_usd": 0.013992
+}

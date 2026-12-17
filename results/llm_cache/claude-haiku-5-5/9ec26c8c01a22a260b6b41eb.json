@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Capitã Inês\", \"mode\": \"physical\", \"line\": 81, \"evidence\": \"Então estamos ricos, menino.\"},\n    {\"character\": \"Pipo\", \"mode\": \"physical\", \"line\": 82, \"evidence\": \"De água, capitã?\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 616,
+ "input_tokens": 2500,
+ "cli_cost_usd": 0.00053287,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.99,
+ "date": "2026-12-17T02:18:43+00:00",
+ "cost_usd": 0.000558
+}

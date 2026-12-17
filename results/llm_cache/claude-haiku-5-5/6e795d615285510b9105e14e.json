@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":22,\"evidence\":\"Abri a gaveta do Brahms\"},{\"character\":\"Maestro Anselmo\",\"mode\":\"memory\",\"line\":23,\"evidence\":\"o maestro batia o compasso na minha cadeira\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"partitura\",\"action\":\"acquire\",\"line\":25,\"evidence\":\"levei a partitura comigo\"}]}",
+ "output_tokens": 1457,
+ "input_tokens": 3608,
+ "cli_cost_usd": 0.00097186,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.84,
+ "date": "2026-12-17T02:23:19+00:00",
+ "cost_usd": 0.0010892999999999999
+}

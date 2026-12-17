@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"Voltei ao conservatório depois de doze anos\"},{\"character\":\"Maestro Anselmo\",\"mode\":\"memory\",\"line\":7,\"evidence\":\"o concerto em memória do maestro Anselmo\"},{\"character\":\"Paula\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Paula, a violinista que tocaria comigo, ainda não tinha chegado.\"}],\"life_status\":[{\"character\":\"Maestro Anselmo\",\"status\":\"dead\",\"kind\":\"reference\",\"line\":7,\"evidence\":\"que nos deixou na primavera passada\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 249,
+ "input_tokens": 3600,
+ "cli_cost_usd": 0.00036626000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.14,
+ "date": "2026-12-17T02:23:00+00:00",
+ "cost_usd": 0.0004845
+}

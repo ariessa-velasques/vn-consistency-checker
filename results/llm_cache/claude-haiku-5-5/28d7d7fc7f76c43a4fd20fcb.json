@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Pipo\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Capitã, eu ouvi falar de um mercado.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"mapa da ilha de Orun\",\"action\":\"acquire\",\"line\":7,\"evidence\":\"Inês tinha um mapa da ilha de Orun\"}]}",
+ "output_tokens": 904,
+ "input_tokens": 3602,
+ "cli_cost_usd": 0.00069416,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.94,
+ "date": "2026-12-17T02:22:59+00:00",
+ "cost_usd": 0.0008122
+}

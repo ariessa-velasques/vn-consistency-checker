@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Damião\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"O veio desce mais.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Firmino\",\"to\":\"away\",\"line\":7,\"evidence\":\"tinha ido tentar a vida em Belém\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 123,
+ "input_tokens": 3446,
+ "cli_cost_usd": 0.03002,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.58,
+ "date": "2026-12-17T02:09:39+00:00",
+ "cost_usd": 0.016244
+}

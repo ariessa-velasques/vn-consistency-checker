@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 37, \"evidence\": \"Pelo vidro, vi a válvula girar, um quarto de volta de cada vez.\"}, {\"character\": \"Juno\", \"mode\": \"physical\", \"line\": 38, \"evidence\": \"Juno encostou a luva do outro lado do vidro, na altura da minha mão.\"}, {\"character\": \"VEGA\", \"mode\": \"remote\", \"line\": 39, \"evidence\": \"ve Sinais vitais do engenheiro: ausentes.\"}], \"life_status\": [{\"character\": \"Juno\", \"status\": \"dead\", \"kind\": \"event\", \"line\": 39, \"evidence\": \"Sinais vitais do engenheiro: ausentes.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 1936,
+ "input_tokens": 2561,
+ "cli_cost_usd": 0.00120507,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 15.3,
+ "date": "2026-12-17T02:16:52+00:00",
+ "cost_usd": 0.0012240999999999999
+}

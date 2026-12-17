@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"Cora\", \"mode\": \"physical\", \"line\": 24, \"evidence\": \"Dragão caprichoso. Já é mais do que posso dizer do burgomestre.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 531,
+ "input_tokens": 2461,
+ "cli_cost_usd": 0.00048257000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.5,
+ "date": "2026-12-17T02:16:24+00:00",
+ "cost_usd": 0.0005116000000000001
+}

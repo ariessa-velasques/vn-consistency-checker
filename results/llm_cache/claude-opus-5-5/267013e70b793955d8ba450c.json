@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Damião\", \"mode\": \"physical\", \"line\": 21, \"evidence\": \"Damião reclamou de cada uma.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Damião\", \"emotion\": \"incômodo\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 21, \"evidence\": \"Damião reclamou de cada uma.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 151,
+ "input_tokens": 2383,
+ "cli_cost_usd": 0.010789400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.27,
+ "date": "2026-12-17T02:11:07+00:00",
+ "cost_usd": 0.012552
+}

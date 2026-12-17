@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":61,\"evidence\":\"Eu e Caio trocávamos respostas\"},{\"character\":\"Caio\",\"mode\":\"physical\",\"line\":61,\"evidence\":\"Eu e Caio trocávamos respostas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"protagonista\",\"emotion\":\"riso\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":63,\"evidence\":\"Eu ri\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 810,
+ "input_tokens": 3518,
+ "cli_cost_usd": 0.00063036,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.29,
+ "date": "2026-12-17T02:22:41+00:00",
+ "cost_usd": 0.0007568
+}

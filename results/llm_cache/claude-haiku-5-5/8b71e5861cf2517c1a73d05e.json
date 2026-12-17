@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Capitã Inês\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"ine \\\"Quanto?\\\"\"}, {\"character\": \"a velha\", \"mode\": \"physical\", \"line\": 16, \"evidence\": \"Uma velha sem sobrancelhas vendia bússolas de osso.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"bússola de osso\", \"action\": \"acquire\", \"line\": 18, \"evidence\": \"Inês achou barato e amarrou a bússola no cinto.\"}, {\"name\": \"anel do primeiro marido\", \"action\": \"lose\", \"line\": 18, \"evidence\": \"Custou o anel do primeiro marido.\"}]}",
+ "output_tokens": 1205,
+ "input_tokens": 2471,
+ "cli_cost_usd": 0.00082157,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.97,
+ "date": "2026-12-17T02:17:43+00:00",
+ "cost_usd": 0.0008496
+}

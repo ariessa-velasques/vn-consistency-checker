@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Clarice\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"Detetive? O Osvaldo e as suas ideias.\"},{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":21,\"evidence\":\"Helena guardou a chave no bolso do casaco.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"chavinha de prata\",\"action\":\"acquire\",\"line\":21,\"evidence\":\"Helena guardou a chave no bolso do casaco.\"}]}",
+ "output_tokens": 1265,
+ "input_tokens": 3582,
+ "cli_cost_usd": 0.0008706600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.82,
+ "date": "2026-12-17T02:21:45+00:00",
+ "cost_usd": 0.0009907
+}

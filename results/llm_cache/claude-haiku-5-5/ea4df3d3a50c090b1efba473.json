@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Naomi\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"Trouxe sementes. Não conte a ninguém.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":77,\"evidence\":\"Não contei. Reguei, inclusive.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"sementes\",\"action\":\"acquire\",\"line\":76,\"evidence\":\"Trouxe sementes\"}]}",
+ "output_tokens": 1141,
+ "input_tokens": 3501,
+ "cli_cost_usd": 0.00079246,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.76,
+ "date": "2026-12-17T02:23:57+00:00",
+ "cost_usd": 0.0009206
+}

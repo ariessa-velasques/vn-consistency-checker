@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Rafael\",\"mode\":\"remote\",\"line\":57,\"evidence\":\"Ele atendeu no terceiro toque\"},{\"character\":\"Tânia\",\"mode\":\"remote\",\"line\":59,\"evidence\":\"Desde quinta.\"},{\"character\":\"protagonista\",\"mode\":\"remote\",\"line\":60,\"evidence\":\"Ouvi meu irmão respirar do outro lado do oceano\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1506,
+ "input_tokens": 3555,
+ "cli_cost_usd": 0.00098576,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.01,
+ "date": "2026-12-17T02:22:39+00:00",
+ "cost_usd": 0.0011085
+}

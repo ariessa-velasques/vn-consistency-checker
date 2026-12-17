@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Lívia\", \"mode\": \"physical\", \"line\": 48, \"evidence\": \"lv \\\"Trabalho. E bilhete em livro dá multa, sabia?\\\"\"}, {\"character\": \"Heitor\", \"mode\": \"physical\", \"line\": 49, \"evidence\": \"ht \\\"Quanto?\\\"\"}, {\"character\": \"Seu Amauri\", \"mode\": \"physical\", \"line\": 51, \"evidence\": \"\\\"Seu Amauri preencheu a última linha das cruzadas e anotou a data no calendário.\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"bilhete\", \"action\": \"use\", \"line\": 48, \"evidence\": \"lv \\\"Trabalho. E bilhete em livro dá multa, sabia?\\\"\"}]}",
+ "output_tokens": 278,
+ "input_tokens": 2464,
+ "cli_cost_usd": 0.00035667,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.58,
+ "date": "2026-12-17T02:18:07+00:00",
+ "cost_usd": 0.0003854
+}

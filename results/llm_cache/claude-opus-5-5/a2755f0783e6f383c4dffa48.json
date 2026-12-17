@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Osvaldo\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"Um brinde ao patrão, então.\"},{\"character\":\"Dr. Tito\",\"mode\":\"physical\",\"line\":34,\"evidence\":\"Não há pulso. Está morto.\"}],\"life_status\":[{\"character\":\"Osvaldo\",\"status\":\"dead\",\"kind\":\"event\",\"line\":34,\"evidence\":\"Não há pulso. Está morto.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 521,
+ "input_tokens": 3604,
+ "cli_cost_usd": 0.019619199999999996,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.7,
+ "date": "2026-12-17T02:19:30+00:00",
+ "cost_usd": 0.024836
+}

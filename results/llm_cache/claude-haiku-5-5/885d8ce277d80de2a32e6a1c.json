@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 59, \"evidence\": \"Encostei a cabeça na tampa do piano e cochilei.\"},\n    {\"character\": \"Maestro Anselmo\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"O maestro mexia o chá com a colher de sempre.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 782,
+ "input_tokens": 2539,
+ "cli_cost_usd": 0.00062367,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.98,
+ "date": "2026-12-17T02:18:35+00:00",
+ "cost_usd": 0.0006449
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Iara\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Iara e Bram chegaram ao rio\"},{\"character\":\"Bram\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Iara e Bram chegaram ao rio\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Cruzar a ponte e cortar as cordas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 178,
+ "input_tokens": 3609,
+ "cli_cost_usd": 0.00033256,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.56,
+ "date": "2026-12-17T02:21:33+00:00",
+ "cost_usd": 0.00044990000000000004
+}

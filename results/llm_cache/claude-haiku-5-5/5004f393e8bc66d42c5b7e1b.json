@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 60, \"evidence\": \"Mirela veio cantarolando da cozinha com uma garrafa de vinho.\"},\n    {\"character\": \"Otávio\", \"mode\": \"physical\", \"line\": 62, \"evidence\": \"Beberam olhando a maré.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [\n    {\"character\": \"Mirela\", \"emotion\": \"afeto\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 61, \"evidence\": \"Ao melhor pai que alguém já teve!\"}\n  ],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1410,
+ "input_tokens": 2552,
+ "cli_cost_usd": 0.0009402700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.6,
+ "date": "2026-12-17T02:18:05+00:00",
+ "cost_usd": 0.0009602
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dedé\",\"mode\":\"physical\",\"line\":44,\"evidence\":\"Dedé não arriscou a máquina\"},{\"character\":\"Teo\",\"mode\":\"physical\",\"line\":45,\"evidence\":\"Nossa. Tem gosto de casa de alguém.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 134,
+ "input_tokens": 3463,
+ "cli_cost_usd": 0.0107512,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.75,
+ "date": "2026-12-17T02:19:36+00:00",
+ "cost_usd": 0.016532
+}

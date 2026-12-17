@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":79,\"evidence\":\"que eu faço para a família\"},{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":80,\"evidence\":\"Está uma delícia. Quem fez?\"},{\"character\":\"Tânia\",\"mode\":\"physical\",\"line\":81,\"evidence\":\"Foi a senhora, mãe.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1494,
+ "input_tokens": 3506,
+ "cli_cost_usd": 0.0009699600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.03,
+ "date": "2026-12-17T02:23:11+00:00",
+ "cost_usd": 0.0010976
+}

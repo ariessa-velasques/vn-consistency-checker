@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Nádia\", \"mode\": \"physical\", \"line\": 7, \"evidence\": \"Nádia parou o carro embaixo dela.\"}, {\"character\": \"Valter\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Valter, que tinha sido monitor ali, conhecia cada pedra.\"}, {\"character\": \"Tomé\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Tomé só queria nadar.\"}], \"life_status\": [], \"locations\": [{\"character\": \"Nádia\", \"to\": \"back\", \"place\": \"Pedra Funda\", \"line\": 7, \"evidence\": \"Nádia parou o carro embaixo dela.\"}, {\"character\": \"Valter\", \"to\": \"back\", \"place\": \"Pedra Funda\", \"line\": 8, \"evidence\": \"Valter, que tinha sido monitor ali, conhecia cada pedra.\"}], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 316,
+ "input_tokens": 2536,
+ "cli_cost_usd": 0.00039007,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.45,
+ "date": "2026-12-17T02:17:23+00:00",
+ "cost_usd": 0.00041160000000000003
+}

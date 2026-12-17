@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Norma\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"Norma alisou no balcão o papel carimbado, com a data virada para ele. O homem leu duas vezes e coçou a nuca.\"},{\"character\":\"Vigia\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"vi \\\"Vaga doze? Não sei de nada. Está vazia faz mês.\\\"\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"papel carimbado\",\"action\":\"use\",\"line\":33,\"evidence\":\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\"}]}",
+ "output_tokens": 1120,
+ "input_tokens": 2591,
+ "cli_cost_usd": 0.00080307,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.75,
+ "date": "2026-12-17T02:16:39+00:00",
+ "cost_usd": 0.0008191
+}

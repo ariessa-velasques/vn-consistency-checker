@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Miriam\", \"mode\": \"physical\", \"line\": 23, \"evidence\": \"se desculpou pela confusão e saiu\"},\n    {\"character\": \"Agnes\", \"mode\": \"physical\", \"line\": 24, \"evidence\": \"Agnes o guardou na bolsa\"},\n    {\"character\": \"Coronel Prado\", \"mode\": \"remote\", \"line\": 25, \"evidence\": \"ouvia-se o coronel Prado reclamar do chá\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [\n    {\"name\": \"vidrinho de gotas para o coração\", \"action\": \"acquire\", \"line\": 24, \"evidence\": \"Agnes o guardou na bolsa\"}\n  ]\n}",
+ "output_tokens": 881,
+ "input_tokens": 2497,
+ "cli_cost_usd": 0.00066477,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.66,
+ "date": "2026-12-17T02:18:00+00:00",
+ "cost_usd": 0.0006902000000000001
+}

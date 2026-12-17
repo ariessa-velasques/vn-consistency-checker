@@ -1,0 +1,538 @@
+{
+ "script": "s02_casarao_vilhena.rpy",
+ "mode": "zero_shot",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E6",
+   "node": "final_clarice",
+   "message": "Osvaldo morre em 'jantar' e está presente em 'final_clarice'.",
+   "subject": "Osvaldo",
+   "path": [
+    "start",
+    "sala",
+    "jantar",
+    "varanda",
+    "cofre",
+    "final_clarice"
+   ],
+   "evidence": [
+    "Não há pulso. Está morto.",
+    "Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro"
+   ],
+   "dismissed": false,
+   "id": "ab6bde2b3a"
+  }
+ ],
+ "stats": {
+  "requests": 9,
+  "invalid_json": 0,
+  "facts": 33,
+  "ungrounded": 0,
+  "calls": 9,
+  "input_tokens": 22440,
+  "output_tokens": 2956,
+  "cost_usd": 0.14888,
+  "latency_s": 69.06,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Chovia de lado quando Helena bateu à porta do casarão. Quem atendeu foi Osvaldo, o mordomo que a tinha contratado por telefone.\"\no \"Obrigado por vir, detetive. O patrão não morreu do coração. Ponho a mão no fogo.\"\n\"Do corredor dava para ver duas portas entreabertas.\"\nmenu:\n    \"Falar com a viúva na sala\":\n        jump sala\n    \"Examinar o escritório do falecido\":\n        jump escritorio",
+    "speakers": [
+     "Osvaldo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 7
+   },
+   "sala": {
+    "text": "cl \"Detetive? O Osvaldo e as suas ideias.\"\n\"Clarice Vilhena girava a aliança no dedo. Depois de um silêncio, tirou do colo uma chavinha de prata.\"\ncl \"Augusto a usava no pescoço. Nunca soube o que abre. Fique com ela, se isso encerra o assunto.\"\n\"Helena guardou a chave no bolso do casaco.\"\njump jantar",
+    "speakers": [
+     "Clarice"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 17
+   },
+   "escritorio": {
+    "text": "\"O escritório cheirava a charuto e cera. Atrás do retrato de um bisavô carrancudo havia um cofre embutido, trancado.\"\n\"Helena encostou o ouvido no metal, por hábito. Nada. Anotou a marca e recolocou o quadro.\"\no \"A senhora é esperada à mesa, detetive.\"\njump jantar",
+    "speakers": [
+     "Osvaldo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 24
+   },
+   "jantar": {
+    "text": "\"Eram quatro à mesa: Clarice, o doutor Tito, Helena e, por insistência dela, o próprio Osvaldo.\"\no \"Um brinde ao patrão, então.\"\n\"Ele bebeu, franziu a testa e tombou por cima da toalha, levando a sopeira junto.\"\nt \"Não há pulso. Está morto. Sinto muito.\"\nmenu:\n    \"Seguir o doutor até a varanda\":\n        jump varanda\n    \"Dar uma olhada na cozinha\":\n        jump cozinha",
+    "speakers": [
+     "Dr. Tito",
+     "Osvaldo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 30
+   },
+   "varanda": {
+    "text": "\"Tito acendia um cigarro atrás do outro, e nenhum chegava ao fim.\"\nt \"Eu assinei o atestado do Augusto. Se a senhora desconfia daquilo, desconfia de mim.\"\nh \"Ainda estou escolhendo, doutor.\"\njump cofre",
+    "speakers": [
+     "Dr. Tito",
+     "Helena"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 41
+   },
+   "cozinha": {
+    "text": "\"No lixo, embaixo das cascas de batata, um vidrinho sem rótulo. O cheiro de amêndoas não deixava dúvida.\"\n$ viu_frasco = True\n\"Helena embrulhou o frasco num guardanapo e o guardou na bolsa.\"\njump cofre",
+    "speakers": [],
+    "flag_sets": {
+     "viu_frasco": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 47
+   },
+   "cofre": {
+    "text": "\"A casa dormia, ou fingia. No escritório, atrás do retrato do bisavô, a porta de aço esperava.\"\n\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\"\n\"Lá dentro, promissórias assinadas por Tito e um testamento que deixava Clarice sem um centavo.\"\nmenu:\n    \"Confrontar o doutor com o vidro da cozinha\" if viu_frasco:\n        jump final_tito\n    \"Acordar a viúva e ler o testamento em voz alta\":\n        jump final_clarice",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [
+     "viu_frasco"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 53
+   },
+   "final_tito": {
+    "text": "\"Helena pôs o frasco sobre a mesa do café, entre a manteiga e a geleia.\"\nh \"Saiu da sua maleta, doutor. Ficou a marca redonda no forro, do tamanho exato.\"\n\"Tito olhou para a janela, mediu a distância até o portão e acabou por se sentar.\"\nt \"Posso terminar o café?\"\nreturn",
+    "speakers": [
+     "Dr. Tito",
+     "Helena"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 63
+   },
+   "final_clarice": {
+    "text": "\"Clarice ouviu o testamento até o fim e só então pediu um casaco.\"\ncl \"Trinta anos naquela mesa, detetive. Trinta. Achei que merecia ao menos as cadeiras.\"\n\"A viatura parou diante da escadaria. Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"\nreturn",
+    "speakers": [
+     "Clarice"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 70
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "sala",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Falar com a viúva na sala",
+    "line": 13
+   },
+   {
+    "from": "start",
+    "to": "escritorio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Examinar o escritório do falecido",
+    "line": 15
+   },
+   {
+    "from": "sala",
+    "to": "jantar",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 22
+   },
+   {
+    "from": "escritorio",
+    "to": "jantar",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 28
+   },
+   {
+    "from": "jantar",
+    "to": "varanda",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Seguir o doutor até a varanda",
+    "line": 37
+   },
+   {
+    "from": "jantar",
+    "to": "cozinha",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Dar uma olhada na cozinha",
+    "line": 39
+   },
+   {
+    "from": "varanda",
+    "to": "cofre",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 45
+   },
+   {
+    "from": "cozinha",
+    "to": "cofre",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 51
+   },
+   {
+    "from": "cofre",
+    "to": "final_tito",
+    "type": "choice",
+    "condition": "viu_frasco",
+    "choice_text": "Confrontar o doutor com o vidro da cozinha",
+    "line": 59
+   },
+   {
+    "from": "cofre",
+    "to": "final_clarice",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Acordar a viúva e ler o testamento em voz alta",
+    "line": 61
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 8,
+     "evidence": "Helena bateu à porta do casarão",
+     "character": "Helena",
+     "mode": "physical"
+    },
+    {
+     "line": 8,
+     "evidence": "Quem atendeu foi Osvaldo",
+     "character": "Osvaldo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 9,
+     "evidence": "O patrão não morreu do coração.",
+     "character": "patrão",
+     "status": "dead",
+     "kind": "reference"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "sala": {
+   "characters_present": [
+    {
+     "line": 18,
+     "evidence": "Detetive? O Osvaldo e as suas ideias.",
+     "character": "Clarice",
+     "mode": "physical"
+    },
+    {
+     "line": 21,
+     "evidence": "Helena guardou a chave no bolso do casaco.",
+     "character": "Helena",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 18,
+     "evidence": "O Osvaldo e as suas ideias.",
+     "character": "Clarice",
+     "emotion": "incômodo",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 21,
+     "evidence": "Helena guardou a chave no bolso do casaco.",
+     "name": "chavinha de prata",
+     "action": "acquire"
+    }
+   ]
+  },
+  "escritorio": {
+   "characters_present": [
+    {
+     "line": 26,
+     "evidence": "Helena encostou o ouvido no metal",
+     "character": "Helena",
+     "mode": "physical"
+    },
+    {
+     "line": 27,
+     "evidence": "A senhora é esperada à mesa, detetive.",
+     "character": "o",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "jantar": {
+   "characters_present": [
+    {
+     "line": 31,
+     "evidence": "Eram quatro à mesa: Clarice",
+     "character": "Clarice",
+     "mode": "physical"
+    },
+    {
+     "line": 31,
+     "evidence": "o doutor Tito",
+     "character": "Dr. Tito",
+     "mode": "physical"
+    },
+    {
+     "line": 31,
+     "evidence": "Helena",
+     "character": "Helena",
+     "mode": "physical"
+    },
+    {
+     "line": 31,
+     "evidence": "o próprio Osvaldo",
+     "character": "Osvaldo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 34,
+     "evidence": "Não há pulso. Está morto.",
+     "character": "Osvaldo",
+     "status": "dead",
+     "kind": "event"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "varanda": {
+   "characters_present": [
+    {
+     "line": 42,
+     "evidence": "Tito acendia um cigarro atrás do outro",
+     "character": "Dr. Tito",
+     "mode": "physical"
+    },
+    {
+     "line": 44,
+     "evidence": "Ainda estou escolhendo, doutor.",
+     "character": "Helena",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 43,
+     "evidence": "Eu assinei o atestado do Augusto.",
+     "character": "Augusto",
+     "status": "dead",
+     "kind": "reference"
+    }
+   ],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 42,
+     "evidence": "Tito acendia um cigarro atrás do outro, e nenhum chegava ao fim.",
+     "character": "Dr. Tito",
+     "emotion": "nervosismo",
+     "valence": "negative",
+     "intensity": "mild"
+    },
+    {
+     "line": 44,
+     "evidence": "Ainda estou escolhendo, doutor.",
+     "character": "Helena",
+     "emotion": "desconfiança",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "cozinha": {
+   "characters_present": [
+    {
+     "line": 50,
+     "evidence": "Helena embrulhou o frasco num guardanapo e o guardou na bolsa.",
+     "character": "Helena",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 50,
+     "evidence": "Helena embrulhou o frasco num guardanapo e o guardou na bolsa.",
+     "name": "vidrinho sem rótulo",
+     "action": "acquire"
+    }
+   ]
+  },
+  "cofre": {
+   "characters_present": [
+    {
+     "line": 55,
+     "evidence": "Helena tirou a chavinha do bolso",
+     "character": "Helena",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 55,
+     "evidence": "Helena tirou a chavinha do bolso",
+     "name": "chavinha de prata",
+     "action": "acquire"
+    },
+    {
+     "line": 55,
+     "evidence": "Duas voltas e o cofre cedeu",
+     "name": "chavinha de prata",
+     "action": "use"
+    },
+    {
+     "line": 56,
+     "evidence": "um testamento que deixava Clarice sem um centavo",
+     "name": "testamento",
+     "action": "acquire"
+    },
+    {
+     "line": 56,
+     "evidence": "promissórias assinadas por Tito",
+     "name": "promissórias",
+     "action": "acquire"
+    }
+   ]
+  },
+  "final_tito": {
+   "characters_present": [
+    {
+     "line": 64,
+     "evidence": "Helena pôs o frasco sobre a mesa do café",
+     "character": "Helena",
+     "mode": "physical"
+    },
+    {
+     "line": 66,
+     "evidence": "Tito olhou para a janela, mediu a distância até o portão e acabou por se sentar.",
+     "character": "Dr. Tito",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 64,
+     "evidence": "Helena pôs o frasco sobre a mesa do café",
+     "name": "vidrinho sem rótulo",
+     "action": "use"
+    }
+   ]
+  },
+  "final_clarice": {
+   "characters_present": [
+    {
+     "line": 71,
+     "evidence": "Clarice ouviu o testamento até o fim e só então pediu um casaco.",
+     "character": "Clarice",
+     "mode": "physical"
+    },
+    {
+     "line": 73,
+     "evidence": "Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro",
+     "character": "Osvaldo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 72,
+     "evidence": "Trinta anos naquela mesa, detetive. Trinta. Achei que merecia ao menos as cadeiras.",
+     "character": "Clarice",
+     "emotion": "ressentimento",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 71,
+     "evidence": "Clarice ouviu o testamento até o fim",
+     "name": "testamento",
+     "action": "use"
+    }
+   ]
+  }
+ }
+}

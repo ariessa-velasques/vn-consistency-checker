@@ -1,0 +1,208 @@
+{
+ "script": "s08_lanternas_de_julho.rpy",
+ "mode": "structural",
+ "model": null,
+ "effort": null,
+ "rep": 1,
+ "alerts": [],
+ "stats": {
+  "requests": 0,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "latency_s": 0,
+  "models_used": [],
+  "dates": []
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Faltavam nove dias para o festival das lanternas quando Henrique me mostrou o e-mail: vaga no colégio técnico de Curitiba, começando na segunda.\"\nhe \"Eu não respondi ainda. Queria saber o que você acha.\"\n\"Atrás dele, metade da turma colava papel de seda nos dedos.\"\nmenu:\n    \"Pedir que ele fique\":\n        jump terraco\n    \"Dizer que ele tem que ir\":\n        jump rodoviaria",
+    "speakers": [
+     "Henrique"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "terraco": {
+    "text": "s \"É egoísta o que eu vou dizer. Fica.\"\n\"No terraço ventava tanto que ele teve de se aproximar para ouvir.\"\nhe \"Então eu fico. Já tinha meio que decidido, na verdade.\"\njump barraca",
+    "speakers": [
+     "Henrique",
+     "Sofia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "rodoviaria": {
+    "text": "s \"Você fala de robô desde o sexto ano. Vai, ué.\"\n\"No domingo ele despachou duas malas e a caixa de ferramentas do avô. A mãe dele ia depois, quando vendesse a casa.\"\n\"O ônibus saiu com onze minutos de atraso. Foram os onze minutos em que nenhum de nós achou o que dizer.\"\njump barraca",
+    "speakers": [
+     "Sofia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 22
+   },
+   "barraca": {
+    "text": "\"Na semana do festival, a nossa barraca ainda era quatro bambus e uma boa intenção.\"\njl \"Preciso de alguém nos doces. Encomendei vinte quilos de amendoim.\"\npm \"E eu preciso de alguém no palco, ou a peça vai acontecer no escuro.\"\nmenu:\n    \"Ajudar o Júlio na cozinha\":\n        jump cozinha_escola\n    \"Ajudar a professora no palco\":\n        jump palco",
+    "speakers": [
+     "Júlio",
+     "Professora Marta"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 28
+   },
+   "cozinha_escola": {
+    "text": "\"Eu só olhei o celular por um minuto. Quando virei, a panela inteira de pé de moleque era carvão.\"\njl \"Era a última! Eu fiquei duas noites sem dormir por causa disso!\"\n\"Ele jogou o avental na pia. Estava chorando de raiva.\"\njl \"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\"\njump fogueira",
+    "speakers": [
+     "Júlio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 38
+   },
+   "palco": {
+    "text": "\"Passei a tarde em cima de uma escada, trocando gelatina vermelha por azul.\"\npm \"Um pouco mais para a esquerda. A outra esquerda.\"\n\"Lá embaixo, Júlio atravessou o pátio equilibrando três bandejas e fez uma reverência sem derrubar nada.\"\njump fogueira",
+    "speakers": [
+     "Professora Marta"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 45
+   },
+   "fogueira": {
+    "text": "\"Lá fora, a fogueira já estalava. Júlio abriu espaço no banco, passou o braço pelos meus ombros e encheu minha mão de amendoim.\"\njl \"Melhor dupla desta escola. Quem discordar paga a próxima rodada!\"\n\"Alguém começou a distribuir as lanternas, uma para cada um. Era a hora de soltar a minha ou de sumir de fininho.\"\nmenu:\n    \"Ir até o rio soltar a lanterna\":\n        jump lanternas\n    \"Voltar para a sala vazia\":\n        jump sala_vazia",
+    "speakers": [
+     "Júlio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 51
+   },
+   "lanternas": {
+    "text": "\"Na beira do rio, o barro engolia os sapatos. Henrique segurou a armação enquanto eu acendia o pavio, e o papel se encheu de luz.\"\nhe \"Faz um pedido. Rápido, que está esquentando.\"\n\"Soltamos juntos. Fiquei vendo até não saber qual das luzes era a nossa.\"\nreturn",
+    "speakers": [
+     "Henrique"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 61
+   },
+   "sala_vazia": {
+    "text": "\"Na sala, sobrou um pedaço de seda amarela no chão. Dobrei um barquinho, por falta de ideia melhor.\"\n\"Pela janela, o céu se encheu de pontinhos. Contei até sessenta e parei, porque sessenta já era bastante.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 67
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "terraco",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pedir que ele fique",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "rodoviaria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Dizer que ele tem que ir",
+    "line": 14
+   },
+   {
+    "from": "terraco",
+    "to": "barraca",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 20
+   },
+   {
+    "from": "rodoviaria",
+    "to": "barraca",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 26
+   },
+   {
+    "from": "barraca",
+    "to": "cozinha_escola",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ajudar o Júlio na cozinha",
+    "line": 34
+   },
+   {
+    "from": "barraca",
+    "to": "palco",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ajudar a professora no palco",
+    "line": 36
+   },
+   {
+    "from": "cozinha_escola",
+    "to": "fogueira",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 43
+   },
+   {
+    "from": "palco",
+    "to": "fogueira",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 49
+   },
+   {
+    "from": "fogueira",
+    "to": "lanternas",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir até o rio soltar a lanterna",
+    "line": 57
+   },
+   {
+    "from": "fogueira",
+    "to": "sala_vazia",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Voltar para a sala vazia",
+    "line": 59
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

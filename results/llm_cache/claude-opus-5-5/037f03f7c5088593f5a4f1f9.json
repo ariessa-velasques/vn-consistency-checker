@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Tati\", \"mode\": \"physical\", \"line\": 26, \"evidence\": \"improvisaram com a Tati\"}, {\"character\": \"Treinador Nilo\", \"mode\": \"physical\", \"line\": 27, \"evidence\": \"É só abrir os braços, Tati. O resto a gente reza.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Tati\", \"emotion\": \"medo\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 26, \"evidence\": \"que tinha medo de bola\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 202,
+ "input_tokens": 2435,
+ "cli_cost_usd": 0.012225399999999999,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.07,
+ "date": "2026-12-17T02:11:07+00:00",
+ "cost_usd": 0.01378
+}

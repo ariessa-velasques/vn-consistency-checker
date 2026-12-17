@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Treinador Nilo\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Quem quiser ganhar, fica até mais tarde.\"},{\"character\":\"Rosana\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"Rosana, a capitã, amarrou a chuteira de novo.\"},{\"character\":\"Kelly\",\"mode\":\"physical\",\"line\":14,\"evidence\":\"Kelly, a goleira, pegou todos.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 193,
+ "input_tokens": 3606,
+ "cli_cost_usd": 0.0327,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.49,
+ "date": "2026-12-17T02:11:39+00:00",
+ "cost_usd": 0.018284
+}

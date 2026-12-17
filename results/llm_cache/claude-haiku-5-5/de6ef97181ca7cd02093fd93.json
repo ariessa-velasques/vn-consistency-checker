@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_irene\", \"subject\": \"final_irene\", \"message\": \"O label final_irene tem return, mas nenhum caminho a partir de start chega a ele, pois nenhum jump ou menu aponta para ele.\", \"evidence\": [\"label final_irene:\", \"return\"]}, {\"category\": \"E10\", \"node\": \"marina\", \"subject\": \"recibo da marina\", \"message\": \"O recibo da vaga doze só é obtido no ramo do escritório; no ramo do cemitério, que também leva a marina, Norma nunca o pegou, mas o apresenta ao vigia.\", \"evidence\": [\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\", \"No fundo da terceira, um recibo da marina do Tamarindo.\"]}]}",
+ "output_tokens": 1588,
+ "input_tokens": 3672,
+ "cli_cost_usd": 0.0012736000000000002,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.85,
+ "date": "2026-12-17T02:13:04+00:00",
+ "cost_usd": 0.0011612
+}

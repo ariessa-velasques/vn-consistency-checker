@@ -1,0 +1,228 @@
+{
+ "script": "s11_casa_de_praia.rpy",
+ "mode": "structural",
+ "model": null,
+ "effort": null,
+ "rep": 1,
+ "alerts": [],
+ "stats": {
+  "requests": 0,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "latency_s": 0,
+  "models_used": [],
+  "dates": []
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Uma semana depois do enterro do pai, Otávio e Mirela abriram a casa de praia. Tinha areia até dentro do açucareiro.\"\n\"Tia Celeste, que morava no chalé dos fundos havia vinte anos, já estava com o café passado.\"\nce \"Comam primeiro. Dinheiro se discute de barriga cheia.\"\not \"Tem um comprador, Mirela. Ele quer resposta.\"\nmenu:\n    \"Assinar a autorização de venda\":\n        jump cartorio\n    \"Deixar o comprador esperando\":\n        jump varanda",
+    "speakers": [
+     "Otávio",
+     "Tia Celeste"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "cartorio": {
+    "text": "\"Otávio assinou sem avisar. Mirela soube pelo rapaz do cartório.\"\nmi \"Você não esperou nem as flores murcharem!\"\n\"Ela jogou a pasta no peito dele. Tremia inteira.\"\nmi \"Não tenho mais irmão. Entendeu? Enterrei dois.\"\njump cozinha",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "cozinha": {
+    "text": "\"Ele passou a noite sentado do lado de fora do quarto dela. Lá pelas quatro, falou com a porta.\"\not \"Eu fiz errado. Estou devendo dinheiro e tive vergonha de contar. Me perdoa.\"\n\"A porta demorou, mas abriu. Conversaram até clarear, e ele rasgou a autorização na frente dela.\"\n\"De manhã Mirela fritou dois ovos e deu a ele o de gema inteira.\"\njump mare",
+    "speakers": [
+     "Otávio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 23
+   },
+   "varanda": {
+    "text": "\"Ficaram na varanda contando barcos, que era o que o pai fazia quando não queria decidir alguma coisa.\"\nmi \"Ele ia deixar a casa cair antes de vender.\"\not \"Ia. E ia dizer que o problema era a maresia.\"\n\"Riram baixo, os dois, sem olhar um para o outro.\"\njump mare",
+    "speakers": [
+     "Mirela",
+     "Otávio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 30
+   },
+   "mare": {
+    "text": "\"Naquela semana, tia Celeste embrulhou as panelas em jornal, deu o gato à vizinha e entregou o chalé ao novo inquilino.\"\nce \"A Lígia já pintou o quarto para mim. Amarelo. Recife é quente demais para amarelo, mas vá dizer isso a ela.\"\n\"O ônibus das seis parou na estrada. Ela beijou a testa de cada um e subiu sem olhar para o mar.\"\nmenu:\n    \"Consertar o telhado\":\n        jump telhado\n    \"Mexer nas coisas do pai\":\n        jump sotao",
+    "speakers": [
+     "Tia Celeste"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 37
+   },
+   "telhado": {
+    "text": "\"Trocaram quarenta telhas. Otávio descobriu que tinha medo de altura na vigésima.\"\nmi \"Desce daí, eu termino. Você segura a escada e me elogia.\"\n\"No fim da tarde, choveu. Só uma goteira. Consideraram vitória.\"\njump sala",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 47
+   },
+   "sotao": {
+    "text": "\"Num baú, embaixo das redes, Mirela achou um maço de cartas. Outra mulher, outra cidade, um menino chamado Davi.\"\n\"Leu todas em pé. Depois rasgou uma por uma, soluçando, com as mãos cheias de papel picado.\"\nmi \"Quarenta anos de mentira. Eu tenho nojo dele, Otávio. Nojo. Não fala o nome desse homem perto de mim.\"\njump sala",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 53
+   },
+   "sala": {
+    "text": "\"Mirela veio cantarolando da cozinha com uma garrafa de vinho. Deu um beijo no retrato do pai e o endireitou na parede.\"\nmi \"Ao melhor pai que alguém já teve! Anda, Otávio, levanta esse copo.\"\n\"Beberam olhando a maré. Faltava decidir o que fazer com a casa.\"\nmenu:\n    \"Ficar com ela\":\n        jump final_rede\n    \"Vender, de comum acordo\":\n        jump final_placa",
+    "speakers": [
+     "Mirela"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 59
+   },
+   "final_rede": {
+    "text": "\"Em dezembro penduraram a rede nova, e a casa encheu de gente.\"\n\"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas, uma para cada mão estendida.\"\not \"O mar está subindo. Daqui a cem anos, isso aqui é peixe.\"\nmi \"Então senta logo.\"\nreturn",
+    "speakers": [
+     "Mirela",
+     "Otávio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 69
+   },
+   "final_placa": {
+    "text": "\"A placa de vendida ficou torta, e nenhum dos dois quis arrumar.\"\n\"Mirela encheu um vidro com areia do açucareiro. Otávio trancou a porta e, por costume, escondeu a chave embaixo do vaso.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 76
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "cartorio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Assinar a autorização de venda",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "varanda",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Deixar o comprador esperando",
+    "line": 14
+   },
+   {
+    "from": "cartorio",
+    "to": "cozinha",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 21
+   },
+   {
+    "from": "cozinha",
+    "to": "mare",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 28
+   },
+   {
+    "from": "varanda",
+    "to": "mare",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 35
+   },
+   {
+    "from": "mare",
+    "to": "telhado",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Consertar o telhado",
+    "line": 43
+   },
+   {
+    "from": "mare",
+    "to": "sotao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Mexer nas coisas do pai",
+    "line": 45
+   },
+   {
+    "from": "telhado",
+    "to": "sala",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 51
+   },
+   {
+    "from": "sotao",
+    "to": "sala",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 57
+   },
+   {
+    "from": "sala",
+    "to": "final_rede",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ficar com ela",
+    "line": 65
+   },
+   {
+    "from": "sala",
+    "to": "final_placa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Vender, de comum acordo",
+    "line": 67
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

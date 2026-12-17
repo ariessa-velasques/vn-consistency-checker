@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":48,\"evidence\":\"Otávio descobriu que tinha medo de altura na vigésima.\"},{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":49,\"evidence\":\"Desce daí, eu termino.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Otávio\",\"emotion\":\"medo de altura\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":48,\"evidence\":\"medo de altura na vigésima\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1117,
+ "input_tokens": 3536,
+ "cli_cost_usd": 0.00078746,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.98,
+ "date": "2026-12-17T02:23:24+00:00",
+ "cost_usd": 0.0009121
+}

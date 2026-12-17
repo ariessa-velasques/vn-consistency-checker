@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Seu Amauri\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"Seu Amauri cuidava do balcão\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Seu Amauri\",\"emotion\":\"divertimento\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":20,\"evidence\":\"com um sorrisinho\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 840,
+ "input_tokens": 3586,
+ "cli_cost_usd": 0.00065896,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.8,
+ "date": "2026-12-17T02:23:05+00:00",
+ "cost_usd": 0.0007786000000000001
+}

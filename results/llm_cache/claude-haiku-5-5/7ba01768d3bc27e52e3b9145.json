@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 48, \"evidence\": \"por pedido meu.\"}, {\"character\": \"Nádia\", \"mode\": \"physical\", \"line\": 48, \"evidence\": \"Nádia dirigiu com os faróis apagados, por pedido meu.\"}, {\"character\": \"Gael\", \"mode\": \"physical\", \"line\": 49, \"evidence\": \"Se alguém assobiar, não abaixa o vidro.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 191,
+ "input_tokens": 2518,
+ "cli_cost_usd": 0.00032397000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.66,
+ "date": "2026-12-17T02:17:59+00:00",
+ "cost_usd": 0.0003473
+}

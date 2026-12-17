@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 24, \"evidence\": \"Dedé alinhou os pães de queijo por tamanho, depois por cor, depois desistiu e comeu um.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 522,
+ "input_tokens": 2438,
+ "cli_cost_usd": 0.00047347000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.83,
+ "date": "2026-12-17T02:16:22+00:00",
+ "cost_usd": 0.0005048
+}

@@ -1,0 +1,354 @@
+{
+ "script": "s15_bilhetes_na_estante.rpy",
+ "mode": "zero_shot",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [],
+ "stats": {
+  "requests": 7,
+  "invalid_json": 0,
+  "facts": 18,
+  "ungrounded": 0,
+  "calls": 7,
+  "input_tokens": 17287,
+  "output_tokens": 1466,
+  "cost_usd": 0.098468,
+  "latency_s": 44.37,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Lívia trabalhava na biblioteca municipal havia dois meses quando encontrou o primeiro bilhete, dentro de um atlas.\"\n\"Dizia: 'Página 40. A ilha não existe. Alguém mais notou?'\"\nmenu:\n    \"Responder no verso\":\n        $ respondeu = True\n        \"Ela escreveu: 'Notei. E a legenda está em dinamarquês.' Depois devolveu o atlas à estante.\"\n        jump balcao\n    \"Perguntar ao seu Amauri\":\n        jump balcao",
+    "speakers": [],
+    "flag_sets": {
+     "respondeu": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "balcao": {
+    "text": "\"Seu Amauri cuidava do balcão desde que os livros eram emprestados com carimbo.\"\nse \"Bilhete em atlas? Isso é coisa de quem tem tempo. Ou de quem não tem com quem falar.\"\n\"Ele empurrou os óculos para cima e voltou às palavras cruzadas, com um sorrisinho.\"\nif respondeu:\n    jump corredor_mapas\nelse:\n    jump ficha",
+    "speakers": [
+     "Seu Amauri"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "respondeu"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 17
+   },
+   "corredor_mapas": {
+    "text": "\"Na quinta, havia resposta: 'Dinamarquês! Então a culpa é dos vikings. Corredor 7, livro sobre faróis.'\"\n\"No livro sobre faróis, outro bilhete. No das marés, mais um. Lívia almoçou em pé a semana inteira.\"\njump mesa_janela",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 26
+   },
+   "ficha": {
+    "text": "\"Lívia puxou a ficha do atlas. Um único leitor, toda terça e quinta: Heitor M.\"\nlv \"Terça e quinta. Hoje é quinta.\"\n\"Seu Amauri tossiu de um jeito que não era tosse.\"\njump mesa_janela",
+    "speakers": [
+     "Lívia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 31
+   },
+   "mesa_janela": {
+    "text": "\"Na mesa da janela, um rapaz de suéter verde tentava dobrar um mapa e perdia.\"\nlv \"Pelo vinco, não pela força.\"\nht \"Você veio por causa do atlas. Ou então eu estou passando muita vergonha.\"\nmenu:\n    \"Contar que trabalho aqui\":\n        jump final_terca\n    \"Pedir que ele mostre a ilha\":\n        jump final_ilha",
+    "speakers": [
+     "Heitor",
+     "Lívia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 37
+   },
+   "final_terca": {
+    "text": "lv \"Trabalho. E bilhete em livro dá multa, sabia?\"\nht \"Quanto?\"\nlv \"Um café. Terça.\"\n\"Seu Amauri preencheu a última linha das cruzadas e anotou a data no calendário.\"\nreturn",
+    "speakers": [
+     "Heitor",
+     "Lívia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 47
+   },
+   "final_ilha": {
+    "text": "\"Ele abriu o atlas na página 40. A ilha era do tamanho de uma migalha.\"\nht \"Cartógrafo antigo inventava lugar para pegar quem copiava. É uma mentira de estimação.\"\n\"Lívia puxou uma cadeira. Ficaram até apagarem as luzes, dando nome às ruas.\"\nreturn",
+    "speakers": [
+     "Heitor"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 54
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "balcao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Responder no verso",
+    "line": 13
+   },
+   {
+    "from": "start",
+    "to": "balcao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Perguntar ao seu Amauri",
+    "line": 15
+   },
+   {
+    "from": "balcao",
+    "to": "corredor_mapas",
+    "type": "conditional",
+    "condition": "respondeu",
+    "choice_text": null,
+    "line": 22
+   },
+   {
+    "from": "balcao",
+    "to": "ficha",
+    "type": "conditional",
+    "condition": "else",
+    "choice_text": null,
+    "line": 24
+   },
+   {
+    "from": "corredor_mapas",
+    "to": "mesa_janela",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 29
+   },
+   {
+    "from": "ficha",
+    "to": "mesa_janela",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 35
+   },
+   {
+    "from": "mesa_janela",
+    "to": "final_terca",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Contar que trabalho aqui",
+    "line": 43
+   },
+   {
+    "from": "mesa_janela",
+    "to": "final_ilha",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pedir que ele mostre a ilha",
+    "line": 45
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 7,
+     "evidence": "Lívia trabalhava na biblioteca municipal havia dois meses quando encontrou o primeiro bilhete",
+     "character": "Lívia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 7,
+     "evidence": "encontrou o primeiro bilhete, dentro de um atlas",
+     "name": "bilhete",
+     "action": "acquire"
+    },
+    {
+     "line": 8,
+     "evidence": "Dizia: 'Página 40. A ilha não existe. Alguém mais notou?'",
+     "name": "bilhete",
+     "action": "use"
+    },
+    {
+     "line": 12,
+     "evidence": "Ela escreveu: 'Notei. E a legenda está em dinamarquês.'",
+     "name": "bilhete",
+     "action": "use"
+    }
+   ]
+  },
+  "balcao": {
+   "characters_present": [
+    {
+     "line": 19,
+     "evidence": "Bilhete em atlas? Isso é coisa de quem tem tempo. Ou de quem não tem com quem falar.",
+     "character": "Seu Amauri",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 20,
+     "evidence": "com um sorrisinho",
+     "character": "Seu Amauri",
+     "emotion": "divertimento",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "corredor_mapas": {
+   "characters_present": [
+    {
+     "line": 28,
+     "evidence": "Lívia almoçou em pé a semana inteira.",
+     "character": "Lívia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 28,
+     "evidence": "No livro sobre faróis, outro bilhete.",
+     "name": "bilhete",
+     "action": "acquire"
+    }
+   ]
+  },
+  "ficha": {
+   "characters_present": [
+    {
+     "line": 32,
+     "evidence": "Lívia puxou a ficha do atlas.",
+     "character": "Lívia",
+     "mode": "physical"
+    },
+    {
+     "line": 34,
+     "evidence": "Seu Amauri tossiu de um jeito que não era tosse.",
+     "character": "Seu Amauri",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 32,
+     "evidence": "Lívia puxou a ficha do atlas.",
+     "name": "ficha do atlas",
+     "action": "use"
+    }
+   ]
+  },
+  "mesa_janela": {
+   "characters_present": [
+    {
+     "line": 39,
+     "evidence": "Pelo vinco, não pela força.",
+     "character": "Lívia",
+     "mode": "physical"
+    },
+    {
+     "line": 40,
+     "evidence": "Você veio por causa do atlas. Ou então eu estou passando muita vergonha.",
+     "character": "Heitor",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_terca": {
+   "characters_present": [
+    {
+     "line": 48,
+     "evidence": "Trabalho. E bilhete em livro dá multa, sabia?",
+     "character": "Lívia",
+     "mode": "physical"
+    },
+    {
+     "line": 49,
+     "evidence": "Quanto?",
+     "character": "Heitor",
+     "mode": "physical"
+    },
+    {
+     "line": 51,
+     "evidence": "Seu Amauri preencheu a última linha das cruzadas",
+     "character": "Seu Amauri",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_ilha": {
+   "characters_present": [
+    {
+     "line": 55,
+     "evidence": "Ele abriu o atlas na página 40.",
+     "character": "Heitor",
+     "mode": "physical"
+    },
+    {
+     "line": 57,
+     "evidence": "Lívia puxou uma cadeira.",
+     "character": "Lívia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

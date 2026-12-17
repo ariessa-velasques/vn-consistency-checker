@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 26, \"evidence\": \"Para um morto, é bem pontual.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"recibo da marina do Tamarindo\", \"action\": \"acquire\", \"line\": 24, \"evidence\": \"um recibo da marina do Tamarindo\"}]}",
+ "output_tokens": 144,
+ "input_tokens": 2480,
+ "cli_cost_usd": 0.0114254,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.1,
+ "date": "2026-12-17T02:13:50+00:00",
+ "cost_usd": 0.0128
+}

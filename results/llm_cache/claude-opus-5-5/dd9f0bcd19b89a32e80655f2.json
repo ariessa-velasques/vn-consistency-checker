@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Rafael\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"Consegui o emprego em Lisboa. Contrato de três anos.\"},{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Dona Lourdes continuou mexendo o arroz\"},{\"character\":\"Tânia\",\"mode\":\"physical\",\"line\":11,\"evidence\":\"Vai, Rafa. Alguém desta família tem que conhecer o mar do outro lado.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Rafael\",\"to\":\"away\",\"place\":\"Lisboa\",\"line\":7,\"evidence\":\"Consegui o emprego em Lisboa. Contrato de três anos.\"}],\"emotions\":[{\"character\":\"Tânia\",\"emotion\":\"apoio\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":11,\"evidence\":\"Vai, Rafa.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 510,
+ "input_tokens": 2548,
+ "cli_cost_usd": 0.019289399999999998,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.79,
+ "date": "2026-12-17T02:13:38+00:00",
+ "cost_usd": 0.020392
+}

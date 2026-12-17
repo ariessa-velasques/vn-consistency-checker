@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Iara\", \"mode\": \"physical\", \"line\": 16, \"evidence\": \"Iara já pisava a outra margem\"}, {\"character\": \"Bram\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"Alguém precisa cortar deste lado.\"}], \"life_status\": [{\"character\": \"Bram\", \"status\": \"dead\", \"kind\": \"event\", \"line\": 19, \"evidence\": \"o rio o deixou numa curva de areia. Iara empilhou as pedras sozinha\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 201,
+ "input_tokens": 2478,
+ "cli_cost_usd": 0.0125494,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.37,
+ "date": "2026-12-17T02:13:41+00:00",
+ "cost_usd": 0.013932
+}

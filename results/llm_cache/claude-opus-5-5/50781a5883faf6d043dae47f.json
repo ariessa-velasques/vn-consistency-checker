@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dr. Tito\",\"mode\":\"physical\",\"line\":42,\"evidence\":\"Tito acendia um cigarro atrás do outro\"},{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":44,\"evidence\":\"Ainda estou escolhendo, doutor.\"}],\"life_status\":[{\"character\":\"Augusto\",\"status\":\"dead\",\"kind\":\"reference\",\"line\":43,\"evidence\":\"Eu assinei o atestado do Augusto.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 309,
+ "input_tokens": 3514,
+ "cli_cost_usd": 0.014659199999999999,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.6,
+ "date": "2026-12-17T02:19:37+00:00",
+ "cost_usd": 0.020236
+}

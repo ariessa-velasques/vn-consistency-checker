@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Kelly\", \"mode\": \"physical\", \"line\": 52, \"evidence\": \"Kelly voou e espalmou para fora.\"}, {\"character\": \"Rosana\", \"mode\": \"physical\", \"line\": 53, \"evidence\": \"Campeãs! Vila Aparecida é campeã!\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Rosana\", \"emotion\": \"euforia\", \"valence\": \"positive\", \"intensity\": \"strong\", \"line\": 53, \"evidence\": \"Campeãs! Vila Aparecida é campeã!\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 213,
+ "input_tokens": 2443,
+ "cli_cost_usd": 0.0125094,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.49,
+ "date": "2026-12-17T02:11:32+00:00",
+ "cost_usd": 0.014032
+}

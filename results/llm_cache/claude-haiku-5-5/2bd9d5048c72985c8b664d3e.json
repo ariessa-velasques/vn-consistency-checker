@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"aniversario\", \"subject\": \"Rafael\", \"message\": \"Rafael parte para Lisboa no aeroporto para um contrato de três anos e, em todos os caminhos que chegam a 'aniversario', aparece fisicamente presente na festa sem retorno narrado.\", \"evidence\": [\"O avião subiu às dez e quarenta. Dona Lourdes ficou olhando o painel até o voo sumir da lista.\", \"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"]}]}",
+ "output_tokens": 3001,
+ "input_tokens": 3842,
+ "cli_cost_usd": 0.0022687000000000002,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 18.87,
+ "date": "2026-12-17T02:13:10+00:00",
+ "cost_usd": 0.0018847
+}

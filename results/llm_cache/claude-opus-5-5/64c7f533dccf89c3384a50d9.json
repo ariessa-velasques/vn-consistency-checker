@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Pipo\", \"mode\": \"physical\", \"line\": 80, \"evidence\": \"Pipo demorou um mês para perceber, e mais um para ter coragem de contar.\"}, {\"character\": \"Capitã Inês\", \"mode\": \"physical\", \"line\": 81, \"evidence\": \"Então estamos ricos, menino.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Capitã Inês\", \"emotion\": \"contentamento\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 81, \"evidence\": \"Então estamos ricos, menino.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 218,
+ "input_tokens": 2476,
+ "cli_cost_usd": 0.0128734,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.64,
+ "date": "2026-12-17T02:15:46+00:00",
+ "cost_usd": 0.014264
+}

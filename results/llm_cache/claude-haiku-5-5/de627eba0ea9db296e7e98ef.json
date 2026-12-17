@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Irene\",\"mode\":\"physical\",\"line\":79,\"evidence\":\"Irene esperava na plataforma\"},{\"character\":\"Norma\",\"mode\":\"physical\",\"line\":80,\"evidence\":\"Bonito. A senhora não usa luto?\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"passagens\",\"action\":\"acquire\",\"line\":79,\"evidence\":\"com duas passagens\"}]}",
+ "output_tokens": 1310,
+ "input_tokens": 3521,
+ "cli_cost_usd": 0.00088096,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.34,
+ "date": "2026-12-17T02:23:01+00:00",
+ "cost_usd": 0.0010071
+}

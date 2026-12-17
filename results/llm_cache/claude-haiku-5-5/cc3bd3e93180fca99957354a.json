@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Miriam\",\"mode\":\"physical\",\"line\":23,\"evidence\":\"que se desculpou pela confusão e saiu\"},{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"Agnes o guardou na bolsa\"},{\"character\":\"Coronel Prado\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"ouvia-se o coronel Prado reclamar do chá\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Coronel Prado\",\"emotion\":\"irritação\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":25,\"evidence\":\"reclamar do chá\"}],\"resolutions\":[],\"objects\":[{\"name\":\"vidrinho de gotas para o coração\",\"action\":\"acquire\",\"line\":24,\"evidence\":\"Agnes o guardou na bolsa\"}]}",
+ "output_tokens": 1044,
+ "input_tokens": 3569,
+ "cli_cost_usd": 0.00075756,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.17,
+ "date": "2026-12-17T02:23:23+00:00",
+ "cost_usd": 0.0008789000000000001
+}

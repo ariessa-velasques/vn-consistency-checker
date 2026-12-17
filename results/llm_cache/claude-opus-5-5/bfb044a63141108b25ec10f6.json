@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Gael\", \"mode\": \"physical\", \"line\": 71, \"evidence\": \"A gente pode ir?\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 72, \"evidence\": \"eu entendi que a pergunta não tinha sido para nós\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 137,
+ "input_tokens": 2434,
+ "cli_cost_usd": 0.0109174,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.96,
+ "date": "2026-12-17T02:15:34+00:00",
+ "cost_usd": 0.012476
+}

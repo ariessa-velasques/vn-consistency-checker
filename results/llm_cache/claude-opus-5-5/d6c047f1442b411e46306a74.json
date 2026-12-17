@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Caio\", \"mode\": \"physical\", \"line\": 68, \"evidence\": \"Caio veio correndo na minha direção, me pegou pelas mãos\"}, {\"character\": \"Nina\", \"mode\": \"physical\", \"line\": 68, \"evidence\": \"me girou até eu ficar tonta\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Caio\", \"emotion\": \"euforia\", \"valence\": \"positive\", \"intensity\": \"strong\", \"line\": 68, \"evidence\": \"me pegou pelas mãos e me girou até eu ficar tonta\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 378,
+ "input_tokens": 2468,
+ "cli_cost_usd": 0.0160094,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.97,
+ "date": "2026-12-17T02:14:29+00:00",
+ "cost_usd": 0.017432
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Tati\",\"mode\":\"physical\",\"line\":39,\"evidence\":\"Tati levou uma bolada no rosto\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Tati\",\"emotion\":\"desespero\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":40,\"evidence\":\"Toda vez que alguém corre para mim, eu acho que vou morrer.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 158,
+ "input_tokens": 3436,
+ "cli_cost_usd": 0.0119668,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.31,
+ "date": "2026-12-17T02:10:02+00:00",
+ "cost_usd": 0.016904
+}

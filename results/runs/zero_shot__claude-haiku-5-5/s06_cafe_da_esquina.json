@@ -1,0 +1,412 @@
+{
+ "script": "s06_cafe_da_esquina.rpy",
+ "mode": "zero_shot",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [],
+ "stats": {
+  "requests": 9,
+  "invalid_json": 0,
+  "facts": 18,
+  "ungrounded": 0,
+  "calls": 9,
+  "input_tokens": 22140,
+  "output_tokens": 4733,
+  "cost_usd": 0.0045805,
+  "latency_s": 75.09,
+  "models_used": [
+   "claude-haiku-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Seis da manhã. Dedé amarrou o avental do avesso e encarou a máquina de espresso como quem encara um cavalo.\"\nma \"Ela sente medo, hein? Vai com firmeza.\"\n\"Faltava uma hora para abrir o café.\"\nmenu:\n    \"Treinar o leite vaporizado\":\n        jump treino\n    \"Arrumar a vitrine primeiro\":\n        jump vitrine",
+    "speakers": [
+     "Marli"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "treino": {
+    "text": "\"O primeiro leite virou espuma de barbear. O segundo, sopa. No nono, surgiu na xícara uma coisa parecida com uma folha.\"\n$ desenhou_folha = True\nde \"Marli! Olha! É uma folha!\"\nma \"É uma couve, mas está ótima.\"\njump abertura",
+    "speakers": [
+     "Dedé",
+     "Marli"
+    ],
+    "flag_sets": {
+     "desenhou_folha": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "vitrine": {
+    "text": "\"Dedé alinhou os pães de queijo por tamanho, depois por cor, depois desistiu e comeu um.\"\nma \"Esse vai no seu salário.\"\n\"Ela piscou e empurrou mais um para ele.\"\njump abertura",
+    "speakers": [
+     "Marli"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 23
+   },
+   "abertura": {
+    "text": "\"Teo entrou às sete e dois, como todo dia, com a gravata torta e cara de prova oral.\"\nte \"Entrevista às oito. Me dá um café que me faça parecer competente.\"\nif desenhou_folha:\n    jump capricho\nelse:\n    jump coado",
+    "speakers": [
+     "Teo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "desenhou_folha"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 29
+   },
+   "capricho": {
+    "text": "\"Dedé prendeu a respiração e inclinou a leiteira. A folha saiu torta, mas saiu.\"\nte \"Isso é para mim?\"\nde \"É para dar sorte. Ou para dar risada, o que vier primeiro.\"\njump despacho",
+    "speakers": [
+     "Dedé",
+     "Teo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 37
+   },
+   "coado": {
+    "text": "\"Dedé não arriscou a máquina. Passou um coado no pano, do jeito que a avó ensinou.\"\nte \"Nossa. Tem gosto de casa de alguém.\"\njump despacho",
+    "speakers": [
+     "Teo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 43
+   },
+   "despacho": {
+    "text": "\"Às vinte para as oito, Teo se levantou e ficou parado na porta, sem sair.\"\nte \"Se eu travar, penso na máquina de café. Ela trava todo dia e continua empregada.\"\nmenu:\n    \"Ajeitar a gravata dele\":\n        \"Dedé desfez o nó e refez, sem olhar para cima.\"\n        jump final_balcao\n    \"Desejar boa sorte do balcão\":\n        jump final_dia_seguinte",
+    "speakers": [
+     "Teo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 48
+   },
+   "final_balcao": {
+    "text": "\"Às onze, Teo voltou com a gravata no bolso e um sorriso que não cabia na rua.\"\nte \"Começo segunda. Posso pagar um café para você, para variar?\"\nma \"Ele sai às quatro.\"\nreturn",
+    "speakers": [
+     "Marli",
+     "Teo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 58
+   },
+   "final_dia_seguinte": {
+    "text": "\"Teo não apareceu naquela tarde. No dia seguinte, às sete e dois, lá estava ele.\"\nte \"Não passei. Mas o café estava certo. Quero outro.\"\n\"Dedé serviu e, pela primeira vez, sentou-se à mesa junto.\"\nreturn",
+    "speakers": [
+     "Teo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 64
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "treino",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Treinar o leite vaporizado",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "vitrine",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Arrumar a vitrine primeiro",
+    "line": 14
+   },
+   {
+    "from": "treino",
+    "to": "abertura",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 21
+   },
+   {
+    "from": "vitrine",
+    "to": "abertura",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 27
+   },
+   {
+    "from": "abertura",
+    "to": "capricho",
+    "type": "conditional",
+    "condition": "desenhou_folha",
+    "choice_text": null,
+    "line": 33
+   },
+   {
+    "from": "abertura",
+    "to": "coado",
+    "type": "conditional",
+    "condition": "else",
+    "choice_text": null,
+    "line": 35
+   },
+   {
+    "from": "capricho",
+    "to": "despacho",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 41
+   },
+   {
+    "from": "coado",
+    "to": "despacho",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 46
+   },
+   {
+    "from": "despacho",
+    "to": "final_balcao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ajeitar a gravata dele",
+    "line": 54
+   },
+   {
+    "from": "despacho",
+    "to": "final_dia_seguinte",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Desejar boa sorte do balcão",
+    "line": 56
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 7,
+     "evidence": "Dedé amarrou o avental do avesso e encarou a máquina de espresso como quem encara um cavalo.",
+     "character": "Dedé",
+     "mode": "physical"
+    },
+    {
+     "line": 8,
+     "evidence": "Ela sente medo, hein? Vai com firmeza.",
+     "character": "Marli",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "treino": {
+   "characters_present": [
+    {
+     "line": 19,
+     "evidence": "de \"Marli! Olha! É uma folha!\"",
+     "character": "Marli",
+     "mode": "physical"
+    },
+    {
+     "line": 19,
+     "evidence": "de \"Marli! Olha! É uma folha!\"",
+     "character": "Dedé",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "vitrine": {
+   "characters_present": [
+    {
+     "line": 24,
+     "evidence": "Dedé alinhou os pães de queijo por tamanho, depois por cor, depois desistiu e comeu um.",
+     "character": "Dedé",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "abertura": {
+   "characters_present": [
+    {
+     "line": 30,
+     "evidence": "Teo entrou às sete e dois, como todo dia, com a gravata torta e cara de prova oral.",
+     "character": "Teo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "capricho": {
+   "characters_present": [
+    {
+     "line": 38,
+     "evidence": "Dedé prendeu a respiração e inclinou a leiteira.",
+     "character": "Dedé",
+     "mode": "physical"
+    },
+    {
+     "line": 39,
+     "evidence": "Isso é para mim?",
+     "character": "Teo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 38,
+     "evidence": "Dedé prendeu a respiração e inclinou a leiteira.",
+     "name": "leiteira",
+     "action": "use"
+    }
+   ]
+  },
+  "coado": {
+   "characters_present": [
+    {
+     "line": 44,
+     "evidence": "Dedé não arriscou a máquina.",
+     "character": "Dedé",
+     "mode": "physical"
+    },
+    {
+     "line": 45,
+     "evidence": "Nossa. Tem gosto de casa de alguém.",
+     "character": "te",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "despacho": {
+   "characters_present": [
+    {
+     "line": 49,
+     "evidence": "Teo se levantou e ficou parado na porta, sem sair.",
+     "character": "Teo",
+     "mode": "physical"
+    },
+    {
+     "line": 53,
+     "evidence": "Dedé desfez o nó e refez, sem olhar para cima.",
+     "character": "Dedé",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_balcao": {
+   "characters_present": [
+    {
+     "line": 59,
+     "evidence": "Teo voltou com a gravata no bolso e um sorriso que não cabia na rua.",
+     "character": "Teo",
+     "mode": "physical"
+    },
+    {
+     "line": 61,
+     "evidence": "Ele sai às quatro.",
+     "character": "Marli",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 59,
+     "evidence": "Teo voltou com a gravata no bolso e um sorriso que não cabia na rua.",
+     "character": "Teo",
+     "to": "back",
+     "place": ""
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_dia_seguinte": {
+   "characters_present": [
+    {
+     "line": 65,
+     "evidence": "lá estava ele",
+     "character": "Teo",
+     "mode": "physical"
+    },
+    {
+     "line": 67,
+     "evidence": "Dedé serviu e, pela primeira vez, sentou-se à mesa junto.",
+     "character": "Dedé",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

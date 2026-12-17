@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"Ele passou a noite sentado do lado de fora do quarto dela\"},{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"do lado de fora do quarto dela\"},{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"Eu fiz errado.\"},{\"character\":\"Tia Celeste\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[{\"character\":\"Mirela\",\"line\":26,\"evidence\":\"A porta demorou, mas abriu. Conversaram até clarear\"},{\"character\":\"Otávio\",\"line\":26,\"evidence\":\"ele rasgou a autorização na frente dela.\"}],\"objects\":[{\"name\":\"autorização\",\"action\":\"lose\",\"line\":26,\"evidence\":\"ele rasgou a autorização na frente dela.\"}]}",
+ "output_tokens": 330,
+ "input_tokens": 3597,
+ "cli_cost_usd": 0.00040616000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.26,
+ "date": "2026-12-17T02:22:52+00:00",
+ "cost_usd": 0.0005247
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Miriam\",\"mode\":\"physical\",\"line\":74,\"evidence\":\"Na capital, Miriam esperou que todos descessem.\"},{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"Agnes chamou o guarda\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Miriam\",\"emotion\":\"rancor\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":75,\"evidence\":\"Ele expulsou meus pais da terra deles.\"},{\"character\":\"Agnes\",\"emotion\":\"compaixão\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":76,\"evidence\":\"mas antes lhe comprou um café com leite\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 494,
+ "input_tokens": 2466,
+ "cli_cost_usd": 0.0183134,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.11,
+ "date": "2026-12-17T02:15:53+00:00",
+ "cost_usd": 0.019744
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Dona Lourdes\", \"mode\": \"physical\", \"line\": 49, \"evidence\": \"Não precisa dessa cara, filha. Eu ainda sei quem você é.\"},\n    {\"character\": \"médico\", \"mode\": \"physical\", \"line\": 48, \"evidence\": \"O médico falou devagar, empurrando a caixa de lenços para o meu lado.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1601,
+ "input_tokens": 2522,
+ "cli_cost_usd": 0.0010297700000000002,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 14.78,
+ "date": "2026-12-17T02:17:08+00:00",
+ "cost_usd": 0.0010527
+}

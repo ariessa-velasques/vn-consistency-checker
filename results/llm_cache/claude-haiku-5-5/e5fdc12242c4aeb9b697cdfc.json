@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Dona Cida\", \"mode\": \"physical\", \"line\": 25, \"evidence\": \"Dona Cida pendurava meia como quem faz joalheria.\"}, {\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 27, \"evidence\": \"Murilo apareceu com os pregadores na boca e tentou falar assim mesmo.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 617,
+ "input_tokens": 2476,
+ "cli_cost_usd": 0.00052857,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.04,
+ "date": "2026-12-17T02:17:40+00:00",
+ "cost_usd": 0.0005561
+}

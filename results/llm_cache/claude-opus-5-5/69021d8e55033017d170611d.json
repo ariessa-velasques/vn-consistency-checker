@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 46, \"evidence\": \"Passei a tarde em cima de uma escada\"}, {\"character\": \"Professora Marta\", \"mode\": \"physical\", \"line\": 47, \"evidence\": \"Um pouco mais para a esquerda. A outra esquerda.\"}, {\"character\": \"Júlio\", \"mode\": \"physical\", \"line\": 48, \"evidence\": \"Júlio atravessou o pátio equilibrando três bandejas e fez uma reverência sem derrubar nada\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 219,
+ "input_tokens": 2453,
+ "cli_cost_usd": 0.0127094,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.43,
+ "date": "2026-12-17T02:14:11+00:00",
+ "cost_usd": 0.014192
+}

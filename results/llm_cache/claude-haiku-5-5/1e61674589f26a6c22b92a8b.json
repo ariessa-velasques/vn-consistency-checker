@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Paula\", \"mode\": \"physical\", \"line\": 49, \"evidence\": \"Paula tamborilou no encosto da cadeira os primeiros compassos de Brahms e esperou.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 671,
+ "input_tokens": 2466,
+ "cli_cost_usd": 0.00055357,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.88,
+ "date": "2026-12-17T02:18:20+00:00",
+ "cost_usd": 0.0005821
+}

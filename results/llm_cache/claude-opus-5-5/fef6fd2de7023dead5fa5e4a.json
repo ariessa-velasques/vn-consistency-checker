@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 69, \"evidence\": \"Norma recortou a página, grampeou no processo\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Norma\", \"emotion\": \"alívio\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 69, \"evidence\": \"pela primeira vez no mês, foi almoçar sentada\"}], \"resolutions\": [{\"character\": \"Norma\", \"line\": 69, \"evidence\": \"pela primeira vez no mês, foi almoçar sentada\"}], \"objects\": []}",
+ "output_tokens": 205,
+ "input_tokens": 2422,
+ "cli_cost_usd": 0.012181399999999998,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.64,
+ "date": "2026-12-17T02:14:23+00:00",
+ "cost_usd": 0.013788
+}

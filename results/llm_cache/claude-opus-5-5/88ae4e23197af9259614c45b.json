@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Tomé\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Tomé mergulhou do trapiche\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Rimos. Depois paramos de rir.\"},{\"character\":\"Valter\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"Valter o trouxe para a margem quando já escurecia.\"},{\"character\":\"Nádia\",\"mode\":\"physical\",\"line\":19,\"evidence\":\"Ele não respira. Gael, ele não respira faz tempo.\"}],\"life_status\":[{\"character\":\"Tomé\",\"status\":\"dead\",\"kind\":\"event\",\"line\":19,\"evidence\":\"Ele não respira. Gael, ele não respira faz tempo.\"}],\"locations\":[],\"emotions\":[{\"character\":\"Nádia\",\"emotion\":\"desespero\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":19,\"evidence\":\"Gael, ele não respira faz tempo.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 596,
+ "input_tokens": 2485,
+ "cli_cost_usd": 0.0205054,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.98,
+ "date": "2026-12-17T02:14:47+00:00",
+ "cost_usd": 0.02186
+}

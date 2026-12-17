@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Fuligem\",\"mode\":\"physical\",\"line\":53,\"evidence\":\"O forno acendeu com um espirro de Fuligem.\"},{\"character\":\"Burgomestre\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Isso é permitido?\"},{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":55,\"evidence\":\"Prove o pão e depois me diga.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 825,
+ "input_tokens": 3534,
+ "cli_cost_usd": 0.0006410599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.78,
+ "date": "2026-12-17T02:22:21+00:00",
+ "cost_usd": 0.0007659000000000001
+}

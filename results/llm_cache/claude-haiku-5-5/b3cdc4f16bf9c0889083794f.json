@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Baltazar\",\"mode\":\"physical\",\"line\":81,\"evidence\":\"Fim da linha, dona Agnes.\"},{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":82,\"evidence\":\"Ela olhou o relógio\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 664,
+ "input_tokens": 3563,
+ "cli_cost_usd": 0.0005663599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.4,
+ "date": "2026-12-17T02:24:32+00:00",
+ "cost_usd": 0.0006883
+}

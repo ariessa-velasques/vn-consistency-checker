@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Dona Lourdes\", \"mode\": \"physical\", \"line\": 70, \"evidence\": \"Dona Lourdes usou o vestido azul e perguntou duas vezes de quem era a festa.\"},\n    {\"character\": \"Rafael\", \"mode\": \"physical\", \"line\": 71, \"evidence\": \"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 856,
+ "input_tokens": 2546,
+ "cli_cost_usd": 0.0006620700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.42,
+ "date": "2026-12-17T02:17:40+00:00",
+ "cost_usd": 0.0006826
+}

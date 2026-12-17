@@ -1,0 +1,245 @@
+{
+ "script": "s03_coroa_de_cinzas.rpy",
+ "mode": "structural",
+ "model": null,
+ "effort": null,
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E3",
+   "node": "nevoeiro",
+   "message": "O ciclo nevoeiro → clareira → riacho nunca chega a um final.",
+   "subject": "nevoeiro,clareira,riacho",
+   "path": [
+    "start",
+    "ponte",
+    "acampamento",
+    "nevoeiro"
+   ],
+   "evidence": [],
+   "dismissed": false,
+   "id": "09f166454c"
+  }
+ ],
+ "stats": {
+  "requests": 0,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "latency_s": 0,
+  "models_used": [],
+  "dates": []
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Os tambores do usurpador já se ouviam do vale quando Iara e Bram chegaram ao rio.\"\nbr \"São trinta cavaleiros, alteza. Talvez quarenta.\"\n\"De um lado, a velha ponte de cordas. Do outro, a trilha do desfiladeiro, que ninguém usava desde o degelo.\"\nmenu:\n    \"Cruzar a ponte e cortar as cordas\":\n        jump ponte\n    \"Arriscar o desfiladeiro\":\n        jump desfiladeiro",
+    "speakers": [
+     "Bram"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "ponte": {
+    "text": "\"Iara já pisava a outra margem quando percebeu que ele não vinha atrás.\"\nbr \"Alguém precisa cortar deste lado.\"\n\"A espada desceu uma vez só. A ponte foi embora com os cavaleiros e com ele.\"\n\"Ao entardecer, o rio o deixou numa curva de areia. Iara empilhou as pedras sozinha, até não se ver mais o manto azul.\"\njump acampamento",
+    "speakers": [
+     "Bram"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 15
+   },
+   "desfiladeiro": {
+    "text": "\"Passaram de lado, com as costas na rocha, contando os passos para não olhar para baixo.\"\n\"Bram torceu o tornozelo na última curva e xingou três gerações de deuses.\"\nbr \"Se a senhora contar isso a alguém, nego até o fim.\"\ni \"Só conto quando for rainha.\"\njump acampamento",
+    "speakers": [
+     "Bram",
+     "Iara"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 22
+   },
+   "acampamento": {
+    "text": "\"A noite caiu sem lua. Iara acendeu um fogo pequeno, que desse calor sem dar sinal.\"\n\"Ao norte ficava a torre de Moira, a feiticeira que conhecera a sua mãe. Restava escolher por onde.\"\nmenu:\n    \"Seguir a estrada velha\":\n        jump torre\n    \"Cortar caminho pela mata\":\n        jump nevoeiro",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 29
+   },
+   "nevoeiro": {
+    "text": "\"A névoa subiu do chão como leite fervendo. As árvores eram todas a mesma árvore.\"\n\"Uma luzinha piscou à esquerda. À direita, barulho de água.\"\nmenu:\n    \"Ir até a luz\":\n        jump clareira\n    \"Procurar a água\":\n        jump riacho",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 38
+   },
+   "clareira": {
+    "text": "\"A luz era só um cogumelo, pálido e contente de si. No musgo, pegadas do tamanho dos pés de Iara.\"\ni \"São iguais às minhas. Será que eu já passei por aqui?\"\n\"Ela escolheu outra direção e a névoa a engoliu de novo.\"\njump nevoeiro",
+    "speakers": [
+     "Iara"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 47
+   },
+   "riacho": {
+    "text": "\"O riacho corria para cima, sem pressa, carregando folhas de um outono que ainda não tinha chegado.\"\n\"Iara bebeu um gole, seguiu a margem e saiu entre os mesmos troncos de antes, diante de um clarão fraco.\"\njump clareira",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 53
+   },
+   "torre": {
+    "text": "\"A torre não tinha sentinelas. Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"\nmo \"Vocês fazem mais barulho do que o exército que os persegue.\"\n\"Moira desceu a escada com uma coroa de cinzas nas mãos.\"\nmo \"Ela devolve o trono. Cobra apenas o nome de quem a usa.\"\nmenu:\n    \"Aceitar a coroa\":\n        jump final_pacto\n    \"Recusar\":\n        jump final_cinzas",
+    "speakers": [
+     "Moira"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 58
+   },
+   "final_pacto": {
+    "text": "\"As cinzas assentaram em seus cabelos como neve morna.\"\n\"Na manhã seguinte o povo aclamou a rainha. Ninguém soube dizer como ela se chamava, nem ela.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 69
+   },
+   "final_cinzas": {
+    "text": "i \"Prefiro perder o reino e saber quem perdeu.\"\n\"Moira soprou, e a coroa se desfez sobre a pedra.\"\nmo \"A sua mãe respondeu a mesma coisa. Sente-se, menina. Vamos pensar num jeito mais demorado.\"\nreturn",
+    "speakers": [
+     "Iara",
+     "Moira"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 74
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "ponte",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Cruzar a ponte e cortar as cordas",
+    "line": 11
+   },
+   {
+    "from": "start",
+    "to": "desfiladeiro",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Arriscar o desfiladeiro",
+    "line": 13
+   },
+   {
+    "from": "ponte",
+    "to": "acampamento",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 20
+   },
+   {
+    "from": "desfiladeiro",
+    "to": "acampamento",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 27
+   },
+   {
+    "from": "acampamento",
+    "to": "torre",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Seguir a estrada velha",
+    "line": 34
+   },
+   {
+    "from": "acampamento",
+    "to": "nevoeiro",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Cortar caminho pela mata",
+    "line": 36
+   },
+   {
+    "from": "nevoeiro",
+    "to": "clareira",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir até a luz",
+    "line": 43
+   },
+   {
+    "from": "nevoeiro",
+    "to": "riacho",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Procurar a água",
+    "line": 45
+   },
+   {
+    "from": "clareira",
+    "to": "nevoeiro",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 51
+   },
+   {
+    "from": "riacho",
+    "to": "clareira",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 56
+   },
+   {
+    "from": "torre",
+    "to": "final_pacto",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Aceitar a coroa",
+    "line": 65
+   },
+   {
+    "from": "torre",
+    "to": "final_cinzas",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Recusar",
+    "line": 67
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Clarice\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"cl \\\"Detetive? O Osvaldo e as suas ideias.\\\"\"}, {\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 21, \"evidence\": \"Helena guardou a chave no bolso do casaco.\"}], \"life_status\": [{\"character\": \"Augusto\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 20, \"evidence\": \"Augusto a usava no pescoço.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [{\"character\": \"Clarice\", \"line\": 20, \"evidence\": \"Fique com ela, se isso encerra o assunto.\"}], \"objects\": [{\"name\": \"chavinha de prata\", \"action\": \"acquire\", \"line\": 21, \"evidence\": \"Helena guardou a chave no bolso do casaco.\"}, {\"name\": \"chavinha de prata\", \"action\": \"lose\", \"line\": 19, \"evidence\": \"tirou do colo uma chavinha de prata.\"}]}",
+ "output_tokens": 346,
+ "input_tokens": 2517,
+ "cli_cost_usd": 0.00040127,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.84,
+ "date": "2026-12-17T02:16:14+00:00",
+ "cost_usd": 0.0004247
+}

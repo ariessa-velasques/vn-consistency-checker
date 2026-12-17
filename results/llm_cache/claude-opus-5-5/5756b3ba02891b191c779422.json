@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Fuligem\",\"mode\":\"physical\",\"line\":53,\"evidence\":\"O forno acendeu com um espirro de Fuligem\"},{\"character\":\"Burgomestre\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Isso é permitido?\"},{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":55,\"evidence\":\"Prove o pão e depois me diga.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[{\"character\":\"Burgomestre\",\"line\":56,\"evidence\":\"O burgomestre provou. Nunca mais tocou no assunto.\"}],\"objects\":[]}",
+ "output_tokens": 219,
+ "input_tokens": 3510,
+ "cli_cost_usd": 0.0128272,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.72,
+ "date": "2026-12-17T02:19:48+00:00",
+ "cost_usd": 0.01842
+}

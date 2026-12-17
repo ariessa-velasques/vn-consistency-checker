@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Duda\", \"mode\": \"physical\", \"line\": 22, \"evidence\": \"Duda fez chá e nenhuma das duas bebeu.\"}, {\"character\": \"Lia\", \"mode\": \"physical\", \"line\": 23, \"evidence\": \"li \\\"Se a gente não olhar, não tem nada lá.\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 581,
+ "input_tokens": 2470,
+ "cli_cost_usd": 0.00050937,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.64,
+ "date": "2026-12-17T02:16:30+00:00",
+ "cost_usd": 0.0005375
+}

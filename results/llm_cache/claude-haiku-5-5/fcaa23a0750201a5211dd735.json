@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Teo\",\"mode\":\"physical\",\"line\":49,\"evidence\":\"Teo se levantou\"},{\"character\":\"Dedé\",\"mode\":\"physical\",\"line\":53,\"evidence\":\"Dedé desfez o nó\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1006,
+ "input_tokens": 3593,
+ "cli_cost_usd": 0.00074336,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.85,
+ "date": "2026-12-17T02:22:23+00:00",
+ "cost_usd": 0.0008623
+}

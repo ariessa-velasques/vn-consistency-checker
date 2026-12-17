@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":31,\"evidence\":\"Murilo pôs o dinheiro na mesa\"},{\"character\":\"Bel\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"Desculpa pelo ladrão. E pelo parasita. O resto eu mantenho.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Murilo\",\"emotion\":\"riso\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":34,\"evidence\":\"Ele riu\"},{\"character\":\"Bel\",\"emotion\":\"riso\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":34,\"evidence\":\"eu ri\"}],\"resolutions\":[{\"character\":\"Bel\",\"line\":32,\"evidence\":\"Desculpa, Bel, de verdade.\"},{\"character\":\"Murilo\",\"line\":33,\"evidence\":\"Desculpa pelo ladrão. E pelo parasita.\"},{\"character\":\"Bel\",\"line\":34,\"evidence\":\"acabamos dividindo um miojo na escada, ombro com ombro\"}],\"objects\":[{\"name\":\"comprovante de farmácia\",\"action\":\"use\",\"line\":31,\"evidence\":\"com um comprovante de farmácia\"}]}",
+ "output_tokens": 412,
+ "input_tokens": 2510,
+ "cli_cost_usd": 0.0170254,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.99,
+ "date": "2026-12-17T02:14:56+00:00",
+ "cost_usd": 0.01828
+}

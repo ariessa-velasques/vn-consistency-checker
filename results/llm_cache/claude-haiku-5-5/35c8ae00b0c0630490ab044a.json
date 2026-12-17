@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 54, \"evidence\": \"Toquei de olhos fechados até errar, e depois toquei o erro de propósito.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 573,
+ "input_tokens": 2422,
+ "cli_cost_usd": 0.00049577,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.57,
+ "date": "2026-12-17T02:18:27+00:00",
+ "cost_usd": 0.0005287
+}

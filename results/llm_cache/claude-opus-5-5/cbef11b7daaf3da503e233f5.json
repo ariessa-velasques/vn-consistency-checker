@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Bram\",\"mode\":\"physical\",\"line\":59,\"evidence\":\"Bram encostou o ombro no portão\"},{\"character\":\"Moira\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Vocês fazem mais barulho do que o exército que os persegue.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"coroa de cinzas\",\"action\":\"use\",\"line\":61,\"evidence\":\"Moira desceu a escada com uma coroa de cinzas nas mãos\"}]}",
+ "output_tokens": 193,
+ "input_tokens": 3585,
+ "cli_cost_usd": 0.0129072,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.89,
+ "date": "2026-12-17T02:19:46+00:00",
+ "cost_usd": 0.0182
+}

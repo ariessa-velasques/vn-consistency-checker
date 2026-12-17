@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":39,\"evidence\":\"Os tomates estavam lindos. Lindos demais.\"},{\"character\":\"Naomi\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Antes que pergunte: fui eu que autorizei. Sem tomate, escorbuto.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 153,
+ "input_tokens": 2438,
+ "cli_cost_usd": 0.0112694,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.57,
+ "date": "2026-12-17T02:14:58+00:00",
+ "cost_usd": 0.012812
+}

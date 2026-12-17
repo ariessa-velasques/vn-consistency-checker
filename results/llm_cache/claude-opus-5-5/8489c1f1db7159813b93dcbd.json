@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Kelly\",\"mode\":\"physical\",\"line\":20,\"evidence\":\"Kelly, a goleira, juntou o time no vestiário\"}],\"life_status\":[],\"locations\":[{\"character\":\"Kelly\",\"to\":\"away\",\"place\":\"Goiânia\",\"line\":21,\"evidence\":\"O clube de Goiânia me contratou. Me mudo amanhã\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"luvas\",\"action\":\"acquire\",\"line\":22,\"evidence\":\"Ela levou as luvas\"}]}",
+ "output_tokens": 191,
+ "input_tokens": 2472,
+ "cli_cost_usd": 0.0123014,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.22,
+ "date": "2026-12-17T02:11:01+00:00",
+ "cost_usd": 0.013708
+}

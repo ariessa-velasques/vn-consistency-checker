@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Pipo\",\"mode\":\"physical\",\"line\":45,\"evidence\":\"Capitã, aquela gaivota está parada no ar.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 332,
+ "input_tokens": 3569,
+ "cli_cost_usd": 0.00040156,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.34,
+ "date": "2026-12-17T02:23:40+00:00",
+ "cost_usd": 0.0005229000000000001
+}

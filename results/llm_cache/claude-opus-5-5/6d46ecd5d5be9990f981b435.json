@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Damião\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"O veio desce mais. Dá para sentir no cheiro.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Firmino\",\"to\":\"away\",\"line\":7,\"evidence\":\"tinha ido tentar a vida em Belém no começo do ano\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 142,
+ "input_tokens": 2411,
+ "cli_cost_usd": 0.02212,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.49,
+ "date": "2026-12-17T02:08:56+00:00",
+ "cost_usd": 0.012484
+}

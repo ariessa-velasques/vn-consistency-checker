@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Jô\",\"mode\":\"physical\",\"line\":65,\"evidence\":\"trazia a panela de pressão no colo\"},{\"character\":\"Dona Cida\",\"mode\":\"physical\",\"line\":67,\"evidence\":\"Dona Cida pôs mais um prato\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":67,\"evidence\":\"Murilo chorou e culpou a fumaça\"}],\"life_status\":[],\"locations\":[{\"character\":\"Jô\",\"to\":\"back\",\"place\":\"casa\",\"line\":65,\"evidence\":\"Às oito, bateram palma no portão\"}],\"emotions\":[{\"character\":\"Murilo\",\"emotion\":\"choro\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":67,\"evidence\":\"Murilo chorou e culpou a fumaça\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1801,
+ "input_tokens": 3540,
+ "cli_cost_usd": 0.0011302600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.25,
+ "date": "2026-12-17T02:24:09+00:00",
+ "cost_usd": 0.0012545
+}

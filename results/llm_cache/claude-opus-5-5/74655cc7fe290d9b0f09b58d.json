@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Iara\", \"mode\": \"physical\", \"line\": 75, \"evidence\": \"Prefiro perder o reino e saber quem perdeu.\"}, {\"character\": \"Moira\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"Moira soprou, e a coroa se desfez sobre a pedra.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"coroa de cinzas\", \"action\": \"lose\", \"line\": 76, \"evidence\": \"a coroa se desfez sobre a pedra\"}]}",
+ "output_tokens": 201,
+ "input_tokens": 2435,
+ "cli_cost_usd": 0.0122054,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.14,
+ "date": "2026-12-17T02:14:29+00:00",
+ "cost_usd": 0.01376
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Tia Celeste\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Tia Celeste passou o café\"},{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":72,\"evidence\":\"O mar está subindo.\"},{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":73,\"evidence\":\"Então senta logo.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Tia Celeste\",\"to\":\"back\",\"place\":\"Recife\",\"line\":71,\"evidence\":\"Tia Celeste passou o café\"}],\"emotions\":[{\"character\":\"Tia Celeste\",\"emotion\":\"incômodo\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":71,\"evidence\":\"reclamou do pó\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 265,
+ "input_tokens": 3535,
+ "cli_cost_usd": 0.0139472,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.5,
+ "date": "2026-12-17T02:21:02+00:00",
+ "cost_usd": 0.01944
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Jô\", \"mode\": \"remote\", \"line\": 39, \"evidence\": \"Queridos: aqui venta, o orientador é doido e eu aprendi a fazer tainha.\"},\n    {\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 40, \"evidence\": \"Murilo leu em voz alta, imitando o sotaque novo que ela jurava não ter.\"},\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 44, \"evidence\": \"Escrevi quatro páginas e desenhei uma fogueira na margem.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [\n    {\"character\": \"Jô\", \"emotion\": \"saudade\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 39, \"evidence\": \"Saudade, Jô.\"}\n  ],\n  \"resolutions\": [],\n  \"objects\": [\n    {\"name\": \"carta\", \"action\": \"use\", \"line\": 40, \"evidence\": \"Murilo leu em voz alta, imitando o sotaque novo que ela jurava não ter.\"}\n  ]\n}",
+ "output_tokens": 1813,
+ "input_tokens": 2596,
+ "cli_cost_usd": 0.00115057,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.49,
+ "date": "2026-12-17T02:17:59+00:00",
+ "cost_usd": 0.0011661
+}

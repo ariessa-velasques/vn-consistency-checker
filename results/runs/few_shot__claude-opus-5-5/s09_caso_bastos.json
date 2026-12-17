@@ -1,0 +1,497 @@
+{
+ "script": "s09_caso_bastos.rpy",
+ "mode": "few_shot",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E1",
+   "node": "final_irene",
+   "message": "O final 'final_irene' não é alcançado por nenhum caminho a partir do início.",
+   "subject": "final_irene",
+   "path": [],
+   "evidence": [],
+   "dismissed": false,
+   "id": "bf1c47749a"
+  },
+  {
+   "category": "E10",
+   "node": "marina",
+   "message": "'recibo da marina do Tamarindo' é usado em 'marina', mas há caminho em que não foi obtido.",
+   "subject": "recibo da marina do Tamarindo",
+   "path": [
+    "start",
+    "cemiterio",
+    "marina"
+   ],
+   "evidence": [
+    "Norma alisou no balcão o papel carimbado, com a data virada para ele"
+   ],
+   "dismissed": false,
+   "id": "2bc210c66d"
+  }
+ ],
+ "stats": {
+  "requests": 10,
+  "invalid_json": 0,
+  "facts": 23,
+  "ungrounded": 0,
+  "calls": 10,
+  "input_tokens": 35461,
+  "output_tokens": 2171,
+  "cost_usd": 0.18526399999999998,
+  "latency_s": 70.77,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"O carro do empresário Leônidas Bastos despencou do píer na sexta. No domingo, enterraram um caixão lacrado.\"\n\"Na segunda, o caso caiu na mesa da inspetora Norma, com o bilhete nervoso de uma seguradora grampeado em cima.\"\nmenu:\n    \"Ir ao cemitério\":\n        jump cemiterio\n    \"Ir ao escritório da firma\":\n        jump escritorio",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 7
+   },
+   "cemiterio": {
+    "text": "\"Irene, a secretária, era a única visita. Trazia flores de plástico.\"\nir \"Ele tinha alergia às outras.\"\nno \"A senhora parece cansada.\"\nir \"Ele só descansava no barco, inspetora. Lá na marina do Tamarindo, vaga doze. Agora descansa aqui.\"\njump marina",
+    "speakers": [
+     "Irene",
+     "Norma"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "escritorio": {
+    "text": "\"Haviam esvaziado as gavetas com pressa, e a pressa esquece coisas. No fundo da terceira, um recibo da marina do Tamarindo.\"\n\"Aluguel da vaga doze, pago em dinheiro, com data de sábado. Um dia depois do acidente.\"\nno \"Para um morto, é bem pontual.\"\n\"Ela dobrou o recibo e o guardou na carteira.\"\njump marina",
+    "speakers": [
+     "Norma"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 23
+   },
+   "marina": {
+    "text": "\"O vigia da marina não gostava de perguntas nem de polícia.\"\nvi \"Vaga doze? Não sei de nada. Está vazia faz mês.\"\n\"Norma alisou no balcão o papel carimbado, com a data virada para ele. O homem leu duas vezes e coçou a nuca.\"\nvi \"Pode ser que tenha gente dormindo lá.\"\nmenu:\n    \"Pedir uma viatura pelo rádio\":\n        $ chamou_reforco = True\n        \"A central prometeu quinze minutos. Norma deu dez.\"\n        jump barco\n    \"Ir sozinha\":\n        jump barco",
+    "speakers": [
+     "Vigia"
+    ],
+    "flag_sets": {
+     "chamou_reforco": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 30
+   },
+   "barco": {
+    "text": "\"Na cabine, um homem de barba por fazer fritava ovos. Era o mesmo rosto da foto do obituário.\"\nle \"Eu não estava no carro. Soltei o freio e fiquei olhando. O caixão tem areia e duas listas telefônicas.\"\nle \"Iam me matar de verdade, inspetora. Achei melhor me adiantar.\"\nif chamou_reforco:\n    jump delegacia\nelse:\n    jump conves",
+    "speakers": [
+     "Leônidas"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "chamou_reforco"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 43
+   },
+   "delegacia": {
+    "text": "\"A viatura chegou antes de os ovos esfriarem. Na delegacia, Leônidas pediu papel e escreveu durante quatro horas.\"\n\"Nomes, contas, datas. O escrivão foi buscar café duas vezes e esqueceu de beber.\"\njump final_manchete",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 52
+   },
+   "conves": {
+    "text": "\"Conversaram no convés, com a cidade acesa do outro lado da baía.\"\nle \"Se a senhora me prender, não chego vivo ao julgamento.\"\n\"Norma acreditou nele. Era a parte ruim.\"\nmenu:\n    \"Levá-lo mesmo assim\":\n        jump final_manchete\n    \"Desamarrar o barco\":\n        jump final_fuga",
+    "speakers": [
+     "Leônidas"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 57
+   },
+   "final_manchete": {
+    "text": "\"O jornal de quinta trouxe na capa: MORTO DEPÕE E DERRUBA TRÊS.\"\n\"Norma recortou a página, grampeou no processo e, pela primeira vez no mês, foi almoçar sentada.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 67
+   },
+   "final_fuga": {
+    "text": "\"A corda caiu na água sem fazer barulho.\"\nno \"Vaga doze. Vazia faz mês.\"\nvi \"Foi o que eu disse.\"\nreturn",
+    "speakers": [
+     "Norma",
+     "Vigia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 72
+   },
+   "final_irene": {
+    "text": "\"Irene esperava na plataforma com duas passagens e um vestido amarelo.\"\nno \"Bonito. A senhora não usa luto?\"\nir \"Só usei pelo tempo do contrato.\"\n\"Ela estendeu os pulsos antes que Norma pedisse.\"\nreturn",
+    "speakers": [
+     "Irene",
+     "Norma"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 78
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "cemiterio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir ao cemitério",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "escritorio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir ao escritório da firma",
+    "line": 14
+   },
+   {
+    "from": "cemiterio",
+    "to": "marina",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 21
+   },
+   {
+    "from": "escritorio",
+    "to": "marina",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 28
+   },
+   {
+    "from": "marina",
+    "to": "barco",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pedir uma viatura pelo rádio",
+    "line": 39
+   },
+   {
+    "from": "marina",
+    "to": "barco",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir sozinha",
+    "line": 41
+   },
+   {
+    "from": "barco",
+    "to": "delegacia",
+    "type": "conditional",
+    "condition": "chamou_reforco",
+    "choice_text": null,
+    "line": 48
+   },
+   {
+    "from": "barco",
+    "to": "conves",
+    "type": "conditional",
+    "condition": "else",
+    "choice_text": null,
+    "line": 50
+   },
+   {
+    "from": "delegacia",
+    "to": "final_manchete",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 55
+   },
+   {
+    "from": "conves",
+    "to": "final_manchete",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Levá-lo mesmo assim",
+    "line": 63
+   },
+   {
+    "from": "conves",
+    "to": "final_fuga",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Desamarrar o barco",
+    "line": 65
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [],
+   "life_status": [
+    {
+     "line": 8,
+     "evidence": "O carro do empresário Leônidas Bastos despencou do píer na sexta. No domingo, enterraram um caixão lacrado.",
+     "character": "Leônidas",
+     "status": "dead",
+     "kind": "event"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 9,
+     "evidence": "com o bilhete nervoso de uma seguradora grampeado em cima",
+     "name": "bilhete da seguradora",
+     "action": "acquire"
+    }
+   ]
+  },
+  "cemiterio": {
+   "characters_present": [
+    {
+     "line": 17,
+     "evidence": "Irene, a secretária, era a única visita",
+     "character": "Irene",
+     "mode": "physical"
+    },
+    {
+     "line": 19,
+     "evidence": "A senhora parece cansada.",
+     "character": "Norma",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "escritorio": {
+   "characters_present": [
+    {
+     "line": 26,
+     "evidence": "Para um morto, é bem pontual.",
+     "character": "Norma",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 27,
+     "evidence": "Ela dobrou o recibo e o guardou na carteira.",
+     "name": "recibo da marina do Tamarindo",
+     "action": "acquire"
+    }
+   ]
+  },
+  "marina": {
+   "characters_present": [
+    {
+     "line": 32,
+     "evidence": "Vaga doze? Não sei de nada.",
+     "character": "Vigia",
+     "mode": "physical"
+    },
+    {
+     "line": 33,
+     "evidence": "Norma alisou no balcão o papel carimbado",
+     "character": "Norma",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 33,
+     "evidence": "Norma alisou no balcão o papel carimbado, com a data virada para ele",
+     "name": "recibo da marina do Tamarindo",
+     "action": "use"
+    }
+   ]
+  },
+  "barco": {
+   "characters_present": [
+    {
+     "line": 44,
+     "evidence": "um homem de barba por fazer fritava ovos",
+     "character": "Leônidas",
+     "mode": "physical"
+    },
+    {
+     "line": 46,
+     "evidence": "inspetora",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 44,
+     "evidence": "Era o mesmo rosto da foto do obituário",
+     "character": "Leônidas",
+     "status": "alive",
+     "kind": "event"
+    }
+   ],
+   "locations": [
+    {
+     "line": 45,
+     "evidence": "Eu não estava no carro",
+     "character": "Leônidas",
+     "to": "back",
+     "place": "barco"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "delegacia": {
+   "characters_present": [
+    {
+     "line": 53,
+     "evidence": "Leônidas pediu papel e escreveu durante quatro horas",
+     "character": "Leônidas",
+     "mode": "physical"
+    },
+    {
+     "line": 54,
+     "evidence": "O escrivão foi buscar café duas vezes",
+     "character": "escrivão",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "conves": {
+   "characters_present": [
+    {
+     "line": 59,
+     "evidence": "Se a senhora me prender, não chego vivo ao julgamento.",
+     "character": "Leônidas",
+     "mode": "physical"
+    },
+    {
+     "line": 60,
+     "evidence": "Norma acreditou nele.",
+     "character": "Norma",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_manchete": {
+   "characters_present": [
+    {
+     "line": 69,
+     "evidence": "Norma recortou a página",
+     "character": "Norma",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_fuga": {
+   "characters_present": [
+    {
+     "line": 74,
+     "evidence": "Vaga doze. Vazia faz mês.",
+     "character": "Norma",
+     "mode": "physical"
+    },
+    {
+     "line": 75,
+     "evidence": "Foi o que eu disse.",
+     "character": "Vigia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_irene": {
+   "characters_present": [
+    {
+     "line": 79,
+     "evidence": "Irene esperava na plataforma",
+     "character": "Irene",
+     "mode": "physical"
+    },
+    {
+     "line": 80,
+     "evidence": "Bonito. A senhora não usa luto?",
+     "character": "Norma",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 79,
+     "evidence": "com duas passagens",
+     "name": "passagens",
+     "action": "acquire"
+    }
+   ]
+  }
+ }
+}

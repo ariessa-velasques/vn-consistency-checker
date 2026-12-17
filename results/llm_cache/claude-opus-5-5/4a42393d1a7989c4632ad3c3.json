@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"fogueira\", \"subject\": \"Júlio\", \"message\": \"Júlio expulsa Sofia chorando de raiva na cozinha e, na passagem seguinte, a abraça e a chama de melhor dupla sem desculpa nem conversa narrada.\", \"evidence\": [\"jl \\\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\\\"\", \"Júlio abriu espaço no banco, passou o braço pelos meus ombros e encheu minha mão de amendoim.\"]}, {\"category\": \"E9\", \"node\": \"lanternas\", \"subject\": \"Henrique\", \"message\": \"No ramo da rodoviária Henrique se mudou para Curitiba, mas a cena das lanternas o coloca fisicamente presente na beira do rio.\", \"evidence\": [\"O ônibus saiu com onze minutos de atraso.\", \"Henrique segurou a armação enquanto eu acendia o pavio\"]}]}",
+ "output_tokens": 340,
+ "input_tokens": 3601,
+ "cli_cost_usd": 0.025148000000000004,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.06,
+ "date": "2026-12-17T02:12:41+00:00",
+ "cost_usd": 0.021204
+}

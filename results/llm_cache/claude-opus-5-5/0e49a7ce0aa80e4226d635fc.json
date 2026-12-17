@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[],\"life_status\":[{\"character\":\"Leônidas\",\"status\":\"dead\",\"kind\":\"event\",\"line\":8,\"evidence\":\"O carro do empresário Leônidas Bastos despencou do píer na sexta. No domingo, enterraram um caixão lacrado.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"bilhete da seguradora\",\"action\":\"acquire\",\"line\":9,\"evidence\":\"com o bilhete nervoso de uma seguradora grampeado em cima\"}]}",
+ "output_tokens": 412,
+ "input_tokens": 3561,
+ "cli_cost_usd": 0.017095199999999998,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.49,
+ "date": "2026-12-17T02:19:08+00:00",
+ "cost_usd": 0.022484
+}

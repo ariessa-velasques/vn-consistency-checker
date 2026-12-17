@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dr. Tito\",\"mode\":\"physical\",\"line\":42,\"evidence\":\"Tito acendia um cigarro atrás do outro\"},{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":44,\"evidence\":\"Ainda estou escolhendo, doutor.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 735,
+ "input_tokens": 3542,
+ "cli_cost_usd": 0.00059766,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.94,
+ "date": "2026-12-17T02:22:11+00:00",
+ "cost_usd": 0.0007217
+}

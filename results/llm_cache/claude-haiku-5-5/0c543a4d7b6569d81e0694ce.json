@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Otávio\", \"mode\": \"physical\", \"line\": 6, \"evidence\": \"Uma semana depois do enterro do pai, Otávio e Mirela abriram a casa de praia.\"}, {\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 6, \"evidence\": \"Uma semana depois do enterro do pai, Otávio e Mirela abriram a casa de praia.\"}, {\"character\": \"Tia Celeste\", \"mode\": \"physical\", \"line\": 7, \"evidence\": \"Tia Celeste, que morava no chalé dos fundos havia vinte anos, já estava com o café passado.\"}], \"life_status\": [{\"character\": \"pai\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 6, \"evidence\": \"Uma semana depois do enterro do pai, Otávio e Mirela abriram a casa de praia.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 318,
+ "input_tokens": 2567,
+ "cli_cost_usd": 0.00039727,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.12,
+ "date": "2026-12-17T02:17:11+00:00",
+ "cost_usd": 0.00041569999999999997
+}

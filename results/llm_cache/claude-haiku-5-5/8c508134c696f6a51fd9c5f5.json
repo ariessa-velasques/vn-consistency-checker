@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Vó Zulmira\", \"mode\": \"memory\", \"line\": 29, \"evidence\": \"Vocês deixaram a porta da escada aberta, meninas.\"},\n    {\"character\": \"Duda\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Duda apertou meu braço até doer.\"},\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Duda apertou meu braço até doer.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1483,
+ "input_tokens": 2517,
+ "cli_cost_usd": 0.00096977,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.58,
+ "date": "2026-12-17T02:16:44+00:00",
+ "cost_usd": 0.0009932
+}

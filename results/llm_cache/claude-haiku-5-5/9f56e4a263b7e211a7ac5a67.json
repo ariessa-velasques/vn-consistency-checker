@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":47,\"evidence\":\"Reli a linha até ter certeza\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"protagonista\",\"emotion\":\"medo\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":47,\"evidence\":\"até ter medo\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 796,
+ "input_tokens": 3512,
+ "cli_cost_usd": 0.0006221600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.09,
+ "date": "2026-12-17T02:23:22+00:00",
+ "cost_usd": 0.0007492
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Jô\",\"mode\":\"physical\",\"line\":65,\"evidence\":\"Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.\"},{\"character\":\"Dona Cida\",\"mode\":\"physical\",\"line\":67,\"evidence\":\"Dona Cida pôs mais um prato.\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":67,\"evidence\":\"Murilo chorou e culpou a fumaça.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Jô\",\"to\":\"back\",\"place\":\"\",\"line\":65,\"evidence\":\"Jô tinha viajado a noite inteira\"},{\"character\":\"Jô\",\"to\":\"back\",\"place\":\"\",\"line\":66,\"evidence\":\"Semana de folga. Vim pelo milho.\"}],\"emotions\":[{\"character\":\"Murilo\",\"emotion\":\"emoção/choro\",\"valence\":\"positive\",\"intensity\":\"strong\",\"line\":67,\"evidence\":\"Murilo chorou e culpou a fumaça.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 348,
+ "input_tokens": 2456,
+ "cli_cost_usd": 0.015313400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.28,
+ "date": "2026-12-17T02:15:25+00:00",
+ "cost_usd": 0.016784
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"Helena pôs o frasco sobre a mesa do café\"}, {\"character\": \"Dr. Tito\", \"mode\": \"physical\", \"line\": 66, \"evidence\": \"Tito olhou para a janela, mediu a distância até o portão e acabou por se sentar.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"vidrinho sem rótulo\", \"action\": \"use\", \"line\": 64, \"evidence\": \"Helena pôs o frasco sobre a mesa do café\"}]}",
+ "output_tokens": 218,
+ "input_tokens": 2488,
+ "cli_cost_usd": 0.0129694,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.28,
+ "date": "2026-12-17T02:14:30+00:00",
+ "cost_usd": 0.014312
+}

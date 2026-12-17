@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":64,\"evidence\":\"Amanhecemos sentadas na grama\"},{\"character\":\"Duda\",\"mode\":\"physical\",\"line\":65,\"evidence\":\"A gente diz que foi o encanamento.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 743,
+ "input_tokens": 3514,
+ "cli_cost_usd": 0.0005960599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.91,
+ "date": "2026-12-17T02:22:41+00:00",
+ "cost_usd": 0.0007229000000000001
+}

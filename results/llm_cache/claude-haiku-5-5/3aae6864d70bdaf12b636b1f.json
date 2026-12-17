@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Vera\",\"mode\":\"physical\",\"line\":75,\"evidence\":\"Ele diria que entramos atrasados.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"e eu comecei\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 587,
+ "input_tokens": 3495,
+ "cli_cost_usd": 0.00051426,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.19,
+ "date": "2026-12-17T02:24:14+00:00",
+ "cost_usd": 0.000643
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 22, \"evidence\": \"Abri a gaveta do Brahms, e o cheiro de papel velho me levou de volta aos dezenove anos.\"},\n    {\"character\": \"Maestro Anselmo\", \"mode\": \"memory\", \"line\": 23, \"evidence\": \"Naquele inverno, o maestro batia o compasso na minha cadeira com uma colher de chá.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [\n    {\"name\": \"partitura\", \"action\": \"acquire\", \"line\": 25, \"evidence\": \"levei a partitura comigo\"}\n  ]\n}",
+ "output_tokens": 1189,
+ "input_tokens": 2541,
+ "cli_cost_usd": 0.00082757,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.23,
+ "date": "2026-12-17T02:17:56+00:00",
+ "cost_usd": 0.0008486
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Encontrei Paula sentada no chão dos bastidores\"}, {\"character\": \"Paula\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Encontrei Paula sentada no chão dos bastidores, com o violino largado a um metro dela.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Paula\", \"emotion\": \"desespero\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 32, \"evidence\": \"Ela chorava sem som, com a boca aberta, como se faltasse ar.\"}, {\"character\": \"Paula\", \"emotion\": \"desespero\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 33, \"evidence\": \"Acabou. Eu nunca mais quero pisar num palco.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 310,
+ "input_tokens": 2479,
+ "cli_cost_usd": 0.014737400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.69,
+ "date": "2026-12-17T02:15:02+00:00",
+ "cost_usd": 0.016116
+}

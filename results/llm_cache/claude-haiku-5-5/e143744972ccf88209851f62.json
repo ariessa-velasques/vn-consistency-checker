@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Tomé\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Tomé mergulhou do trapiche\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Rimos.\"},{\"character\":\"Valter\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"Valter o trouxe para a margem\"},{\"character\":\"Nádia\",\"mode\":\"physical\",\"line\":19,\"evidence\":\"Ele não respira faz tempo.\"}],\"life_status\":[{\"character\":\"Tomé\",\"status\":\"dead\",\"kind\":\"event\",\"line\":19,\"evidence\":\"Ele não respira faz tempo.\"}],\"locations\":[],\"emotions\":[{\"character\":\"protagonista\",\"emotion\":\"riso\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":17,\"evidence\":\"Rimos.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1820,
+ "input_tokens": 3582,
+ "cli_cost_usd": 0.00114816,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.29,
+ "date": "2026-12-17T02:23:09+00:00",
+ "cost_usd": 0.0012682000000000001
+}

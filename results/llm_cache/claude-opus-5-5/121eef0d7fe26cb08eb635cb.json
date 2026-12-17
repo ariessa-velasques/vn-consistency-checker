@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Leônidas\",\"mode\":\"physical\",\"line\":53,\"evidence\":\"Leônidas pediu papel e escreveu durante quatro horas\"},{\"character\":\"escrivão\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"O escrivão foi buscar café duas vezes\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 143,
+ "input_tokens": 3519,
+ "cli_cost_usd": 0.011379199999999999,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.42,
+ "date": "2026-12-17T02:19:45+00:00",
+ "cost_usd": 0.016936
+}

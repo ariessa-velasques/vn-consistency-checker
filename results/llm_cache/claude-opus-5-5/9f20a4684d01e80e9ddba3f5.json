@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"sala\", \"subject\": \"Mirela\", \"message\": \"Logo após Mirela descobrir as cartas e dizer que tem nojo do pai, ela aparece cantarolando, beija o retrato dele e brinda a ele, sem nenhuma causa narrada para a mudança.\", \"evidence\": [\"Quarenta anos de mentira. Eu tenho nojo dele, Otávio. Nojo. Não fala o nome desse homem perto de mim.\", \"Mirela veio cantarolando da cozinha com uma garrafa de vinho. Deu um beijo no retrato do pai e o endireitou na parede.\", \"Ao melhor pai que alguém já teve! Anda, Otávio, levanta esse copo.\"]}, {\"category\": \"E7\", \"node\": \"final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife em todos os caminhos e depois passa o café na casa de praia sem que nenhum retorno ou visita seja narrado.\", \"evidence\": [\"entregou o chalé ao novo inquilino\", \"Recife é quente demais para amarelo\", \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas\"]}]}",
+ "output_tokens": 618,
+ "input_tokens": 3832,
+ "cli_cost_usd": 0.032556,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.41,
+ "date": "2026-12-17T02:12:49+00:00",
+ "cost_usd": 0.027688
+}

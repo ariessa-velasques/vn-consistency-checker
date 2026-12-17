@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Clarice\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Clarice ouviu o testamento até o fim\"},{\"character\":\"Osvaldo\",\"mode\":\"physical\",\"line\":73,\"evidence\":\"Osvaldo abriu o guarda-chuva\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Clarice\",\"emotion\":\"ressentimento\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":72,\"evidence\":\"Achei que merecia ao menos as cadeiras.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 204,
+ "input_tokens": 3550,
+ "cli_cost_usd": 0.0128472,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.78,
+ "date": "2026-12-17T02:20:04+00:00",
+ "cost_usd": 0.01828
+}

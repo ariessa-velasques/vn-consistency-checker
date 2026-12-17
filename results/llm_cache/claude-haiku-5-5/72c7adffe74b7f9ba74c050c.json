@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Iara\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Iara acendeu um fogo pequeno, que desse calor sem dar sinal.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 322,
+ "input_tokens": 2499,
+ "cli_cost_usd": 0.00038567,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.25,
+ "date": "2026-12-17T02:16:28+00:00",
+ "cost_usd": 0.00041089999999999996
+}

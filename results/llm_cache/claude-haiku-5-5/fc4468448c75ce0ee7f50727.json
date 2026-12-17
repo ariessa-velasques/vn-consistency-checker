@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Fuligem\", \"mode\": \"physical\", \"line\": 43, \"evidence\": \"fu \\\"Eu não roubei fogo nenhum. A sua chaminé entupiu com um ninho. Vi daqui de cima.\\\"\"}, {\"character\": \"Cora\", \"mode\": \"physical\", \"line\": 44, \"evidence\": \"co \\\"E os biscoitos?\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 169,
+ "input_tokens": 2551,
+ "cli_cost_usd": 0.00031957,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.66,
+ "date": "2026-12-17T02:16:47+00:00",
+ "cost_usd": 0.0003396
+}

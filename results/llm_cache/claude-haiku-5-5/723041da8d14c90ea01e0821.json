@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Toquei de olhos fechados\"},{\"character\":\"Maestro Anselmo\",\"mode\":\"physical\",\"line\":0,\"evidence\":\"\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"protagonista\",\"emotion\":\"gratidão\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":55,\"evidence\":\"Agradeci por isso.\"}],\"resolutions\":[],\"objects\":[{\"name\":\"partitura\",\"action\":\"use\",\"line\":54,\"evidence\":\"Toquei de olhos fechados\"}]}",
+ "output_tokens": 211,
+ "input_tokens": 3484,
+ "cli_cost_usd": 0.00032406000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.1,
+ "date": "2026-12-17T02:23:51+00:00",
+ "cost_usd": 0.00045390000000000003
+}

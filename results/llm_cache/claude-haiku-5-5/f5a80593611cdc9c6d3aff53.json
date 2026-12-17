@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Sofia\", \"mode\": \"physical\", \"line\": 23, \"evidence\": \"Você fala de robô desde o sexto ano. Vai, ué.\"}, {\"character\": \"Henrique\", \"mode\": \"physical\", \"line\": 24, \"evidence\": \"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\"}], \"life_status\": [], \"locations\": [{\"character\": \"Henrique\", \"to\": \"away\", \"place\": \"\", \"line\": 24, \"evidence\": \"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\"}], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"caixa de ferramentas do avô\", \"action\": \"use\", \"line\": 24, \"evidence\": \"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\"}]}",
+ "output_tokens": 287,
+ "input_tokens": 2496,
+ "cli_cost_usd": 0.00036757,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.53,
+ "date": "2026-12-17T02:16:26+00:00",
+ "cost_usd": 0.0003931
+}

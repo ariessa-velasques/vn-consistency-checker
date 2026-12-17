@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Jô\", \"mode\": \"remote\", \"line\": 39, \"evidence\": \"Queridos: aqui venta, o orientador é doido e eu aprendi a fazer tainha.\"}, {\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 40, \"evidence\": \"Murilo leu em voz alta\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 44, \"evidence\": \"Escrevi quatro páginas e desenhei uma fogueira na margem.\"}], \"life_status\": [], \"locations\": [{\"character\": \"Jô\", \"to\": \"away\", \"place\": \"Florianópolis\", \"line\": 39, \"evidence\": \"aqui venta, o orientador é doido e eu aprendi a fazer tainha\"}], \"emotions\": [{\"character\": \"Jô\", \"emotion\": \"saudade\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 39, \"evidence\": \"Saudade, Jô.\"}, {\"character\": \"Murilo\", \"emotion\": \"divertimento\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 40, \"evidence\": \"imitando o sotaque novo que ela jurava não ter\"}], \"resolutions\": [], \"objects\": [{\"name\": \"carta da Jô\", \"action\": \"acquire\", \"line\": 38, \"evidence\": \"Em maio chegou um envelope com areia dentro.\"}, {\"name\": \"carta da Jô\", \"action\": \"use\", \"line\": 40, \"evidence\": \"Murilo leu em voz alta\"}]}",
+ "output_tokens": 503,
+ "input_tokens": 2571,
+ "cli_cost_usd": 0.0193334,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.91,
+ "date": "2026-12-17T02:15:05+00:00",
+ "cost_usd": 0.020344
+}

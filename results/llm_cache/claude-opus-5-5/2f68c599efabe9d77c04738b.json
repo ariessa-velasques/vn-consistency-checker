@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 35, \"evidence\": \"Fizemos café para três, por costume, e jogamos uma xícara fora.\"}, {\"character\": \"Rafael\", \"mode\": \"remote\", \"line\": 37, \"evidence\": \"Cheguei. Faz um frio danado e o padeiro me chamou de rapaz.\"}, {\"character\": \"Dona Lourdes\", \"mode\": \"physical\", \"line\": 38, \"evidence\": \"Está comendo direito?\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 209,
+ "input_tokens": 2448,
+ "cli_cost_usd": 0.012469400000000002,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.37,
+ "date": "2026-12-17T02:13:59+00:00",
+ "cost_usd": 0.013972
+}

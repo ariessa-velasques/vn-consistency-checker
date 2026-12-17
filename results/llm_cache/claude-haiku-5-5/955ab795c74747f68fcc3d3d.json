@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Lia\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"Amanhecemos sentadas na grama, com as costas no muro.\"}, {\"character\": \"Duda\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"Amanhecemos sentadas na grama, com as costas no muro.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 152,
+ "input_tokens": 2446,
+ "cli_cost_usd": 0.00029007,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.63,
+ "date": "2026-12-17T02:17:17+00:00",
+ "cost_usd": 0.00032060000000000004
+}

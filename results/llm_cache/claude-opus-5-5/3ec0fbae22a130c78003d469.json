@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Nina\",\"mode\":\"physical\",\"line\":53,\"evidence\":\"Fui eu.\"},{\"character\":\"Caio\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Caio demorou a responder.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Caio\",\"emotion\":\"ruptura\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":56,\"evidence\":\"Não me procura mais.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 169,
+ "input_tokens": 3555,
+ "cli_cost_usd": 0.012187199999999999,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.37,
+ "date": "2026-12-17T02:19:49+00:00",
+ "cost_usd": 0.0176
+}

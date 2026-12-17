@@ -1,0 +1,498 @@
+{
+ "script": "s14_pedra_funda.rpy",
+ "mode": "zero_shot",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E4",
+   "node": "cabana",
+   "message": "A flag 'ouviu_assobio' é definida (linha 27) mas nunca é checada.",
+   "subject": "ouviu_assobio",
+   "path": [],
+   "evidence": [],
+   "dismissed": false,
+   "id": "0264ff47f3"
+  },
+  {
+   "category": "E9",
+   "node": "trilha",
+   "message": "Tomé morre em 'lago' em parte dos caminhos e está presente em 'trilha'.",
+   "subject": "Tomé",
+   "path": [
+    "start",
+    "lago",
+    "trilha"
+   ],
+   "evidence": [
+    "Ele não respira. Gael, ele não respira faz tempo.",
+    "Tomé ia na frente, chutando pedrinhas e conferindo a tela a cada curva."
+   ],
+   "dismissed": false,
+   "id": "e347455480"
+  },
+  {
+   "category": "E6",
+   "node": "capela",
+   "message": "Valter morre em 'mirante' e está presente em 'capela'.",
+   "subject": "Valter",
+   "path": [
+    "start",
+    "lago",
+    "trilha",
+    "mirante",
+    "capela"
+   ],
+   "evidence": [
+    "cobriu o rosto dele",
+    "Valter arrastou o banco mais pesado contra a porta e encostou as costas nele, ofegante."
+   ],
+   "dismissed": false,
+   "id": "af0ef80e0d"
+  }
+ ],
+ "stats": {
+  "requests": 9,
+  "invalid_json": 0,
+  "facts": 25,
+  "ungrounded": 0,
+  "calls": 9,
+  "input_tokens": 22516,
+  "output_tokens": 4317,
+  "cost_usd": 0.0044101,
+  "latency_s": 64.19,
+  "models_used": [
+   "claude-haiku-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"O acampamento Pedra Funda fechou em 1998, e a placa ainda dizia BEM-VINDOS. Nádia parou o carro embaixo dela.\"\n\"Valter, que tinha sido monitor ali, conhecia cada pedra. Tomé só queria nadar.\"\nto \"Último a chegar no lago lava a louça!\"\nmenu:\n    \"Ir com eles ao lago\":\n        jump lago\n    \"Chamar todo mundo para a cabana\":\n        jump cabana",
+    "speakers": [
+     "Tomé"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "lago": {
+    "text": "\"Tomé mergulhou do trapiche e a água se fechou sem uma onda. Rimos. Depois paramos de rir.\"\n\"Valter o trouxe para a margem quando já escurecia. A pele estava fria, e os olhos, cheios de areia.\"\nnd \"Ele não respira. Gael, ele não respira faz tempo.\"\n\"Nós o deixamos no barracão dos barcos, enrolado num cobertor.\"\njump trilha",
+    "speakers": [
+     "Nádia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "cabana": {
+    "text": "\"Jogamos truco à luz de vela. Tomé roubava mal e ganhava assim mesmo.\"\nva \"Antigamente a gente ouvia um assobio a esta hora. Os monitores diziam que era a pedra respirando.\"\n\"O assobio veio, como se tivesse esperado a deixa.\"\n$ ouviu_assobio = True\njump trilha",
+    "speakers": [
+     "Valter"
+    ],
+    "flag_sets": {
+     "ouviu_assobio": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 23
+   },
+   "trilha": {
+    "text": "\"De manhã o carro não pegou e o celular não tinha sinal. Valter falou em subir até o mirante, onde às vezes dava para ligar.\"\n\"Fomos em fila pela mata. Tomé ia na frente, chutando pedrinhas e conferindo a tela a cada curva.\"\nnd \"Ninguém sai da trilha. Combinado?\"\njump mirante",
+    "speakers": [
+     "Nádia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 30
+   },
+   "mirante": {
+    "text": "\"Do mirante se via o lago inteiro, redondo como um olho.\"\n\"O assobio subiu de baixo. Valter deu um passo para ouvir melhor, depois outro, e o segundo não tinha chão.\"\n$ ouviu_assobio = True\n\"Descemos pela encosta até onde ele estava. Nádia tirou o próprio casaco, cobriu o rosto dele e ficou ali, dizendo o nome do filho que ele tinha.\"\nmenu:\n    \"Tentar o carro de novo\":\n        jump estrada\n    \"Procurar abrigo na capela\":\n        jump capela",
+    "speakers": [],
+    "flag_sets": {
+     "ouviu_assobio": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 36
+   },
+   "estrada": {
+    "text": "\"O motor tossiu quatro vezes e pegou. Nádia dirigiu com os faróis apagados, por pedido meu.\"\nga \"Se alguém assobiar, não abaixa o vidro.\"\n\"A mesma árvore passou por nós três vezes. Na quarta, havia uma placa.\"\nmenu:\n    \"Seguir a placa\":\n        jump final_asfalto\n    \"Parar e voltar a pé\":\n        jump capela",
+    "speakers": [
+     "Gael"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 47
+   },
+   "capela": {
+    "text": "\"A capela tinha perdido o telhado, mas não as paredes. Entramos correndo.\"\n\"Valter arrastou o banco mais pesado contra a porta e encostou as costas nele, ofegante.\"\nnd \"Silêncio agora. Silêncio.\"\n\"Lá fora o assobio deu uma volta completa em torno de nós, sem pressa nenhuma.\"\njump final_amanhecer",
+    "speakers": [
+     "Nádia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 57
+   },
+   "final_asfalto": {
+    "text": "\"O asfalto apareceu de repente, com caminhão, buzina e cheiro de borracha.\"\n\"Nádia só parou no posto. Ficamos olhando a bomba de gasolina como se fosse um altar.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 64
+   },
+   "final_amanhecer": {
+    "text": "\"Quando clareou, o assobio parou. Na terra em volta da capela não havia pegadas, só um sulco perfeito, em círculo.\"\nga \"A gente pode ir?\"\n\"Ninguém respondeu, e eu entendi que a pergunta não tinha sido para nós.\"\nreturn",
+    "speakers": [
+     "Gael"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 69
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "lago",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir com eles ao lago",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "cabana",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Chamar todo mundo para a cabana",
+    "line": 14
+   },
+   {
+    "from": "lago",
+    "to": "trilha",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 21
+   },
+   {
+    "from": "cabana",
+    "to": "trilha",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 28
+   },
+   {
+    "from": "trilha",
+    "to": "mirante",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 34
+   },
+   {
+    "from": "mirante",
+    "to": "estrada",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Tentar o carro de novo",
+    "line": 43
+   },
+   {
+    "from": "mirante",
+    "to": "capela",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Procurar abrigo na capela",
+    "line": 45
+   },
+   {
+    "from": "estrada",
+    "to": "final_asfalto",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Seguir a placa",
+    "line": 53
+   },
+   {
+    "from": "estrada",
+    "to": "capela",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Parar e voltar a pé",
+    "line": 55
+   },
+   {
+    "from": "capela",
+    "to": "final_amanhecer",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 62
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 7,
+     "evidence": "Nádia parou o carro embaixo dela.",
+     "character": "Nádia",
+     "mode": "physical"
+    },
+    {
+     "line": 8,
+     "evidence": "Valter, que tinha sido monitor ali, conhecia cada pedra.",
+     "character": "Valter",
+     "mode": "physical"
+    },
+    {
+     "line": 8,
+     "evidence": "Tomé só queria nadar.",
+     "character": "Tomé",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 7,
+     "evidence": "Nádia parou o carro embaixo dela.",
+     "character": "Nádia",
+     "to": "back",
+     "place": "Pedra Funda"
+    },
+    {
+     "line": 8,
+     "evidence": "Valter, que tinha sido monitor ali, conhecia cada pedra.",
+     "character": "Valter",
+     "to": "back",
+     "place": "Pedra Funda"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "lago": {
+   "characters_present": [
+    {
+     "line": 17,
+     "evidence": "Tomé mergulhou do trapiche e a água se fechou sem uma onda.",
+     "character": "Tomé",
+     "mode": "physical"
+    },
+    {
+     "line": 18,
+     "evidence": "Valter o trouxe para a margem quando já escurecia.",
+     "character": "Valter",
+     "mode": "physical"
+    },
+    {
+     "line": 19,
+     "evidence": "Ele não respira faz tempo.",
+     "character": "Gael",
+     "mode": "physical"
+    },
+    {
+     "line": 19,
+     "evidence": "nd \"Ele não respira. Gael, ele não respira faz tempo.\"",
+     "character": "Nádia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 19,
+     "evidence": "Ele não respira. Gael, ele não respira faz tempo.",
+     "character": "Tomé",
+     "status": "dead",
+     "kind": "event"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "cabana": {
+   "characters_present": [
+    {
+     "line": 24,
+     "evidence": "Jogamos truco à luz de vela.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 24,
+     "evidence": "Tomé roubava mal e ganhava assim mesmo.",
+     "character": "Tomé",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "trilha": {
+   "characters_present": [
+    {
+     "line": 31,
+     "evidence": "Valter falou em subir até o mirante, onde às vezes dava para ligar.",
+     "character": "Valter",
+     "mode": "physical"
+    },
+    {
+     "line": 32,
+     "evidence": "Tomé ia na frente, chutando pedrinhas e conferindo a tela a cada curva.",
+     "character": "Tomé",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "mirante": {
+   "characters_present": [
+    {
+     "line": 38,
+     "evidence": "Valter deu um passo para ouvir melhor",
+     "character": "Valter",
+     "mode": "physical"
+    },
+    {
+     "line": 40,
+     "evidence": "Nádia tirou o próprio casaco",
+     "character": "Nádia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 40,
+     "evidence": "cobriu o rosto dele",
+     "character": "Valter",
+     "status": "dead",
+     "kind": "event"
+    }
+   ],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "estrada": {
+   "characters_present": [
+    {
+     "line": 48,
+     "evidence": "por pedido meu.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 48,
+     "evidence": "Nádia dirigiu com os faróis apagados, por pedido meu.",
+     "character": "Nádia",
+     "mode": "physical"
+    },
+    {
+     "line": 49,
+     "evidence": "Se alguém assobiar, não abaixa o vidro.",
+     "character": "Gael",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "capela": {
+   "characters_present": [
+    {
+     "line": 58,
+     "evidence": "Entramos correndo.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 59,
+     "evidence": "Valter arrastou o banco mais pesado contra a porta e encostou as costas nele, ofegante.",
+     "character": "Valter",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_asfalto": {
+   "characters_present": [
+    {
+     "line": 66,
+     "evidence": "Nádia só parou no posto.",
+     "character": "Nádia",
+     "mode": "physical"
+    },
+    {
+     "line": 66,
+     "evidence": "Ficamos olhando a bomba de gasolina como se fosse um altar.",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_amanhecer": {
+   "characters_present": [
+    {
+     "line": 71,
+     "evidence": "ga \"A gente pode ir?\"",
+     "character": "Gael",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

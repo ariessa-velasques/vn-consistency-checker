@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"me mostrou o e-mail\"},{\"character\":\"Henrique\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"Henrique me mostrou o e-mail\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 770,
+ "input_tokens": 3607,
+ "cli_cost_usd": 0.0011062000000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.21,
+ "date": "2026-12-17T02:21:36+00:00",
+ "cost_usd": 0.0007457000000000001
+}

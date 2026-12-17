@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Jô\",\"mode\":\"remote\",\"line\":39,\"evidence\":\"Queridos: aqui venta\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Murilo leu em voz alta\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":44,\"evidence\":\"Escrevi quatro páginas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Jô\",\"emotion\":\"saudade\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":39,\"evidence\":\"Saudade, Jô.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1656,
+ "input_tokens": 3665,
+ "cli_cost_usd": 0.0010827599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.49,
+ "date": "2026-12-17T02:23:35+00:00",
+ "cost_usd": 0.0011945
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":55,\"evidence\":\"Helena tirou a chavinha do bolso\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"chavinha de prata\",\"action\":\"use\",\"line\":55,\"evidence\":\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\"}]}",
+ "output_tokens": 244,
+ "input_tokens": 3625,
+ "cli_cost_usd": 0.014247199999999998,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.65,
+ "date": "2026-12-17T02:19:51+00:00",
+ "cost_usd": 0.01938
+}

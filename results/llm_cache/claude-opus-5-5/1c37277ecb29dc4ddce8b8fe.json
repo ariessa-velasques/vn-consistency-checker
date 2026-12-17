@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"reator\", \"subject\": \"codigo_reator\", \"message\": \"No caminho pela enfermaria, codigo_reator nunca é atribuída nem tem default, mas é lida na condição do label reator.\", \"evidence\": [\"if codigo_reator:\", \"jump enfermaria\"]}, {\"category\": \"E6\", \"node\": \"final_pouso\", \"subject\": \"Juno\", \"message\": \"Juno morre no reator em todos os caminhos, mas no pouso aparece descendo a rampa e pegando terra sem explicação.\", \"evidence\": [\"Sinais vitais do engenheiro: ausentes.\", \"Juno foi na frente, testando o chão com a ponta da bota\"]}]}",
+ "output_tokens": 245,
+ "input_tokens": 3565,
+ "cli_cost_usd": 0.02296,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.25,
+ "date": "2026-12-17T02:12:41+00:00",
+ "cost_usd": 0.01916
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Caio\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"dividiu o pão de queijo comigo\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"dividiu o pão de queijo comigo\"},{\"character\":\"Nina\",\"mode\":\"physical\",\"line\":20,\"evidence\":\"Todo mundo perdeu metade da matéria de química, relaxa.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"caderno de química\",\"action\":\"lose\",\"line\":22,\"evidence\":\"Emprestar meu caderno de química\"},{\"name\":\"caderno de química\",\"action\":\"use\",\"line\":24,\"evidence\":\"Ele folheou as páginas com cuidado\"}]}",
+ "output_tokens": 2067,
+ "input_tokens": 3656,
+ "cli_cost_usd": 0.0012864599999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 14.28,
+ "date": "2026-12-17T02:21:54+00:00",
+ "cost_usd": 0.0013991
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Mirela veio cantarolando da cozinha\"},{\"character\":\"pai\",\"mode\":\"memory\",\"line\":60,\"evidence\":\"Deu um beijo no retrato do pai\"},{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":62,\"evidence\":\"Beberam olhando a maré\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Mirela\",\"emotion\":\"carinho\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":60,\"evidence\":\"Deu um beijo no retrato do pai\"},{\"character\":\"Mirela\",\"emotion\":\"alegria\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":61,\"evidence\":\"Ao melhor pai que alguém já teve!\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 587,
+ "input_tokens": 3587,
+ "cli_cost_usd": 0.0208032,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.28,
+ "date": "2026-12-17T02:20:55+00:00",
+ "cost_usd": 0.026088
+}

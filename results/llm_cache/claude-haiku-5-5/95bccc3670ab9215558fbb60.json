@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Mirela achou um maço de cartas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Mirela\",\"emotion\":\"desespero\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":55,\"evidence\":\"soluçando\"},{\"character\":\"Mirela\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":56,\"evidence\":\"Quarenta anos de mentira.\"},{\"character\":\"Mirela\",\"emotion\":\"nojo\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":56,\"evidence\":\"Eu tenho nojo dele, Otávio. Nojo.\"}],\"resolutions\":[],\"objects\":[{\"name\":\"maço de cartas\",\"action\":\"acquire\",\"line\":54,\"evidence\":\"Mirela achou um maço de cartas\"},{\"name\":\"maço de cartas\",\"action\":\"use\",\"line\":55,\"evidence\":\"Leu todas em pé\"},{\"name\":\"maço de cartas\",\"action\":\"lose\",\"line\":55,\"evidence\":\"rasgou uma por uma\"}]}",
+ "output_tokens": 1599,
+ "input_tokens": 3592,
+ "cli_cost_usd": 0.00103966,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.85,
+ "date": "2026-12-17T02:23:35+00:00",
+ "cost_usd": 0.0011587000000000001
+}

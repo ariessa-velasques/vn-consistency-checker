@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Mirela achou um maço de cartas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Mirela\",\"emotion\":\"desespero\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":55,\"evidence\":\"rasgou uma por uma, soluçando\"},{\"character\":\"Mirela\",\"emotion\":\"nojo\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":56,\"evidence\":\"Eu tenho nojo dele, Otávio. Nojo.\"}],\"resolutions\":[],\"objects\":[{\"name\":\"maço de cartas\",\"action\":\"acquire\",\"line\":54,\"evidence\":\"Mirela achou um maço de cartas\"},{\"name\":\"maço de cartas\",\"action\":\"use\",\"line\":55,\"evidence\":\"Leu todas em pé\"},{\"name\":\"maço de cartas\",\"action\":\"lose\",\"line\":55,\"evidence\":\"rasgou uma por uma\"}]}",
+ "output_tokens": 463,
+ "input_tokens": 3564,
+ "cli_cost_usd": 0.0181392,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.78,
+ "date": "2026-12-17T02:20:46+00:00",
+ "cost_usd": 0.023516
+}

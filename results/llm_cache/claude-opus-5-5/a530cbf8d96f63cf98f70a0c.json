@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Duda\",\"mode\":\"physical\",\"line\":22,\"evidence\":\"Duda fez chá\"},{\"character\":\"Lia\",\"mode\":\"physical\",\"line\":23,\"evidence\":\"Se a gente não olhar, não tem nada lá.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 126,
+ "input_tokens": 3520,
+ "cli_cost_usd": 0.0110472,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.86,
+ "date": "2026-12-17T02:19:19+00:00",
+ "cost_usd": 0.0166
+}

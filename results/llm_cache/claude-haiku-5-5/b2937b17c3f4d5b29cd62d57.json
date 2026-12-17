@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Baltazar\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"Baltazar, o chefe do trem, furava bilhetes\"},{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Agnes, aposentada da perícia, tinha prometido à filha que não ia se meter em nada.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 555,
+ "input_tokens": 3596,
+ "cli_cost_usd": 0.00051846,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.49,
+ "date": "2026-12-17T02:23:08+00:00",
+ "cost_usd": 0.0006371
+}

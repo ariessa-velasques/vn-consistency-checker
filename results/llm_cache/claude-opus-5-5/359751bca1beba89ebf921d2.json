@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"camarim\", \"subject\": \"Paula\", \"message\": \"Paula sai de um desespero intenso por perder a sensibilidade dos dedos e jurar nunca mais pisar num palco para uma euforia de ansiar pelas luzes na passagem imediatamente seguinte, sem nenhuma causa narrada.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\", \"Mal posso esperar para as luzes acenderem.\"]}, {\"category\": \"E2\", \"node\": \"ensaio_geral\", \"subject\": \"ensaio_geral\", \"message\": \"Quando achou_partitura é falsa, o fluxo do label termina sem jump, menu ou return, e só por queda implícita chegaria a ensaio_so.\", \"evidence\": [\"if achou_partitura:\", \"    jump noturno\"]}]}",
+ "output_tokens": 338,
+ "input_tokens": 3654,
+ "cli_cost_usd": 0.025532,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.23,
+ "date": "2026-12-17T02:12:49+00:00",
+ "cost_usd": 0.021376
+}

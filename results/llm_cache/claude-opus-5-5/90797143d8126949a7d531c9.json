@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Sultão\",\"mode\":\"physical\",\"line\":37,\"evidence\":\"Sultão arrebentou o trinco e apareceu no meio do picadeiro\"},{\"character\":\"Pedrito\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"Pedrito soprou o apito\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Sultão\",\"emotion\":\"ofensa\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":38,\"evidence\":\"O leão se sentou, ofendido\"}],\"resolutions\":[],\"objects\":[{\"name\":\"apito\",\"action\":\"use\",\"line\":38,\"evidence\":\"Pedrito soprou o apito\"}]}",
+ "output_tokens": 238,
+ "input_tokens": 3491,
+ "cli_cost_usd": 0.0130552,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.47,
+ "date": "2026-12-17T02:12:05+00:00",
+ "cost_usd": 0.018724
+}

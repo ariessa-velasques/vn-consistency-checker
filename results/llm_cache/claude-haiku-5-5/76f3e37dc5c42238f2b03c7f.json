@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":70,\"evidence\":\"Dona Lourdes usou o vestido azul\"},{\"character\":\"Rafael\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Rafael acendeu as velas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 861,
+ "input_tokens": 3614,
+ "cli_cost_usd": 0.00067506,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.94,
+ "date": "2026-12-17T02:23:00+00:00",
+ "cost_usd": 0.0007919000000000001
+}

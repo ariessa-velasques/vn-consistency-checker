@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Júlio\", \"mode\": \"physical\", \"line\": 52, \"evidence\": \"Júlio abriu espaço no banco, passou o braço pelos meus ombros e encheu minha mão de amendoim.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 117,
+ "input_tokens": 2586,
+ "cli_cost_usd": 0.00030057,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.98,
+ "date": "2026-12-17T02:17:04+00:00",
+ "cost_usd": 0.0003171
+}

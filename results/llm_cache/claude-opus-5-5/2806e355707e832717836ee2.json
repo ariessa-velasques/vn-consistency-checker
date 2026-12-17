@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Zilá\",\"mode\":\"physical\",\"line\":50,\"evidence\":\"Zilá rasgava os ingressos\"},{\"character\":\"Dona Mirabel\",\"mode\":\"physical\",\"line\":51,\"evidence\":\"Casa cheia, Pedrito.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[{\"character\":\"protagonista\",\"line\":49,\"evidence\":\"Um mês depois, o circo estreou em Orlândia. Ainda doía, mas a lona subiu.\"}],\"objects\":[]}",
+ "output_tokens": 190,
+ "input_tokens": 3376,
+ "cli_cost_usd": 0.0121268,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.73,
+ "date": "2026-12-17T02:10:17+00:00",
+ "cost_usd": 0.017304
+}

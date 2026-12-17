@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dedé\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"Dedé prendeu a respiração e inclinou a leiteira\"},{\"character\":\"Teo\",\"mode\":\"physical\",\"line\":39,\"evidence\":\"Isso é para mim?\"},{\"character\":\"Marli\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"É para dar sorte. Ou para dar risada, o que vier primeiro.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 186,
+ "input_tokens": 3513,
+ "cli_cost_usd": 0.00031736000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.41,
+ "date": "2026-12-17T02:22:04+00:00",
+ "cost_usd": 0.0004443
+}

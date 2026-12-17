@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Duda\",\"mode\":\"physical\",\"line\":22,\"evidence\":\"Duda fez chá\"},{\"character\":\"Lia\",\"mode\":\"physical\",\"line\":22,\"evidence\":\"nenhuma das duas bebeu\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 654,
+ "input_tokens": 3542,
+ "cli_cost_usd": 0.0005571599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.74,
+ "date": "2026-12-17T02:21:55+00:00",
+ "cost_usd": 0.0006812000000000001
+}

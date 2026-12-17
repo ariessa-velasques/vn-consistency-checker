@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Clarice\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Clarice ouviu o testamento até o fim\"},{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":72,\"evidence\":\"cl \\\"Trinta anos naquela mesa, detetive.\"},{\"character\":\"Osvaldo\",\"mode\":\"physical\",\"line\":73,\"evidence\":\"Osvaldo abriu o guarda-chuva e acompanhou a patroa\"}],\"life_status\":[],\"locations\":[{\"character\":\"Clarice\",\"to\":\"away\",\"place\":\"carro da viatura\",\"line\":73,\"evidence\":\"acompanhou a patroa até o carro\"}],\"emotions\":[{\"character\":\"Clarice\",\"emotion\":\"ressentimento\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":72,\"evidence\":\"Trinta anos naquela mesa, detetive. Trinta.\"}],\"resolutions\":[],\"objects\":[{\"name\":\"testamento\",\"action\":\"use\",\"line\":71,\"evidence\":\"Clarice ouviu o testamento até o fim\"}]}",
+ "output_tokens": 358,
+ "input_tokens": 3581,
+ "cli_cost_usd": 0.00041695999999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.65,
+ "date": "2026-12-17T02:22:45+00:00",
+ "cost_usd": 0.0005371
+}

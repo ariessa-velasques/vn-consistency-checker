@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":78,\"evidence\":\"Mirela encheu um vidro com areia do açucareiro.\"},{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":78,\"evidence\":\"Otávio trancou a porta\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"chave\",\"action\":\"use\",\"line\":78,\"evidence\":\"Otávio trancou a porta\"},{\"name\":\"chave\",\"action\":\"lose\",\"line\":78,\"evidence\":\"escondeu a chave embaixo do vaso\"}]}",
+ "output_tokens": 210,
+ "input_tokens": 2430,
+ "cli_cost_usd": 0.012345400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.61,
+ "date": "2026-12-17T02:15:39+00:00",
+ "cost_usd": 0.01392
+}

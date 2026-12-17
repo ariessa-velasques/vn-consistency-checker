@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Heitor\",\"mode\":\"physical\",\"line\":56,\"evidence\":\"Cartógrafo antigo inventava lugar para pegar quem copiava\"},{\"character\":\"Lívia\",\"mode\":\"physical\",\"line\":57,\"evidence\":\"Lívia puxou uma cadeira\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"atlas\",\"action\":\"use\",\"line\":55,\"evidence\":\"Ele abriu o atlas na página 40\"}]}",
+ "output_tokens": 1007,
+ "input_tokens": 3554,
+ "cli_cost_usd": 0.0007360600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.83,
+ "date": "2026-12-17T02:23:44+00:00",
+ "cost_usd": 0.0008589000000000001
+}

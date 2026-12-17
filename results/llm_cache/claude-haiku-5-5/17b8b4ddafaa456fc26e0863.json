@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Lia\", \"mode\": \"physical\", \"line\": 38, \"evidence\": \"li \\\"Vó... a senhora sabe que morreu?\\\"\"}, {\"character\": \"Vó Zulmira\", \"mode\": \"memory\", \"line\": 39, \"evidence\": \"zu \\\"Sei, minha filha. Fui a única desta casa que aceitou.\\\"\"}], \"life_status\": [{\"character\": \"Vó Zulmira\", \"status\": \"dead\", \"kind\": \"event\", \"line\": 38, \"evidence\": \"li \\\"Vó... a senhora sabe que morreu?\\\"\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 224,
+ "input_tokens": 2482,
+ "cli_cost_usd": 0.00033327000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.3,
+ "date": "2026-12-17T02:16:51+00:00",
+ "cost_usd": 0.00036020000000000003
+}

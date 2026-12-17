@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"Helena encostou o ouvido no metal\"},{\"character\":\"o\",\"mode\":\"physical\",\"line\":27,\"evidence\":\"A senhora é esperada à mesa, detetive.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 675,
+ "input_tokens": 3559,
+ "cli_cost_usd": 0.00057106,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.31,
+ "date": "2026-12-17T02:21:53+00:00",
+ "cost_usd": 0.0006934
+}

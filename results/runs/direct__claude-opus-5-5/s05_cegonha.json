@@ -1,0 +1,260 @@
+{
+ "script": "s05_cegonha.rpy",
+ "mode": "direct",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E5",
+   "node": "reator",
+   "message": "No caminho pela enfermaria, codigo_reator nunca é atribuída nem tem default, mas é lida na condição do label reator.",
+   "subject": "codigo_reator",
+   "path": [],
+   "evidence": [
+    "if codigo_reator:",
+    "jump enfermaria"
+   ],
+   "dismissed": false,
+   "id": "ec8ec86e85"
+  },
+  {
+   "category": "E6",
+   "node": "final_pouso",
+   "message": "Juno morre no reator em todos os caminhos, mas no pouso aparece descendo a rampa e pegando terra sem explicação.",
+   "subject": "Juno",
+   "path": [],
+   "evidence": [
+    "Sinais vitais do engenheiro: ausentes.",
+    "Juno foi na frente, testando o chão com a ponta da bota"
+   ],
+   "dismissed": false,
+   "id": "2f93165516"
+  }
+ ],
+ "stats": {
+  "requests": 1,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 1,
+  "input_tokens": 3565,
+  "output_tokens": 245,
+  "cost_usd": 0.01916,
+  "latency_s": 8.25,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"A nave Cegonha levava quatrocentos colonos dormindo e quatro pessoas acordadas.\"\nve \"Temperatura do reator acima do limite. Recomendo preocupação.\"\n\"Juno, o engenheiro, já corria para a popa. Eu, a piloto reserva, parei na bifurcação.\"\nmenu:\n    \"Subir para a ponte\":\n        jump ponte_comando\n    \"Passar antes na enfermaria\":\n        jump enfermaria",
+    "speakers": [
+     "VEGA"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "ponte_comando": {
+    "text": "ad \"Se a automação cair, você vai precisar disto. Decore, não anote.\"\n\"Ela ditou a sequência de desligamento: doze dígitos e uma letra.\"\n$ codigo_reator = True\nad \"Agora desça e ajude o Juno.\"\njump corredor",
+    "speakers": [
+     "Comandante Adra"
+    ],
+    "flag_sets": {
+     "codigo_reator": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "enfermaria": {
+    "text": "\"Sol prendia as ampolas nas gavetas com fita adesiva.\"\nso \"Quatrocentos dormindo e nenhum seguro de vida. Se for descer, diga ao Juno que ele ainda me deve um exame.\"\n\"Prometi dar o recado e desci.\"\njump corredor",
+    "speakers": [
+     "Sol"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 23
+   },
+   "corredor": {
+    "text": "\"Encontrei Juno diante da antecâmara, fechando a gola do traje.\"\nju \"A válvula emperrou. Dá para soltar com a mão, lá dentro.\"\n\"O traje dele era de manutenção. Nós dois sabíamos para que servia e para que não servia.\"\nju \"Alguém tem que regar o meu manjericão. Só isso.\"\njump reator",
+    "speakers": [
+     "Juno"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 29
+   },
+   "reator": {
+    "text": "\"Pelo vidro, vi a válvula girar, um quarto de volta de cada vez. A luz do painel passou de vermelha a âmbar.\"\n\"Juno encostou a luva do outro lado do vidro, na altura da minha mão. Depois a luva escorregou.\"\nve \"Sinais vitais do engenheiro: ausentes. Vou parar de contar, se a senhora permitir.\"\n\"Ainda faltava desligar o núcleo.\"\nif codigo_reator:\n    jump painel\nelse:\n    jump manual",
+    "speakers": [
+     "VEGA"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "codigo_reator"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 36
+   },
+   "painel": {
+    "text": "\"Digitei os doze dígitos sem errar. Na letra, hesitei.\"\nve \"É um erre.\"\n\"O núcleo silenciou. Era um silêncio que eu nunca tinha ouvido a bordo.\"\njump orbita",
+    "speakers": [
+     "VEGA"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 46
+   },
+   "manual": {
+    "text": "\"Sem a sequência, só restava a alavanca. Ela exigia o peso do corpo inteiro.\"\n\"Fiquei pendurada ali durante vinte minutos, até alguma coisa estalar e as luzes voltarem, fracas.\"\njump orbita",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 52
+   },
+   "orbita": {
+    "text": "\"Onze dias depois, o planeta encheu a janela, verde e sem opinião.\"\nad \"Temos combustível para uma descida. Ou para esperar um rebocador. Não para as duas coisas.\"\n\"O manjericão tinha duas folhas novas. Contei isso em voz alta, e ninguém achou estranho.\"\nmenu:\n    \"Descer\":\n        jump final_pouso\n    \"Esperar o rebocador\":\n        jump final_resgate",
+    "speakers": [
+     "Comandante Adra"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 57
+   },
+   "final_pouso": {
+    "text": "\"O trem de pouso afundou meio metro na lama e aguentou.\"\n\"A rampa desceu. Juno foi na frente, testando o chão com a ponta da bota, e se abaixou para pegar um punhado de terra.\"\nad \"Acordem os outros. Com calma.\"\nreturn",
+    "speakers": [
+     "Comandante Adra"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 67
+   },
+   "final_resgate": {
+    "text": "\"O rebocador levou cinco meses. Jogamos todas as partidas de dominó possíveis.\"\nso \"Quando perguntarem, diga que foi ele quem trouxe a gente.\"\n\"Eu disse. Está no relatório, na primeira linha.\"\nreturn",
+    "speakers": [
+     "Sol"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 73
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "ponte_comando",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Subir para a ponte",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "enfermaria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Passar antes na enfermaria",
+    "line": 14
+   },
+   {
+    "from": "ponte_comando",
+    "to": "corredor",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 21
+   },
+   {
+    "from": "enfermaria",
+    "to": "corredor",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 27
+   },
+   {
+    "from": "corredor",
+    "to": "reator",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 34
+   },
+   {
+    "from": "reator",
+    "to": "painel",
+    "type": "conditional",
+    "condition": "codigo_reator",
+    "choice_text": null,
+    "line": 42
+   },
+   {
+    "from": "reator",
+    "to": "manual",
+    "type": "conditional",
+    "condition": "else",
+    "choice_text": null,
+    "line": 44
+   },
+   {
+    "from": "painel",
+    "to": "orbita",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 50
+   },
+   {
+    "from": "manual",
+    "to": "orbita",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 55
+   },
+   {
+    "from": "orbita",
+    "to": "final_pouso",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Descer",
+    "line": 63
+   },
+   {
+    "from": "orbita",
+    "to": "final_resgate",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Esperar o rebocador",
+    "line": 65
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

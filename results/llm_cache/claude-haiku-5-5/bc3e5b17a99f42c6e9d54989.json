@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Rafael\", \"mode\": \"remote\", \"line\": 58, \"evidence\": \"ra \\\"Há quanto tempo você sabe?\\\"\"}, {\"character\": \"Tânia\", \"mode\": \"physical\", \"line\": 59, \"evidence\": \"ta \\\"Desde quinta.\\\"\"}], \"life_status\": [], \"locations\": [{\"character\": \"Rafael\", \"to\": \"away\", \"place\": \"do outro lado do oceano\", \"line\": 60, \"evidence\": \"Ouvi meu irmão respirar do outro lado do oceano.\"}], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 1493,
+ "input_tokens": 2488,
+ "cli_cost_usd": 0.00096897,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.49,
+ "date": "2026-12-17T02:17:21+00:00",
+ "cost_usd": 0.0009953
+}

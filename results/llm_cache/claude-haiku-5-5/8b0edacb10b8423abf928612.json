@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Pipo\", \"mode\": \"physical\", \"line\": 66, \"evidence\": \"Enquanto Pipo amarrava o bote\"}, {\"character\": \"Salomão\", \"mode\": \"physical\", \"line\": 66, \"evidence\": \"Salomão já tinha aberto o pergaminho sobre uma pedra\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"mapa da ilha de Orun\", \"action\": \"use\", \"line\": 66, \"evidence\": \"Salomão já tinha aberto o pergaminho sobre uma pedra\"}]}",
+ "output_tokens": 914,
+ "input_tokens": 2577,
+ "cli_cost_usd": 0.00069727,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.67,
+ "date": "2026-12-17T02:18:30+00:00",
+ "cost_usd": 0.0007147000000000001
+}

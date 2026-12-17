@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Iara\",\"mode\":\"physical\",\"line\":16,\"evidence\":\"Iara já pisava a outra margem\"},{\"character\":\"Bram\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Alguém precisa cortar deste lado.\"}],\"life_status\":[{\"character\":\"Bram\",\"status\":\"dead\",\"kind\":\"event\",\"line\":19,\"evidence\":\"Iara empilhou as pedras sozinha\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"espada\",\"action\":\"use\",\"line\":18,\"evidence\":\"A espada desceu uma vez só.\"}]}",
+ "output_tokens": 1389,
+ "input_tokens": 3571,
+ "cli_cost_usd": 0.00093046,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.1,
+ "date": "2026-12-17T02:21:45+00:00",
+ "cost_usd": 0.0010516
+}

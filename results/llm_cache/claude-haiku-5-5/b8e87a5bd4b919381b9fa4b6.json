@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Iara\", \"mode\": \"physical\", \"line\": 55, \"evidence\": \"Iara bebeu um gole, seguiu a margem e saiu entre os mesmos troncos de antes\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 111,
+ "input_tokens": 2445,
+ "cli_cost_usd": 0.00026937,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.84,
+ "date": "2026-12-17T02:16:51+00:00",
+ "cost_usd": 0.0003
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 50, \"evidence\": \"Helena embrulhou o frasco num guardanapo e o guardou na bolsa.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"vidrinho sem rótulo\", \"action\": \"acquire\", \"line\": 50, \"evidence\": \"Helena embrulhou o frasco num guardanapo e o guardou na bolsa.\"}]}",
+ "output_tokens": 172,
+ "input_tokens": 2441,
+ "cli_cost_usd": 0.0116734,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.47,
+ "date": "2026-12-17T02:14:17+00:00",
+ "cost_usd": 0.013204
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Jô\", \"mode\": \"physical\", \"line\": 65, \"evidence\": \"Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.\"}, {\"character\": \"Dona Cida\", \"mode\": \"physical\", \"line\": 67, \"evidence\": \"Dona Cida pôs mais um prato.\"}, {\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 67, \"evidence\": \"Murilo chorou e culpou a fumaça.\"}, {\"character\": \"Bel\", \"mode\": \"physical\", \"line\": 65, \"evidence\": \"Às oito, bateram palma no portão.\"}],\"life_status\": [],\"locations\": [{\"character\": \"Jô\", \"to\": \"back\", \"place\": \"\", \"line\": 65, \"evidence\": \"Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.\"}],\"emotions\": [{\"character\": \"Murilo\", \"emotion\": \"chorou\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 67, \"evidence\": \"Murilo chorou e culpou a fumaça.\"}],\"resolutions\": [],\"objects\": [{\"name\": \"panela de pressão\", \"action\": \"acquire\", \"line\": 65, \"evidence\": \"Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.\"}]}",
+ "output_tokens": 442,
+ "input_tokens": 2478,
+ "cli_cost_usd": 0.00044147,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.22,
+ "date": "2026-12-17T02:18:22+00:00",
+ "cost_usd": 0.0004688
+}

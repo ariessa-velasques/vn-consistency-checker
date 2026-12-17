@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Valter\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"Valter deu um passo para ouvir melhor\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Descemos pela encosta\"},{\"character\":\"Nádia\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Nádia tirou o próprio casaco\"}],\"life_status\":[{\"character\":\"Valter\",\"status\":\"dead\",\"kind\":\"event\",\"line\":40,\"evidence\":\"cobriu o rosto dele\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 214,
+ "input_tokens": 3617,
+ "cli_cost_usd": 0.0135832,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.72,
+ "date": "2026-12-17T02:20:35+00:00",
+ "cost_usd": 0.018748
+}

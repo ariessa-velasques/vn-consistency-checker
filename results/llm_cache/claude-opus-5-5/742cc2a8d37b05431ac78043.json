@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":68,\"evidence\":\"Dobrei um barquinho\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 85,
+ "input_tokens": 3511,
+ "cli_cost_usd": 0.0101552,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.28,
+ "date": "2026-12-17T02:20:04+00:00",
+ "cost_usd": 0.015744
+}

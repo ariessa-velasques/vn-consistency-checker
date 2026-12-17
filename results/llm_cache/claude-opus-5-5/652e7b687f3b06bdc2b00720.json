@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 24, \"evidence\": \"Dedé alinhou os pães de queijo\"}, {\"character\": \"Marli\", \"mode\": \"physical\", \"line\": 25, \"evidence\": \"Esse vai no seu salário.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Marli\", \"emotion\": \"carinho brincalhão\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 26, \"evidence\": \"Ela piscou e empurrou mais um para ele.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 206,
+ "input_tokens": 2417,
+ "cli_cost_usd": 0.0121614,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.41,
+ "date": "2026-12-17T02:13:49+00:00",
+ "cost_usd": 0.013788
+}

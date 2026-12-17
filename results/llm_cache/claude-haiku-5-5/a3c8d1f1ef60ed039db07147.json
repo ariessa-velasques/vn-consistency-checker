@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Leônidas\", \"mode\": \"physical\", \"line\": 53, \"evidence\": \"Na delegacia, Leônidas pediu papel e escreveu durante quatro horas.\"}, {\"character\": \"escrivão\", \"mode\": \"physical\", \"line\": 54, \"evidence\": \"O escrivão foi buscar café duas vezes e esqueceu de beber.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 502,
+ "input_tokens": 2473,
+ "cli_cost_usd": 0.00047046999999999996,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.16,
+ "date": "2026-12-17T02:17:02+00:00",
+ "cost_usd": 0.0004983
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Vó Zulmira\", \"mode\": \"memory\", \"line\": 28, \"evidence\": \"Os pés não encostavam no assoalho, e dava para ver o papel de parede através dela.\"}, {\"character\": \"Duda\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Duda apertou meu braço até doer.\"}], \"life_status\": [{\"character\": \"Vó Zulmira\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 28, \"evidence\": \"Os pés não encostavam no assoalho, e dava para ver o papel de parede através dela.\"}], \"locations\": [], \"emotions\": [{\"character\": \"Duda\", \"emotion\": \"medo\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 30, \"evidence\": \"Duda apertou meu braço até doer.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 291,
+ "input_tokens": 2492,
+ "cli_cost_usd": 0.014461400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.96,
+ "date": "2026-12-17T02:13:57+00:00",
+ "cost_usd": 0.015788
+}

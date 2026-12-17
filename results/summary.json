@@ -1,0 +1,446 @@
+{
+  "structural": {
+    "mode": "structural",
+    "model": null,
+    "effort": null,
+    "rep": 1,
+    "scripts": 18,
+    "dismissed_per_script": 0.0,
+    "traps": 14,
+    "trap_alerts": 0,
+    "clean_scripts": 4,
+    "clean_fp": 0,
+    "cost_usd": 0,
+    "cost_per_script": 0.0,
+    "latency_per_script_s": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "calls": 0,
+    "invalid_json_rate": 0.0,
+    "ungrounded_rate": 0.0,
+    "dates": [],
+    "models_used": [],
+    "overall": {
+      "Todas": {
+        "group": "Todas",
+        "name": "Todas",
+        "tp": 11,
+        "fp": 0,
+        "fn": 21,
+        "precision": 1.0,
+        "recall": 0.34375,
+        "f1": 0.5116279069767442,
+        "f1_lo": 0.4,
+        "f1_hi": 0.6
+      },
+      "Estruturais (E1–E5)": {
+        "group": "Estruturais (E1–E5)",
+        "name": "Estruturais (E1–E5)",
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      },
+      "De estado (E6–E10)": {
+        "group": "De estado (E6–E10)",
+        "name": "De estado (E6–E10)",
+        "tp": 0,
+        "fp": 0,
+        "fn": 21,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "f1_lo": 0.0,
+        "f1_hi": 0.0
+      }
+    }
+  },
+  "direct@claude-opus-5-5": {
+    "mode": "direct",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "rep": 1,
+    "scripts": 18,
+    "dismissed_per_script": 0.0,
+    "traps": 14,
+    "trap_alerts": 0,
+    "clean_scripts": 4,
+    "clean_fp": 0,
+    "cost_usd": 0.38510000000000005,
+    "cost_per_script": 0.02139444444444445,
+    "latency_per_script_s": 8.168888888888889,
+    "input_tokens": 65115,
+    "output_tokens": 6232,
+    "calls": 18,
+    "invalid_json_rate": 0.0,
+    "ungrounded_rate": 0.0,
+    "dates": [
+      "2026-12-17"
+    ],
+    "models_used": [
+      "claude-opus-5-5"
+    ],
+    "overall": {
+      "Todas": {
+        "group": "Todas",
+        "name": "Todas",
+        "tp": 32,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      },
+      "Estruturais (E1–E5)": {
+        "group": "Estruturais (E1–E5)",
+        "name": "Estruturais (E1–E5)",
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      },
+      "De estado (E6–E10)": {
+        "group": "De estado (E6–E10)",
+        "name": "De estado (E6–E10)",
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      }
+    }
+  },
+  "direct@claude-haiku-5-5": {
+    "mode": "direct",
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "rep": 1,
+    "scripts": 18,
+    "dismissed_per_script": 0.0,
+    "traps": 14,
+    "trap_alerts": 0,
+    "clean_scripts": 4,
+    "clean_fp": 0,
+    "cost_usd": 0.024898699999999996,
+    "cost_per_script": 0.001383261111111111,
+    "latency_per_script_s": 14.673333333333334,
+    "input_tokens": 65552,
+    "output_tokens": 36687,
+    "calls": 18,
+    "invalid_json_rate": 0.0,
+    "ungrounded_rate": 0.0,
+    "dates": [
+      "2026-12-17"
+    ],
+    "models_used": [
+      "claude-haiku-5-5"
+    ],
+    "overall": {
+      "Todas": {
+        "group": "Todas",
+        "name": "Todas",
+        "tp": 28,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333,
+        "f1_lo": 0.8679245283018869,
+        "f1_hi": 0.9855072463768115
+      },
+      "Estruturais (E1–E5)": {
+        "group": "Estruturais (E1–E5)",
+        "name": "Estruturais (E1–E5)",
+        "tp": 9,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8181818181818182,
+        "f1": 0.9,
+        "f1_lo": 0.7272727272727273,
+        "f1_hi": 1.0
+      },
+      "De estado (E6–E10)": {
+        "group": "De estado (E6–E10)",
+        "name": "De estado (E6–E10)",
+        "tp": 19,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1": 0.9500000000000001,
+        "f1_lo": 0.8666666666666666,
+        "f1_hi": 1.0
+      }
+    }
+  },
+  "zero_shot@claude-opus-5-5": {
+    "mode": "zero_shot",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "rep": 1,
+    "scripts": 18,
+    "dismissed_per_script": 0.1111111111111111,
+    "traps": 14,
+    "trap_alerts": 0,
+    "clean_scripts": 4,
+    "clean_fp": 0,
+    "cost_usd": 2.5293360000000007,
+    "cost_per_script": 0.1405186666666667,
+    "latency_per_script_s": 65.39888888888889,
+    "input_tokens": 425199,
+    "output_tokens": 41427,
+    "calls": 172,
+    "invalid_json_rate": 0.0,
+    "ungrounded_rate": 0.0,
+    "dates": [
+      "2026-12-17"
+    ],
+    "models_used": [
+      "claude-opus-5-5"
+    ],
+    "overall": {
+      "Todas": {
+        "group": "Todas",
+        "name": "Todas",
+        "tp": 27,
+        "fp": 2,
+        "fn": 5,
+        "precision": 0.9310344827586207,
+        "recall": 0.84375,
+        "f1": 0.8852459016393444,
+        "f1_lo": 0.7586206896551724,
+        "f1_hi": 0.9696969696969697
+      },
+      "Estruturais (E1–E5)": {
+        "group": "Estruturais (E1–E5)",
+        "name": "Estruturais (E1–E5)",
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      },
+      "De estado (E6–E10)": {
+        "group": "De estado (E6–E10)",
+        "name": "De estado (E6–E10)",
+        "tp": 16,
+        "fp": 2,
+        "fn": 5,
+        "precision": 0.8888888888888888,
+        "recall": 0.7619047619047619,
+        "f1": 0.8205128205128205,
+        "f1_lo": 0.631578947368421,
+        "f1_hi": 0.9500000000000001
+      }
+    }
+  },
+  "zero_shot@claude-haiku-5-5": {
+    "mode": "zero_shot",
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "rep": 1,
+    "scripts": 18,
+    "dismissed_per_script": 0.3333333333333333,
+    "traps": 14,
+    "trap_alerts": 1,
+    "clean_scripts": 4,
+    "clean_fp": 2,
+    "cost_usd": 0.09959000000000001,
+    "cost_per_script": 0.005532777777777779,
+    "latency_per_script_s": 80.17888888888889,
+    "input_tokens": 429705,
+    "output_tokens": 113239,
+    "calls": 172,
+    "invalid_json_rate": 0.0,
+    "ungrounded_rate": 0.0,
+    "dates": [
+      "2026-12-17"
+    ],
+    "models_used": [
+      "claude-haiku-5-5"
+    ],
+    "overall": {
+      "Todas": {
+        "group": "Todas",
+        "name": "Todas",
+        "tp": 28,
+        "fp": 6,
+        "fn": 4,
+        "precision": 0.8235294117647058,
+        "recall": 0.875,
+        "f1": 0.8484848484848485,
+        "f1_lo": 0.7368421052631577,
+        "f1_hi": 0.935064935064935
+      },
+      "Estruturais (E1–E5)": {
+        "group": "Estruturais (E1–E5)",
+        "name": "Estruturais (E1–E5)",
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      },
+      "De estado (E6–E10)": {
+        "group": "De estado (E6–E10)",
+        "name": "De estado (E6–E10)",
+        "tp": 17,
+        "fp": 6,
+        "fn": 4,
+        "precision": 0.7391304347826086,
+        "recall": 0.8095238095238095,
+        "f1": 0.7727272727272727,
+        "f1_lo": 0.619047619047619,
+        "f1_hi": 0.8979591836734694
+      }
+    }
+  },
+  "few_shot@claude-opus-5-5": {
+    "mode": "few_shot",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "rep": 1,
+    "scripts": 18,
+    "dismissed_per_script": 0.16666666666666666,
+    "traps": 14,
+    "trap_alerts": 1,
+    "clean_scripts": 4,
+    "clean_fp": 1,
+    "cost_usd": 3.277624,
+    "cost_per_script": 0.1820902222222222,
+    "latency_per_script_s": 67.00666666666666,
+    "input_tokens": 609126,
+    "output_tokens": 42056,
+    "calls": 172,
+    "invalid_json_rate": 0.0,
+    "ungrounded_rate": 0.0,
+    "dates": [
+      "2026-12-17"
+    ],
+    "models_used": [
+      "claude-opus-5-5"
+    ],
+    "overall": {
+      "Todas": {
+        "group": "Todas",
+        "name": "Todas",
+        "tp": 28,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.9032258064516129,
+        "recall": 0.875,
+        "f1": 0.8888888888888888,
+        "f1_lo": 0.7659574468085107,
+        "f1_hi": 0.9722222222222222
+      },
+      "Estruturais (E1–E5)": {
+        "group": "Estruturais (E1–E5)",
+        "name": "Estruturais (E1–E5)",
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      },
+      "De estado (E6–E10)": {
+        "group": "De estado (E6–E10)",
+        "name": "De estado (E6–E10)",
+        "tp": 17,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.85,
+        "recall": 0.8095238095238095,
+        "f1": 0.8292682926829269,
+        "f1_lo": 0.6470588235294118,
+        "f1_hi": 0.9565217391304348
+      }
+    }
+  },
+  "few_shot@claude-haiku-5-5": {
+    "mode": "few_shot",
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "rep": 1,
+    "scripts": 18,
+    "dismissed_per_script": 0.2777777777777778,
+    "traps": 14,
+    "trap_alerts": 1,
+    "clean_scripts": 4,
+    "clean_fp": 0,
+    "cost_usd": 0.1365918,
+    "cost_per_script": 0.007588433333333334,
+    "latency_per_script_s": 83.57277777777777,
+    "input_tokens": 613153,
+    "output_tokens": 150553,
+    "calls": 172,
+    "invalid_json_rate": 0.0,
+    "ungrounded_rate": 0.004106776180698152,
+    "dates": [
+      "2026-12-17"
+    ],
+    "models_used": [
+      "claude-haiku-5-5"
+    ],
+    "overall": {
+      "Todas": {
+        "group": "Todas",
+        "name": "Todas",
+        "tp": 28,
+        "fp": 5,
+        "fn": 4,
+        "precision": 0.8484848484848485,
+        "recall": 0.875,
+        "f1": 0.8615384615384615,
+        "f1_lo": 0.7575757575757577,
+        "f1_hi": 0.9411764705882353
+      },
+      "Estruturais (E1–E5)": {
+        "group": "Estruturais (E1–E5)",
+        "name": "Estruturais (E1–E5)",
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f1_lo": 1.0,
+        "f1_hi": 1.0
+      },
+      "De estado (E6–E10)": {
+        "group": "De estado (E6–E10)",
+        "name": "De estado (E6–E10)",
+        "tp": 17,
+        "fp": 5,
+        "fn": 4,
+        "precision": 0.7727272727272727,
+        "recall": 0.8095238095238095,
+        "f1": 0.7906976744186046,
+        "f1_lo": 0.625,
+        "f1_hi": 0.9130434782608695
+      }
+    }
+  }
+}

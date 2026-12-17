@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"Eu disse. Está no relatório, na primeira linha.\"}], \"life_status\": [], \"locations\": [{\"character\": \"protagonista\", \"to\": \"back\", \"place\": \"\", \"line\": 74, \"evidence\": \"O rebocador levou cinco meses.\"}], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 143,
+ "input_tokens": 2468,
+ "cli_cost_usd": 0.00028997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.44,
+ "date": "2026-12-17T02:17:26+00:00",
+ "cost_usd": 0.0003183
+}

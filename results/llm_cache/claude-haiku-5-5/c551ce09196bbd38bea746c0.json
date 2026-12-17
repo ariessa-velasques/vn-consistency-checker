@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"nevoeiro\", \"subject\": \"labels nevoeiro, clareira e riacho\", \"message\": \"Os labels nevoeiro, clareira e riacho só se saltam entre si (clareira volta a nevoeiro, riacho vai a clareira, nevoeiro vai a clareira ou riacho), e nenhum deles leva a um final, então o jogador fica preso nesse ciclo para sempre.\", \"evidence\": [\"jump nevoeiro\", \"jump clareira\", \"menu:\\n    \\\"Ir até a luz\\\":\\n        jump clareira\\n    \\\"Procurar a água\\\":\\n        jump riacho\"]}, {\"category\": \"E9\", \"node\": \"torre\", \"subject\": \"Bram\", \"message\": \"Bram morre na ponte, mas no ramo do desfiladeiro ele está vivo, e o label torre o trata como presente e vivo sem explicação, assumindo só um dos estados.\", \"evidence\": [\"A ponte foi embora com os cavaleiros e com ele.\", \"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"]}]}",
+ "output_tokens": 2516,
+ "input_tokens": 3653,
+ "cli_cost_usd": 0.0019884,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 16.29,
+ "date": "2026-12-17T02:13:08+00:00",
+ "cost_usd": 0.0016233
+}

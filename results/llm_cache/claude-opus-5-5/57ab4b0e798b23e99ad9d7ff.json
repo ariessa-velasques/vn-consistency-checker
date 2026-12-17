@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Governadora Peçanha\", \"mode\": \"physical\", \"line\": 57, \"evidence\": \"A proposta é simples. Racionar por mais um ano ou evacuar para a estação orbital.\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 58, \"evidence\": \"Os olhos foram parando em mim, um a um, porque eu ainda não tinha levantado a mão.\"}, {\"character\": \"Naomi\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"Um ano. Me deem um ano e eu dou comida e água.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 375,
+ "input_tokens": 2590,
+ "cli_cost_usd": 0.0169254,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.97,
+ "date": "2026-12-17T02:15:21+00:00",
+ "cost_usd": 0.01786
+}

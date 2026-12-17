@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"medalha de São Bento\", \"action\": \"acquire\", \"line\": 18, \"evidence\": \"Passei o cordão pelo pescoço.\"}]}",
+ "output_tokens": 96,
+ "input_tokens": 2441,
+ "cli_cost_usd": 0.0101534,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.06,
+ "date": "2026-12-17T02:13:43+00:00",
+ "cost_usd": 0.011684
+}

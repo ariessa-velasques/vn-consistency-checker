@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Jô\",\"mode\":\"remote\",\"line\":39,\"evidence\":\"Queridos: aqui venta\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Murilo leu em voz alta\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":44,\"evidence\":\"Escrevi quatro páginas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"panela de pressão\",\"action\":\"acquire\",\"line\":39,\"evidence\":\"A panela está bem, manda lembranças\"}]}",
+ "output_tokens": 456,
+ "input_tokens": 3645,
+ "cli_cost_usd": 0.0186472,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.32,
+ "date": "2026-12-17T02:20:37+00:00",
+ "cost_usd": 0.0237
+}

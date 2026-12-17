@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 25, \"evidence\": \"Seguimos o sinal do traje até uma duna que não existia na véspera.\"},\n    {\"character\": \"Naomi\", \"mode\": \"physical\", \"line\": 26, \"evidence\": \"Naomi se ajoelhou, desligou o localizador e anotou um horário no caderno.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [\n    {\"name\": \"localizador\", \"action\": \"use\", \"line\": 26, \"evidence\": \"desligou o localizador\"},\n    {\"name\": \"caderno\", \"action\": \"use\", \"line\": 26, \"evidence\": \"anotou um horário no caderno\"}\n  ]\n}",
+ "output_tokens": 1029,
+ "input_tokens": 2468,
+ "cli_cost_usd": 0.00073297,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.21,
+ "date": "2026-12-17T02:17:42+00:00",
+ "cost_usd": 0.0007612999999999999
+}

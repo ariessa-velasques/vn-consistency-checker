@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 39, \"evidence\": \"Eu só olhei o celular por um minuto.\"}, {\"character\": \"Júlio\", \"mode\": \"physical\", \"line\": 40, \"evidence\": \"Era a última! Eu fiquei duas noites sem dormir por causa disso!\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [{\"character\": \"Júlio\", \"emotion\": \"raiva\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 41, \"evidence\": \"Estava chorando de raiva.\"}],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1037,
+ "input_tokens": 2527,
+ "cli_cost_usd": 0.0007487700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.67,
+ "date": "2026-12-17T02:16:47+00:00",
+ "cost_usd": 0.0007712000000000001
+}

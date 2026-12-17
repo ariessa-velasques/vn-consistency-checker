@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Jô\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Dois anos, gente. Vocês sobrevivem.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"acenamos até o ônibus dobrar a avenida\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"acenamos até o ônibus dobrar a avenida\"},{\"character\":\"Dona Cida\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"acenamos até o ônibus dobrar a avenida\"}],\"life_status\":[],\"locations\":[{\"character\":\"Jô\",\"to\":\"away\",\"place\":\"Florianópolis\",\"line\":8,\"evidence\":\"Jô passou no mestrado em Florianópolis\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1203,
+ "input_tokens": 3600,
+ "cli_cost_usd": 0.0008432600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.55,
+ "date": "2026-12-17T02:22:52+00:00",
+ "cost_usd": 0.0009615
+}

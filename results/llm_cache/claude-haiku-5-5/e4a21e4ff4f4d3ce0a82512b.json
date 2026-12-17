@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Clarice\", \"mode\": \"physical\", \"line\": 71, \"evidence\": \"Clarice ouviu o testamento até o fim e só então pediu um casaco.\"}], \"life_status\": [], \"locations\": [{\"character\": \"Clarice\", \"to\": \"away\", \"place\": \"viatura\", \"line\": 73, \"evidence\": \"A viatura parou diante da escadaria.\"}], \"emotions\": [{\"character\": \"Clarice\", \"emotion\": \"ressentimento\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 72, \"evidence\": \"Trinta anos naquela mesa, detetive. Trinta. Achei que merecia ao menos as cadeiras.\"}], \"resolutions\": [], \"objects\": [{\"name\": \"testamento\", \"action\": \"use\", \"line\": 71, \"evidence\": \"Clarice ouviu o testamento até o fim e só então pediu um casaco.\"}]}",
+ "output_tokens": 302,
+ "input_tokens": 2507,
+ "cli_cost_usd": 0.00037726999999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.72,
+ "date": "2026-12-17T02:17:16+00:00",
+ "cost_usd": 0.00040170000000000006
+}

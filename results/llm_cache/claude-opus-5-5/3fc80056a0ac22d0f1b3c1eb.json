@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"Toquei umas escalas para o teatro vazio.\"}, {\"character\": \"zelador\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"O zelador parou a vassoura e ouviu até o fim.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"protagonista\", \"emotion\": \"satisfação\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 18, \"evidence\": \"Foi o meu melhor público em anos.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 211,
+ "input_tokens": 2419,
+ "cli_cost_usd": 0.0122774,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.77,
+ "date": "2026-12-17T02:14:49+00:00",
+ "cost_usd": 0.013896
+}

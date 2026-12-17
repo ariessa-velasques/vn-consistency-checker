@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Clarice\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Eram quatro à mesa: Clarice\"}, {\"character\": \"Dr. Tito\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"o doutor Tito\"}, {\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Helena\"}, {\"character\": \"Osvaldo\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"o próprio Osvaldo\"}], \"life_status\": [{\"character\": \"Osvaldo\", \"status\": \"dead\", \"kind\": \"event\", \"line\": 34, \"evidence\": \"Não há pulso. Está morto.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 633,
+ "input_tokens": 2534,
+ "cli_cost_usd": 0.0216374,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.24,
+ "date": "2026-12-17T02:14:03+00:00",
+ "cost_usd": 0.022796
+}

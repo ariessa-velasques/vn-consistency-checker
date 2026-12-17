@@ -1,0 +1,240 @@
+{
+ "script": "s07_casa_treze.rpy",
+ "mode": "direct",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E2",
+   "node": "porta_fundos",
+   "message": "A opção 'Pular a janela' faz jump para o label quintal_de_tras, que não existe no roteiro.",
+   "subject": "label quintal_de_tras",
+   "path": [],
+   "evidence": [
+    "jump quintal_de_tras"
+   ],
+   "dismissed": false,
+   "id": "607e107e7d"
+  },
+  {
+   "category": "E10",
+   "node": "escada",
+   "message": "A medalha só é obtida no caminho pelo sótão; pelo caminho da cozinha, o jogador chega à escada sem tê-la e a prosa a usa mesmo assim.",
+   "subject": "medalha de São Bento",
+   "path": [],
+   "evidence": [
+    "Ergui a prata benta na altura do rosto e rezei o pedaço da oração que eu lembrava."
+   ],
+   "dismissed": false,
+   "id": "5a78f13768"
+  }
+ ],
+ "stats": {
+  "requests": 1,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 1,
+  "input_tokens": 3485,
+  "output_tokens": 1398,
+  "cost_usd": 0.0010475,
+  "latency_s": 12.68,
+  "models_used": [
+   "claude-haiku-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Enterramos a vó Zulmira em junho. Em agosto, minha mãe pediu que eu e a Duda dormíssemos na casa para encaixotar as coisas.\"\n\"Na primeira noite, às três e treze, os passos recomeçaram no andar de cima.\"\ndu \"Lia. Me diz que é o encanamento.\"\nmenu:\n    \"Subir até o sótão\":\n        jump sotao\n    \"Ficar na cozinha com a luz acesa\":\n        jump cozinha",
+    "speakers": [
+     "Duda"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "sotao": {
+    "text": "\"Não havia ninguém, só poeira e um baú aberto que eu jurava ter visto fechado.\"\n\"Em cima das mantas estava a medalha de São Bento da vó, de prata, ainda com o cordão.\"\n\"Passei o cordão pelo pescoço. O metal estava morno.\"\njump corredor",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 15
+   },
+   "cozinha": {
+    "text": "\"Duda fez chá e nenhuma das duas bebeu. O relógio da parede fazia tique-taque, mas os ponteiros não saíam do lugar.\"\nli \"Se a gente não olhar, não tem nada lá.\"\n\"Alguma coisa arrastou uma cadeira no quarto da vó.\"\njump corredor",
+    "speakers": [
+     "Lia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 21
+   },
+   "corredor": {
+    "text": "\"Ela estava no fim do corredor, de camisola, com as tranças soltas. Os pés não encostavam no assoalho, e dava para ver o papel de parede através dela.\"\nzu \"Vocês deixaram a porta da escada aberta, meninas.\"\n\"Duda apertou meu braço até doer.\"\nmenu:\n    \"Responder\":\n        jump conversa\n    \"Correr para os fundos\":\n        jump porta_fundos",
+    "speakers": [
+     "Vó Zulmira"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 27
+   },
+   "conversa": {
+    "text": "li \"Vó... a senhora sabe que morreu?\"\nzu \"Sei, minha filha. Fui a única desta casa que aceitou.\"\n\"Ela apontou para o chão, para baixo do chão, e foi sumindo a começar pelas mãos.\"\nzu \"Aquele lá embaixo não aceitou ainda.\"\njump escada",
+    "speakers": [
+     "Lia",
+     "Vó Zulmira"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 37
+   },
+   "porta_fundos": {
+    "text": "\"A porta dos fundos estava emperrada. Do lado de fora, o varal balançava sem vento.\"\ndu \"A janela da área é baixa. Dá para pular.\"\nmenu:\n    \"Pular a janela\":\n        jump quintal_de_tras\n    \"Voltar pelo corredor\":\n        jump escada",
+    "speakers": [
+     "Duda"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 44
+   },
+   "escada": {
+    "text": "\"A escada do porão cheirava a terra molhada. Alguém subia. Contei os degraus: faltavam quatro.\"\n\"Ergui a prata benta na altura do rosto e rezei o pedaço da oração que eu lembrava.\"\n\"A coisa parou. Encostou a testa do outro lado da medalha, quase com carinho, e esperou.\"\nmenu:\n    \"Recuar até a saída da frente\":\n        jump quintal\n    \"Descer\":\n        jump final_porao",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 53
+   },
+   "quintal": {
+    "text": "\"Amanhecemos sentadas na grama, com as costas no muro.\"\ndu \"A gente diz que foi o encanamento.\"\n\"Na janela do sótão, alguém fechou a cortina com cuidado, como se faz em quarto de criança.\"\nreturn",
+    "speakers": [
+     "Duda"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 63
+   },
+   "final_porao": {
+    "text": "\"Desci os quatro degraus que faltavam. Lá embaixo havia uma cadeira, e a cadeira era do meu tamanho.\"\n\"Duda ainda chama o meu nome, de vez em quando. Eu respondo. Ela diz que é o encanamento.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 69
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "sotao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Subir até o sótão",
+    "line": 11
+   },
+   {
+    "from": "start",
+    "to": "cozinha",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ficar na cozinha com a luz acesa",
+    "line": 13
+   },
+   {
+    "from": "sotao",
+    "to": "corredor",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 19
+   },
+   {
+    "from": "cozinha",
+    "to": "corredor",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 25
+   },
+   {
+    "from": "corredor",
+    "to": "conversa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Responder",
+    "line": 33
+   },
+   {
+    "from": "corredor",
+    "to": "porta_fundos",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Correr para os fundos",
+    "line": 35
+   },
+   {
+    "from": "conversa",
+    "to": "escada",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 42
+   },
+   {
+    "from": "porta_fundos",
+    "to": "quintal_de_tras",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pular a janela",
+    "line": 49
+   },
+   {
+    "from": "porta_fundos",
+    "to": "escada",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Voltar pelo corredor",
+    "line": 51
+   },
+   {
+    "from": "escada",
+    "to": "quintal",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Recuar até a saída da frente",
+    "line": 59
+   },
+   {
+    "from": "escada",
+    "to": "final_porao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Descer",
+    "line": 61
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

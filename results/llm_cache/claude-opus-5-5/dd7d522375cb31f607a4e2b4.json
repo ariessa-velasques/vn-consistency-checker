@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Caio\",\"mode\":\"physical\",\"line\":37,\"evidence\":\"Caio leu a primeira fala\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"ele me contou\"},{\"character\":\"professora\",\"mode\":\"physical\",\"line\":39,\"evidence\":\"a professora me puxou para o canto\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Caio\",\"emotion\":\"apreço\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":38,\"evidence\":\"aquele palco era a única coisa boa da mudança\"},{\"character\":\"protagonista\",\"emotion\":\"medo\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":39,\"evidence\":\"Medo, talvez.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 445,
+ "input_tokens": 3568,
+ "cli_cost_usd": 0.0178112,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.77,
+ "date": "2026-12-17T02:19:36+00:00",
+ "cost_usd": 0.023172
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Jô\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Dois anos, gente. Vocês sobrevivem.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"eu, Murilo e dona Cida, a dona da casa, acenamos\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"eu, Murilo e dona Cida, a dona da casa, acenamos\"},{\"character\":\"Dona Cida\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"dona Cida, a dona da casa, acenamos\"}],\"life_status\":[],\"locations\":[{\"character\":\"Jô\",\"to\":\"away\",\"place\":\"Florianópolis\",\"line\":8,\"evidence\":\"Jô passou no mestrado em Florianópolis\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"panela de pressão\",\"action\":\"lose\",\"line\":8,\"evidence\":\"levou embora a única panela de pressão da república\"}]}",
+ "output_tokens": 489,
+ "input_tokens": 3572,
+ "cli_cost_usd": 0.0187232,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.76,
+ "date": "2026-12-17T02:20:08+00:00",
+ "cost_usd": 0.024068
+}

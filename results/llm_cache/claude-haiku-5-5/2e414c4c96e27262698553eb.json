@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":31,\"evidence\":\"Cora balançou o sino\"},{\"character\":\"Fuligem\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"Visita! Com sino!\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"sino de cobre\",\"action\":\"use\",\"line\":31,\"evidence\":\"Cora balançou o sino\"}]}",
+ "output_tokens": 553,
+ "input_tokens": 3498,
+ "cli_cost_usd": 0.0004978599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.74,
+ "date": "2026-12-17T02:21:58+00:00",
+ "cost_usd": 0.0006263
+}

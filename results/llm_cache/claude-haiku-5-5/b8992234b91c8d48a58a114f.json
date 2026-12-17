@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Otávio\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"Otávio assinou sem avisar.\"}, {\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Você não esperou nem as flores murcharem!\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Mirela\", \"emotion\": \"raiva\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 18, \"evidence\": \"Você não esperou nem as flores murcharem!\"}, {\"character\": \"Mirela\", \"emotion\": \"desespero\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 19, \"evidence\": \"Tremia inteira.\"}], \"resolutions\": [], \"objects\": [{\"name\": \"pasta\", \"action\": \"use\", \"line\": 19, \"evidence\": \"Ela jogou a pasta no peito dele.\"}]}",
+ "output_tokens": 309,
+ "input_tokens": 2481,
+ "cli_cost_usd": 0.00037557,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.26,
+ "date": "2026-12-17T02:17:17+00:00",
+ "cost_usd": 0.00040260000000000003
+}

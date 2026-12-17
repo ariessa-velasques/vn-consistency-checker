@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Governadora Peçanha\",\"mode\":\"physical\",\"line\":51,\"evidence\":\"A governadora pediu silêncio.\"},{\"character\":\"Ravi\",\"mode\":\"memory\",\"line\":53,\"evidence\":\"Alguém tinha posto um capacete sobre a cadeira vazia.\"}],\"life_status\":[{\"character\":\"Ravi\",\"status\":\"dead\",\"kind\":\"reference\",\"line\":52,\"evidence\":\"que o deserto levou\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1468,
+ "input_tokens": 3558,
+ "cli_cost_usd": 0.0009673599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.85,
+ "date": "2026-12-17T02:23:34+00:00",
+ "cost_usd": 0.0010898
+}

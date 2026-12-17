@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 54, \"evidence\": \"Fiquei pendurada ali durante vinte minutos\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"alavanca\", \"action\": \"use\", \"line\": 53, \"evidence\": \"Sem a sequência, só restava a alavanca.\"}]}",
+ "output_tokens": 143,
+ "input_tokens": 2459,
+ "cli_cost_usd": 0.00028817000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.63,
+ "date": "2026-12-17T02:17:08+00:00",
+ "cost_usd": 0.00031739999999999996
+}

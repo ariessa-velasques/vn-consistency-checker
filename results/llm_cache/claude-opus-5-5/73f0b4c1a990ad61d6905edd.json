@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Iara\",\"mode\":\"physical\",\"line\":16,\"evidence\":\"Iara já pisava a outra margem\"},{\"character\":\"Bram\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Alguém precisa cortar deste lado.\"}],\"life_status\":[{\"character\":\"Bram\",\"status\":\"dead\",\"kind\":\"event\",\"line\":18,\"evidence\":\"A ponte foi embora com os cavaleiros e com ele.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 181,
+ "input_tokens": 3546,
+ "cli_cost_usd": 0.0123552,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.84,
+ "date": "2026-12-17T02:19:10+00:00",
+ "cost_usd": 0.017804
+}

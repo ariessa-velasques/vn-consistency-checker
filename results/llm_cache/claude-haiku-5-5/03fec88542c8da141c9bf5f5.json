@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Sofia\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"É egoísta o que eu vou dizer. Fica.\"},\n    {\"character\": \"Henrique\", \"mode\": \"physical\", \"line\": 19, \"evidence\": \"Então eu fico. Já tinha meio que decidido, na verdade.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [\n    {\"character\": \"Henrique\", \"to\": \"back\", \"place\": \"\", \"line\": 19, \"evidence\": \"Então eu fico.\"}\n  ],\n  \"emotions\": [],\n  \"resolutions\": [\n    {\"character\": \"Henrique\", \"line\": 19, \"evidence\": \"Então eu fico.\"}\n  ],\n  \"objects\": []\n}",
+ "output_tokens": 1194,
+ "input_tokens": 2448,
+ "cli_cost_usd": 0.0008114700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.6,
+ "date": "2026-12-17T02:16:20+00:00",
+ "cost_usd": 0.0008418
+}

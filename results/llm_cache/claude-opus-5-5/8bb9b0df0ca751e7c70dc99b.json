@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 45,
+ "input_tokens": 2416,
+ "cli_cost_usd": 0.0089334,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 4.78,
+ "date": "2026-12-17T02:15:26+00:00",
+ "cost_usd": 0.010564
+}

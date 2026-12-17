@@ -1,0 +1,549 @@
+{
+ "script": "s13_republica.rpy",
+ "mode": "zero_shot",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E7",
+   "node": "cochilo",
+   "message": "Jô parte em 'start' e aparece em 'cochilo' sem ter voltado.",
+   "subject": "Jô",
+   "path": [
+    "start",
+    "area_servico",
+    "carta",
+    "cochilo"
+   ],
+   "evidence": [
+    "Jô passou no mestrado em Florianópolis e levou embora",
+    "Jô estava sentada no braço do móvel, descascando uma tangerina."
+   ],
+   "dismissed": false,
+   "id": "43b258b9a3"
+  }
+ ],
+ "stats": {
+  "requests": 9,
+  "invalid_json": 0,
+  "facts": 35,
+  "ungrounded": 0,
+  "calls": 9,
+  "input_tokens": 22571,
+  "output_tokens": 7641,
+  "cost_usd": 0.0060776,
+  "latency_s": 75.73,
+  "models_used": [
+   "claude-haiku-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Jô passou no mestrado em Florianópolis e levou embora a única panela de pressão da república.\"\njo \"Dois anos, gente. Vocês sobrevivem.\"\n\"Do portão, eu, Murilo e dona Cida, a dona da casa, acenamos até o ônibus dobrar a avenida.\"\nmenu:\n    \"Conferir as contas do mês\":\n        jump despensa\n    \"Estender a roupa com a dona Cida\":\n        jump area_servico",
+    "speakers": [
+     "Jô"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 7
+   },
+   "despensa": {
+    "text": "\"O pote do aluguel estava vazio. Vazio mesmo, com a tampa do lado.\"\nbe \"Cadê o dinheiro, Murilo?\"\nmu \"Eu ia repor.\"\n\"Gritei coisas que a vizinhança inteira anotou. Disse que ele era um parasita e que eu não dividia teto com ladrão.\"\njump conserto",
+    "speakers": [
+     "Bel",
+     "Murilo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 17
+   },
+   "area_servico": {
+    "text": "\"Dona Cida pendurava meia como quem faz joalheria.\"\nci \"Esta casa já teve onze estudantes. Todo mundo vai embora, Bel. A graça é quem escreve depois.\"\n\"Murilo apareceu com os pregadores na boca e tentou falar assim mesmo.\"\njump carta",
+    "speakers": [
+     "Dona Cida"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 24
+   },
+   "conserto": {
+    "text": "\"Dois dias sem uma palavra. No terceiro, Murilo pôs o dinheiro na mesa, com um comprovante de farmácia.\"\nmu \"Era o remédio do meu pai. Eu devia ter pedido. Desculpa, Bel, de verdade.\"\nbe \"Desculpa pelo ladrão. E pelo parasita. O resto eu mantenho.\"\n\"Ele riu, eu ri, e acabamos dividindo um miojo na escada, ombro com ombro.\"\njump carta",
+    "speakers": [
+     "Bel",
+     "Murilo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 30
+   },
+   "carta": {
+    "text": "\"Em maio chegou um envelope com areia dentro.\"\njo \"Queridos: aqui venta, o orientador é doido e eu aprendi a fazer tainha. A panela está bem, manda lembranças. Saudade, Jô.\"\n\"Murilo leu em voz alta, imitando o sotaque novo que ela jurava não ter.\"\nmenu:\n    \"Responder chamando a Jô para a festa junina\":\n        $ convidou_jo = True\n        \"Escrevi quatro páginas e desenhei uma fogueira na margem.\"\n        jump cochilo\n    \"Pregar a carta na geladeira\":\n        jump cochilo",
+    "speakers": [
+     "Jô"
+    ],
+    "flag_sets": {
+     "convidou_jo": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 37
+   },
+   "cochilo": {
+    "text": "\"Adormeci no sofá com a televisão ligada. Jô estava sentada no braço do móvel, descascando uma tangerina.\"\njo \"Você trocou a cortina.\"\nbe \"Troquei. Você ainda está em Florianópolis?\"\n\"A tangerina virou um passarinho, e eu acordei com o controle remoto marcado na bochecha.\"\njump festa",
+    "speakers": [
+     "Bel",
+     "Jô"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 49
+   },
+   "festa": {
+    "text": "\"Dona Cida montou a festa no quintal: bandeirinha de jornal, quentão de verdade e um santo emprestado.\"\n\"Murilo ficou encarregado da fogueira e de não queimar o varal.\"\nif convidou_jo:\n    jump final_portao\nelse:\n    jump final_sofa",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [
+     "convidou_jo"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 56
+   },
+   "final_portao": {
+    "text": "\"Às oito, bateram palma no portão. Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.\"\njo \"Semana de folga. Vim pelo milho.\"\n\"Dona Cida pôs mais um prato. Murilo chorou e culpou a fumaça.\"\nreturn",
+    "speakers": [
+     "Jô"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 64
+   },
+   "final_sofa": {
+    "text": "\"Sobrou canjica para uma semana. Comemos no sofá, eu e Murilo, debaixo do mesmo cobertor de sempre.\"\nmu \"Vai ser a gente indo embora, um dia.\"\nbe \"Vai. Passa a canela.\"\nreturn",
+    "speakers": [
+     "Bel",
+     "Murilo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 70
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "despensa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Conferir as contas do mês",
+    "line": 13
+   },
+   {
+    "from": "start",
+    "to": "area_servico",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Estender a roupa com a dona Cida",
+    "line": 15
+   },
+   {
+    "from": "despensa",
+    "to": "conserto",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 22
+   },
+   {
+    "from": "area_servico",
+    "to": "carta",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 28
+   },
+   {
+    "from": "conserto",
+    "to": "carta",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 35
+   },
+   {
+    "from": "carta",
+    "to": "cochilo",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Responder chamando a Jô para a festa junina",
+    "line": 45
+   },
+   {
+    "from": "carta",
+    "to": "cochilo",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pregar a carta na geladeira",
+    "line": 47
+   },
+   {
+    "from": "cochilo",
+    "to": "festa",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 54
+   },
+   {
+    "from": "festa",
+    "to": "final_portao",
+    "type": "conditional",
+    "condition": "convidou_jo",
+    "choice_text": null,
+    "line": 60
+   },
+   {
+    "from": "festa",
+    "to": "final_sofa",
+    "type": "conditional",
+    "condition": "else",
+    "choice_text": null,
+    "line": 62
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 9,
+     "evidence": "Dois anos, gente. Vocês sobrevivem.",
+     "character": "Jô",
+     "mode": "physical"
+    },
+    {
+     "line": 10,
+     "evidence": "Do portão, eu, Murilo e dona Cida, a dona da casa, acenamos até o ônibus dobrar a avenida.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 10,
+     "evidence": "Do portão, eu, Murilo e dona Cida, a dona da casa, acenamos até o ônibus dobrar a avenida.",
+     "character": "Murilo",
+     "mode": "physical"
+    },
+    {
+     "line": 10,
+     "evidence": "Do portão, eu, Murilo e dona Cida, a dona da casa, acenamos até o ônibus dobrar a avenida.",
+     "character": "Dona Cida",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 8,
+     "evidence": "Jô passou no mestrado em Florianópolis e levou embora",
+     "character": "Jô",
+     "to": "away",
+     "place": "Florianópolis"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "despensa": {
+   "characters_present": [
+    {
+     "line": 19,
+     "evidence": "\"Cadê o dinheiro, Murilo?\"",
+     "character": "Bel",
+     "mode": "physical"
+    },
+    {
+     "line": 20,
+     "evidence": "\"Eu ia repor.\"",
+     "character": "Murilo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 21,
+     "evidence": "\"Gritei coisas que a vizinhança inteira anotou.\"",
+     "character": "protagonista",
+     "emotion": "raiva",
+     "valence": "negative",
+     "intensity": "strong"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "area_servico": {
+   "characters_present": [
+    {
+     "line": 25,
+     "evidence": "Dona Cida pendurava meia como quem faz joalheria.",
+     "character": "Dona Cida",
+     "mode": "physical"
+    },
+    {
+     "line": 27,
+     "evidence": "Murilo apareceu com os pregadores na boca e tentou falar assim mesmo.",
+     "character": "Murilo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "conserto": {
+   "characters_present": [
+    {
+     "line": 31,
+     "evidence": "Murilo pôs o dinheiro na mesa, com um comprovante de farmácia.",
+     "character": "Murilo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 32,
+     "evidence": "Eu devia ter pedido. Desculpa, Bel, de verdade.",
+     "character": "Murilo",
+     "emotion": "arrependimento",
+     "valence": "negative",
+     "intensity": "mild"
+    },
+    {
+     "line": 34,
+     "evidence": "Ele riu, eu ri, e acabamos dividindo um miojo na escada, ombro com ombro.",
+     "character": "Bel",
+     "emotion": "riso",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [
+    {
+     "line": 33,
+     "evidence": "Desculpa pelo ladrão. E pelo parasita. O resto eu mantenho.",
+     "character": "Bel"
+    },
+    {
+     "line": 34,
+     "evidence": "Ele riu, eu ri, e acabamos dividindo um miojo na escada, ombro com ombro.",
+     "character": "Murilo"
+    }
+   ],
+   "objects": [
+    {
+     "line": 31,
+     "evidence": "Murilo pôs o dinheiro na mesa, com um comprovante de farmácia.",
+     "name": "comprovante de farmácia",
+     "action": "acquire"
+    }
+   ]
+  },
+  "carta": {
+   "characters_present": [
+    {
+     "line": 39,
+     "evidence": "Queridos: aqui venta, o orientador é doido e eu aprendi a fazer tainha.",
+     "character": "Jô",
+     "mode": "remote"
+    },
+    {
+     "line": 40,
+     "evidence": "Murilo leu em voz alta, imitando o sotaque novo que ela jurava não ter.",
+     "character": "Murilo",
+     "mode": "physical"
+    },
+    {
+     "line": 44,
+     "evidence": "Escrevi quatro páginas e desenhei uma fogueira na margem.",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 39,
+     "evidence": "Saudade, Jô.",
+     "character": "Jô",
+     "emotion": "saudade",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 40,
+     "evidence": "Murilo leu em voz alta, imitando o sotaque novo que ela jurava não ter.",
+     "name": "carta",
+     "action": "use"
+    }
+   ]
+  },
+  "cochilo": {
+   "characters_present": [
+    {
+     "line": 50,
+     "evidence": "Adormeci no sofá com a televisão ligada.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 50,
+     "evidence": "Jô estava sentada no braço do móvel, descascando uma tangerina.",
+     "character": "Jô",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "festa": {
+   "characters_present": [
+    {
+     "line": 57,
+     "evidence": "Dona Cida montou a festa no quintal",
+     "character": "Dona Cida",
+     "mode": "physical"
+    },
+    {
+     "line": 58,
+     "evidence": "Murilo ficou encarregado da fogueira e de não queimar o varal.",
+     "character": "Murilo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_portao": {
+   "characters_present": [
+    {
+     "line": 65,
+     "evidence": "Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.",
+     "character": "Jô",
+     "mode": "physical"
+    },
+    {
+     "line": 67,
+     "evidence": "Dona Cida pôs mais um prato.",
+     "character": "Dona Cida",
+     "mode": "physical"
+    },
+    {
+     "line": 67,
+     "evidence": "Murilo chorou e culpou a fumaça.",
+     "character": "Murilo",
+     "mode": "physical"
+    },
+    {
+     "line": 65,
+     "evidence": "Às oito, bateram palma no portão.",
+     "character": "Bel",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 65,
+     "evidence": "Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.",
+     "character": "Jô",
+     "to": "back",
+     "place": ""
+    }
+   ],
+   "emotions": [
+    {
+     "line": 67,
+     "evidence": "Murilo chorou e culpou a fumaça.",
+     "character": "Murilo",
+     "emotion": "chorou",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 65,
+     "evidence": "Jô tinha viajado a noite inteira e trazia a panela de pressão no colo.",
+     "name": "panela de pressão",
+     "action": "acquire"
+    }
+   ]
+  },
+  "final_sofa": {
+   "characters_present": [
+    {
+     "line": 71,
+     "evidence": "Comemos no sofá, eu e Murilo",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 71,
+     "evidence": "Comemos no sofá, eu e Murilo",
+     "character": "Murilo",
+     "mode": "physical"
+    },
+    {
+     "line": 73,
+     "evidence": "Vai. Passa a canela.",
+     "character": "Bel",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Tomé\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"Tomé mergulhou do trapiche e a água se fechou sem uma onda.\"}, {\"character\": \"Valter\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Valter o trouxe para a margem quando já escurecia.\"}, {\"character\": \"Gael\", \"mode\": \"physical\", \"line\": 19, \"evidence\": \"Ele não respira faz tempo.\"}, {\"character\": \"Nádia\", \"mode\": \"physical\", \"line\": 19, \"evidence\": \"nd \\\"Ele não respira. Gael, ele não respira faz tempo.\\\"\"}], \"life_status\": [{\"character\": \"Tomé\", \"status\": \"dead\", \"kind\": \"event\", \"line\": 19, \"evidence\": \"Ele não respira. Gael, ele não respira faz tempo.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 317,
+ "input_tokens": 2514,
+ "cli_cost_usd": 0.00038617,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.5,
+ "date": "2026-12-17T02:17:29+00:00",
+ "cost_usd": 0.0004099
+}

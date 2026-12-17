@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"Encontrei Juno diante da antecâmara\"},{\"character\":\"Juno\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"fechando a gola do traje\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"traje\",\"action\":\"use\",\"line\":30,\"evidence\":\"fechando a gola do traje\"}]}",
+ "output_tokens": 925,
+ "input_tokens": 3561,
+ "cli_cost_usd": 0.0006964600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.23,
+ "date": "2026-12-17T02:22:06+00:00",
+ "cost_usd": 0.0008186000000000001
+}

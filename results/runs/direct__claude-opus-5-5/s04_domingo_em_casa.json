@@ -1,0 +1,278 @@
+{
+ "script": "s04_domingo_em_casa.rpy",
+ "mode": "direct",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E2",
+   "node": "silencio",
+   "message": "O label silencio termina sem jump, menu ou return.",
+   "subject": "silencio",
+   "path": [],
+   "evidence": [
+    "ta \"Já, mãe. Já jantou.\""
+   ],
+   "dismissed": false,
+   "id": "41c764126d"
+  },
+  {
+   "category": "E7",
+   "node": "aniversario",
+   "message": "Rafael embarcou para Lisboa com contrato de três anos e, dois meses depois, acende as velas na festa sem que nenhum retorno tenha sido narrado.",
+   "subject": "Rafael",
+   "path": [],
+   "evidence": [
+    "O avião subiu às dez e quarenta.",
+    "Dois meses depois, setenta anos.",
+    "Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns."
+   ],
+   "dismissed": false,
+   "id": "bfa5d8152d"
+  }
+ ],
+ "stats": {
+  "requests": 1,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 1,
+  "input_tokens": 3813,
+  "output_tokens": 431,
+  "cost_usd": 0.023872,
+  "latency_s": 8.28,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Domingo era dia de frango com quiabo na casa da mãe. Rafael esperou todo mundo se servir.\"\nra \"Consegui o emprego em Lisboa. Contrato de três anos.\"\n\"Dona Lourdes continuou mexendo o arroz, que já estava pronto fazia tempo.\"\nmenu:\n    \"Dar os parabéns ao meu irmão\":\n        ta \"Vai, Rafa. Alguém desta família tem que conhecer o mar do outro lado.\"\n        jump aeroporto\n    \"Dizer que ele está fugindo\":\n        jump discussao",
+    "speakers": [
+     "Rafael",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "discussao": {
+    "text": "ta \"E quem leva a mãe no médico? Eu, de novo?\"\nra \"Eu mando dinheiro, Tânia.\"\nta \"Dinheiro não segura a mão de ninguém.\"\n\"Ele largou o guardanapo no prato e saiu batendo o portão.\"\n\"Levamos duas semanas para voltar a nos falar. Foi ele quem ligou primeiro, e choramos os dois feito bobos.\"\njump aeroporto",
+    "speakers": [
+     "Rafael",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "aeroporto": {
+    "text": "\"No aeroporto, a mãe enfiou um pote de doce de leite na mochila dele, apesar dos meus avisos sobre a alfândega.\"\nra \"São três anos. Passa voando.\"\n\"O avião subiu às dez e quarenta. Dona Lourdes ficou olhando o painel até o voo sumir da lista.\"\nmenu:\n    \"Passar a tarde com a mãe\":\n        jump casa\n    \"Voltar para a padaria\":\n        jump padaria",
+    "speakers": [
+     "Rafael"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 24
+   },
+   "casa": {
+    "text": "\"Fizemos café para três, por costume, e jogamos uma xícara fora.\"\n\"No dia seguinte o telefone tocou cedo. A ligação chiava.\"\nra \"Cheguei. Faz um frio danado e o padeiro me chamou de rapaz.\"\nlo \"Está comendo direito?\"\njump consulta",
+    "speakers": [
+     "Dona Lourdes",
+     "Rafael"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 34
+   },
+   "padaria": {
+    "text": "\"Sovei massa até os braços reclamarem. Padaria é bom para isso: ninguém estranha se você bate em alguma coisa.\"\n\"Quando cheguei em casa, a mãe tinha posto três pratos na mesa. Guardei um sem comentar.\"\njump consulta",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 41
+   },
+   "consulta": {
+    "text": "\"Em março ela esqueceu o caminho da feira. Em abril, o nome da vizinha.\"\n\"O médico falou devagar, empurrando a caixa de lenços para o meu lado.\"\nlo \"Não precisa dessa cara, filha. Eu ainda sei quem você é.\"\nmenu:\n    \"Contar ao Rafael\":\n        jump ligacao\n    \"Não preocupar ninguém por enquanto\":\n        jump silencio",
+    "speakers": [
+     "Dona Lourdes"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 46
+   },
+   "ligacao": {
+    "text": "\"Ele atendeu no terceiro toque, com barulho de bonde atrás.\"\nra \"Há quanto tempo você sabe?\"\nta \"Desde quinta.\"\n\"Ouvi meu irmão respirar do outro lado do oceano. Depois ele pediu para falar com a mãe, e eu passei o telefone.\"\njump aniversario",
+    "speakers": [
+     "Rafael",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 56
+   },
+   "silencio": {
+    "text": "\"Respondi às mensagens dele com figurinhas e fotos do cachorro.\"\n\"Toda noite eu ensaiava a conversa. Toda noite a mãe perguntava se o Rafa já tinha jantado.\"\nta \"Já, mãe. Já jantou.\"",
+    "speakers": [
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": true,
+    "line": 63
+   },
+   "aniversario": {
+    "text": "\"Dois meses depois, setenta anos. A sala ficou pequena para tanto primo.\"\n\"Dona Lourdes usou o vestido azul e perguntou duas vezes de quem era a festa.\"\n\"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"\nmenu:\n    \"Servir o bolo\":\n        jump final_mesa\n    \"Buscar o álbum de fotografias\":\n        jump final_album",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 68
+   },
+   "final_mesa": {
+    "text": "\"O bolo afundou no meio, como todos os bolos que eu faço para a família.\"\nlo \"Está uma delícia. Quem fez?\"\nta \"Foi a senhora, mãe. Eu só copiei.\"\nreturn",
+    "speakers": [
+     "Dona Lourdes",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 78
+   },
+   "final_album": {
+    "text": "\"Ela parou numa foto de 1982, os dois filhos sem dentes, e passou a mão por cima.\"\nlo \"Esses eu conheço.\"\n\"Fiquei do lado dela até a última página.\"\nreturn",
+    "speakers": [
+     "Dona Lourdes"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 84
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "aeroporto",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Dar os parabéns ao meu irmão",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "discussao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Dizer que ele está fugindo",
+    "line": 14
+   },
+   {
+    "from": "discussao",
+    "to": "aeroporto",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 22
+   },
+   {
+    "from": "aeroporto",
+    "to": "casa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Passar a tarde com a mãe",
+    "line": 30
+   },
+   {
+    "from": "aeroporto",
+    "to": "padaria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Voltar para a padaria",
+    "line": 32
+   },
+   {
+    "from": "casa",
+    "to": "consulta",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 39
+   },
+   {
+    "from": "padaria",
+    "to": "consulta",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 44
+   },
+   {
+    "from": "consulta",
+    "to": "ligacao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Contar ao Rafael",
+    "line": 52
+   },
+   {
+    "from": "consulta",
+    "to": "silencio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Não preocupar ninguém por enquanto",
+    "line": 54
+   },
+   {
+    "from": "ligacao",
+    "to": "aniversario",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 61
+   },
+   {
+    "from": "aniversario",
+    "to": "final_mesa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Servir o bolo",
+    "line": 74
+   },
+   {
+    "from": "aniversario",
+    "to": "final_album",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Buscar o álbum de fotografias",
+    "line": 76
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

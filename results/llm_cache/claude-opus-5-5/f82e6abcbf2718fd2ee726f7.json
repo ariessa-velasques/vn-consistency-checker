@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Naomi\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"Trouxe sementes.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":77,\"evidence\":\"Não contei. Reguei, inclusive.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"sementes\",\"action\":\"acquire\",\"line\":76,\"evidence\":\"Trouxe sementes.\"}]}",
+ "output_tokens": 162,
+ "input_tokens": 3478,
+ "cli_cost_usd": 0.0114312,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.35,
+ "date": "2026-12-17T02:21:01+00:00",
+ "cost_usd": 0.017152
+}

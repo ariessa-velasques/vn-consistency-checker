@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 71, \"evidence\": \"Comemos no sofá, eu e Murilo\"},\n    {\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 71, \"evidence\": \"Comemos no sofá, eu e Murilo\"},\n    {\"character\": \"Bel\", \"mode\": \"physical\", \"line\": 73, \"evidence\": \"Vai. Passa a canela.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 874,
+ "input_tokens": 2470,
+ "cli_cost_usd": 0.00065587,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.72,
+ "date": "2026-12-17T02:18:31+00:00",
+ "cost_usd": 0.000684
+}

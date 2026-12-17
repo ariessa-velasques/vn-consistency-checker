@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":64,\"evidence\":\"Helena pôs o frasco sobre a mesa do café\"},{\"character\":\"Dr. Tito\",\"mode\":\"physical\",\"line\":66,\"evidence\":\"Tito olhou para a janela\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"frasco\",\"action\":\"use\",\"line\":64,\"evidence\":\"Helena pôs o frasco sobre a mesa do café\"},{\"name\":\"frasco\",\"action\":\"acquire\",\"line\":65,\"evidence\":\"Saiu da sua maleta, doutor\"}]}",
+ "output_tokens": 1108,
+ "input_tokens": 3577,
+ "cli_cost_usd": 0.0007911600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.69,
+ "date": "2026-12-17T02:22:39+00:00",
+ "cost_usd": 0.0009117000000000001
+}

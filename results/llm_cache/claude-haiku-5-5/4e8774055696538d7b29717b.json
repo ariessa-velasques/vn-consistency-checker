@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 54, \"evidence\": \"Contei os degraus: faltavam quatro.\"}, {\"character\": \"coisa\", \"mode\": \"physical\", \"line\": 56, \"evidence\": \"A coisa parou.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"coisa\", \"emotion\": \"carinho\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 56, \"evidence\": \"quase com carinho\"}], \"resolutions\": [], \"objects\": [{\"name\": \"medalha de São Bento\", \"action\": \"use\", \"line\": 55, \"evidence\": \"Ergui a prata benta na altura do rosto e rezei o pedaço da oração que eu lembrava.\"}]}",
+ "output_tokens": 1286,
+ "input_tokens": 2534,
+ "cli_cost_usd": 0.0008746700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.17,
+ "date": "2026-12-17T02:17:11+00:00",
+ "cost_usd": 0.0008964
+}

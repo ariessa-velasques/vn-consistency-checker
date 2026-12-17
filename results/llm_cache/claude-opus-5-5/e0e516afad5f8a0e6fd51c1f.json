@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_ponte\", \"subject\": \"final_ponte\", \"message\": \"Nenhum jump a partir de start leva ao label final_ponte, então esse final nunca é alcançado.\", \"evidence\": [\"label final_ponte:\", \"ba \\\"Fim da linha, dona Agnes.\\\"\"]}, {\"category\": \"E6\", \"node\": \"estacao\", \"subject\": \"Coronel Prado\", \"message\": \"O coronel morre em corredor, caminho obrigatório para estacao, e reaparece vivo na plataforma sem explicação.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E10\", \"node\": \"vagao_leito\", \"subject\": \"gotas para o coração\", \"message\": \"Agnes administra as gotas de Miriam, mas só fica com o vidrinho no caminho que passa por cabine; pelo restaurante ela nunca o obtém.\", \"evidence\": [\"No banco ficou um vidrinho de gotas para o coração. Agnes o guardou na bolsa\", \"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\"]}]}",
+ "output_tokens": 585,
+ "input_tokens": 3907,
+ "cli_cost_usd": 0.032496,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.13,
+ "date": "2026-12-17T02:12:51+00:00",
+ "cost_usd": 0.027328
+}

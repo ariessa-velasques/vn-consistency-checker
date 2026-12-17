@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 55, \"evidence\": \"Helena tirou a chavinha do bolso\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"chavinha de prata\", \"action\": \"acquire\", \"line\": 55, \"evidence\": \"Helena tirou a chavinha do bolso\"}, {\"name\": \"chavinha de prata\", \"action\": \"use\", \"line\": 55, \"evidence\": \"Duas voltas e o cofre cedeu\"}, {\"name\": \"testamento\", \"action\": \"acquire\", \"line\": 56, \"evidence\": \"um testamento que deixava Clarice sem um centavo\"}, {\"name\": \"promissórias\", \"action\": \"acquire\", \"line\": 56, \"evidence\": \"promissórias assinadas por Tito\"}]}",
+ "output_tokens": 286,
+ "input_tokens": 2558,
+ "cli_cost_usd": 0.0148894,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.91,
+ "date": "2026-12-17T02:14:24+00:00",
+ "cost_usd": 0.015952
+}

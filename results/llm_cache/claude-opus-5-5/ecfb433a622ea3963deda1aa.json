@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Salomão\", \"mode\": \"physical\", \"line\": 27, \"evidence\": \"Salomão, o cartógrafo, pôs os livros numa carroça\"}, {\"character\": \"Capitã Inês\", \"mode\": \"physical\", \"line\": 29, \"evidence\": \"Vai sentir falta do balanço.\"}, {\"character\": \"Pipo\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"entregou a Pipo o compasso velho\"}], \"life_status\": [], \"locations\": [{\"character\": \"Salomão\", \"to\": \"away\", \"place\": \"universidade de Montalvo\", \"line\": 28, \"evidence\": \"A universidade de Montalvo me deu a cadeira de geografia, capitã. Fica do outro lado da serra.\"}], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"compasso velho\", \"action\": \"acquire\", \"line\": 30, \"evidence\": \"entregou a Pipo o compasso velho\"}]}",
+ "output_tokens": 326,
+ "input_tokens": 2542,
+ "cli_cost_usd": 0.0155614,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.98,
+ "date": "2026-12-17T02:14:59+00:00",
+ "cost_usd": 0.016688
+}

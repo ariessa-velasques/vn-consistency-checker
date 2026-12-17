@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":70,\"evidence\":\"Dona Lourdes usou o vestido azul\"},{\"character\":\"Rafael\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Rafael acendeu as velas\"}],\"life_status\":[],\"locations\":[{\"character\":\"Rafael\",\"to\":\"back\",\"place\":\"\",\"line\":71,\"evidence\":\"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 345,
+ "input_tokens": 3587,
+ "cli_cost_usd": 0.0159632,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.47,
+ "date": "2026-12-17T02:20:19+00:00",
+ "cost_usd": 0.021248
+}

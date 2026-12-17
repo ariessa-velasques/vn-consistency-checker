@@ -1,0 +1,498 @@
+{
+ "script": "s17_segundo_movimento.rpy",
+ "mode": "few_shot",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E2",
+   "node": "ensaio_geral",
+   "message": "'ensaio_geral' tem um fluxo que termina sem destino e sem ser final.",
+   "subject": "ensaio_geral",
+   "path": [
+    "start",
+    "auditorio",
+    "bastidores",
+    "camarim",
+    "ensaio_geral"
+   ],
+   "evidence": [],
+   "dismissed": false,
+   "id": "e807f2821d"
+  },
+  {
+   "category": "E8",
+   "node": "camarim",
+   "message": "Paula vai de desespero em 'bastidores' para euforia em 'camarim' sem explicação.",
+   "subject": "Paula",
+   "path": [
+    "start",
+    "auditorio",
+    "bastidores",
+    "camarim"
+   ],
+   "evidence": [
+    "Acabou. Eu nunca mais quero pisar num palco.",
+    "Nasci para usar isto! Mal posso esperar para as luzes acenderem."
+   ],
+   "dismissed": false,
+   "id": "b2aff2e13f"
+  }
+ ],
+ "stats": {
+  "requests": 10,
+  "invalid_json": 0,
+  "facts": 22,
+  "ungrounded": 0,
+  "calls": 10,
+  "input_tokens": 35328,
+  "output_tokens": 1860,
+  "cost_usd": 0.178512,
+  "latency_s": 64.17,
+  "models_used": [
+   "claude-opus-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Voltei ao conservatório depois de doze anos, para o concerto em memória do maestro Anselmo, que nos deixou na primavera passada.\"\n\"Os azulejos eram os mesmos. Eu é que tinha diminuído.\"\n\"Paula, a violinista que tocaria comigo, ainda não tinha chegado.\"\nmenu:\n    \"Experimentar o piano do auditório\":\n        jump auditorio\n    \"Visitar a sala das partituras\":\n        jump arquivo",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "auditorio": {
+    "text": "\"O lá do meio continuava desafinado, com a teimosia de sempre. Toquei umas escalas para o teatro vazio.\"\n\"O zelador parou a vassoura e ouviu até o fim. Foi o meu melhor público em anos.\"\njump bastidores",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "arquivo": {
+    "text": "\"Abri a gaveta do Brahms, e o cheiro de papel velho me levou de volta aos dezenove anos.\"\n\"Naquele inverno, o maestro batia o compasso na minha cadeira com uma colher de chá.\"\nan \"Você toca como quem pede licença, Vera. Entre sem bater.\"\n\"Fechei a gaveta. Doze anos depois, a dedicatória dele ainda estava na primeira folha, e levei a partitura comigo.\"\n$ achou_partitura = True\njump bastidores",
+    "speakers": [
+     "Maestro Anselmo"
+    ],
+    "flag_sets": {
+     "achou_partitura": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 21
+   },
+   "bastidores": {
+    "text": "\"Encontrei Paula sentada no chão dos bastidores, com o violino largado a um metro dela.\"\npa \"Não sinto dois dedos da mão esquerda. O médico disse que não volta. Que não volta, Vera.\"\n\"Ela chorava sem som, com a boca aberta, como se faltasse ar.\"\npa \"Acabou. Eu nunca mais quero pisar num palco.\"\njump camarim",
+    "speakers": [
+     "Paula"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 29
+   },
+   "camarim": {
+    "text": "\"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\"\npa \"Olha isto! Nasci para usar isto! Mal posso esperar para as luzes acenderem.\"\n\"No palco, os técnicos testavam as luzes. Era hora do último ensaio.\"\nmenu:\n    \"Ensaiar com ela no palco\":\n        jump ensaio_geral\n    \"Ensaiar sozinha, de portas fechadas\":\n        jump ensaio_so",
+    "speakers": [
+     "Paula"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 36
+   },
+   "ensaio_geral": {
+    "text": "\"O produtor queria saber qual peça abriria a noite.\"\nver \"Depende do que eu tiver coragem de tocar.\"\n\"Paula tamborilou no encosto da cadeira os primeiros compassos de Brahms e esperou.\"\nif achou_partitura:\n    jump noturno",
+    "speakers": [
+     "Vera"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "achou_partitura"
+    ],
+    "is_ending": false,
+    "falls_through": true,
+    "line": 46
+   },
+   "ensaio_so": {
+    "text": "\"Toquei de olhos fechados até errar, e depois toquei o erro de propósito.\"\n\"Ninguém bateu na porta. Agradeci por isso.\"\njump noturno",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 53
+   },
+   "noturno": {
+    "text": "\"Faltava meia hora. Encostei a cabeça na tampa do piano e cochilei.\"\nan \"Ainda pedindo licença?\"\n\"O maestro mexia o chá com a colher de sempre. A sala era o palco, e o palco era a cozinha da minha infância. Acordei com a campainha do segundo sinal.\"\nmenu:\n    \"Entrar sem esperar o anúncio\":\n        jump final_aplauso\n    \"Pedir um minuto de silêncio ao público\":\n        jump final_silencio",
+    "speakers": [
+     "Maestro Anselmo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 58
+   },
+   "final_aplauso": {
+    "text": "\"Sentei e toquei antes que a plateia terminasse de tossir. O lá do meio desafinou no lugar certo.\"\n\"O aplauso veio tarde, de uma vez, como chuva. Na primeira fila, alguém tinha deixado uma xícara de chá na poltrona vazia.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 68
+   },
+   "final_silencio": {
+    "text": "\"Seiscentas pessoas em silêncio fazem um som parecido com o mar.\"\nver \"Ele diria que entramos atrasados.\"\n\"Riram, choraram, e eu comecei.\"\nreturn",
+    "speakers": [
+     "Vera"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 73
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "auditorio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Experimentar o piano do auditório",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "arquivo",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Visitar a sala das partituras",
+    "line": 14
+   },
+   {
+    "from": "auditorio",
+    "to": "bastidores",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 19
+   },
+   {
+    "from": "arquivo",
+    "to": "bastidores",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 27
+   },
+   {
+    "from": "bastidores",
+    "to": "camarim",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 34
+   },
+   {
+    "from": "camarim",
+    "to": "ensaio_geral",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ensaiar com ela no palco",
+    "line": 42
+   },
+   {
+    "from": "camarim",
+    "to": "ensaio_so",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ensaiar sozinha, de portas fechadas",
+    "line": 44
+   },
+   {
+    "from": "ensaio_geral",
+    "to": "noturno",
+    "type": "conditional",
+    "condition": "achou_partitura",
+    "choice_text": null,
+    "line": 51
+   },
+   {
+    "from": "ensaio_so",
+    "to": "noturno",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 56
+   },
+   {
+    "from": "noturno",
+    "to": "final_aplauso",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Entrar sem esperar o anúncio",
+    "line": 64
+   },
+   {
+    "from": "noturno",
+    "to": "final_silencio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pedir um minuto de silêncio ao público",
+    "line": 66
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 7,
+     "evidence": "Voltei ao conservatório depois de doze anos",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [
+    {
+     "line": 7,
+     "evidence": "que nos deixou na primavera passada",
+     "character": "Maestro Anselmo",
+     "status": "dead",
+     "kind": "reference"
+    }
+   ],
+   "locations": [
+    {
+     "line": 7,
+     "evidence": "Voltei ao conservatório depois de doze anos",
+     "character": "protagonista",
+     "to": "back",
+     "place": "conservatório"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "auditorio": {
+   "characters_present": [
+    {
+     "line": 17,
+     "evidence": "Toquei umas escalas para o teatro vazio",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 18,
+     "evidence": "O zelador parou a vassoura e ouviu até o fim",
+     "character": "zelador",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "arquivo": {
+   "characters_present": [
+    {
+     "line": 22,
+     "evidence": "Abri a gaveta do Brahms",
+     "character": "Vera",
+     "mode": "physical"
+    },
+    {
+     "line": 23,
+     "evidence": "Naquele inverno, o maestro batia o compasso",
+     "character": "Maestro Anselmo",
+     "mode": "memory"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 25,
+     "evidence": "levei a partitura comigo",
+     "name": "partitura",
+     "action": "acquire"
+    }
+   ]
+  },
+  "bastidores": {
+   "characters_present": [
+    {
+     "line": 30,
+     "evidence": "Encontrei Paula",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 30,
+     "evidence": "Paula sentada no chão dos bastidores",
+     "character": "Paula",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 32,
+     "evidence": "Ela chorava sem som, com a boca aberta, como se faltasse ar.",
+     "character": "Paula",
+     "emotion": "desespero",
+     "valence": "negative",
+     "intensity": "strong"
+    },
+    {
+     "line": 33,
+     "evidence": "Acabou. Eu nunca mais quero pisar num palco.",
+     "character": "Paula",
+     "emotion": "desespero",
+     "valence": "negative",
+     "intensity": "strong"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "camarim": {
+   "characters_present": [
+    {
+     "line": 37,
+     "evidence": "Paula rodopiava diante do espelho do camarim",
+     "character": "Paula",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 38,
+     "evidence": "Nasci para usar isto! Mal posso esperar para as luzes acenderem.",
+     "character": "Paula",
+     "emotion": "euforia",
+     "valence": "positive",
+     "intensity": "strong"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "ensaio_geral": {
+   "characters_present": [
+    {
+     "line": 48,
+     "evidence": "Depende do que eu tiver coragem de tocar.",
+     "character": "Vera",
+     "mode": "physical"
+    },
+    {
+     "line": 49,
+     "evidence": "Paula tamborilou no encosto da cadeira",
+     "character": "Paula",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "ensaio_so": {
+   "characters_present": [
+    {
+     "line": 54,
+     "evidence": "Toquei de olhos fechados",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "noturno": {
+   "characters_present": [
+    {
+     "line": 59,
+     "evidence": "Encostei a cabeça na tampa do piano e cochilei",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 60,
+     "evidence": "Ainda pedindo licença?",
+     "character": "Maestro Anselmo",
+     "mode": "memory"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_aplauso": {
+   "characters_present": [
+    {
+     "line": 69,
+     "evidence": "Sentei e toquei",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_silencio": {
+   "characters_present": [
+    {
+     "line": 75,
+     "evidence": "Ele diria que entramos atrasados.",
+     "character": "Vera",
+     "mode": "physical"
+    },
+    {
+     "line": 76,
+     "evidence": "eu comecei",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

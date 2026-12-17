@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Júlio\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"Preciso de alguém nos doces.\"},{\"character\":\"Professora Marta\",\"mode\":\"physical\",\"line\":31,\"evidence\":\"E eu preciso de alguém no palco\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 460,
+ "input_tokens": 3603,
+ "cli_cost_usd": 0.00047236,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.9,
+ "date": "2026-12-17T02:22:00+00:00",
+ "cost_usd": 0.0005903
+}

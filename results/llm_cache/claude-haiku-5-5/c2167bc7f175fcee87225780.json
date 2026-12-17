@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Agnes apertou o botão.\"},{\"character\":\"Coronel Prado\",\"mode\":\"remote\",\"line\":41,\"evidence\":\"Se ouvirem isto, é porque ela embarcou.\"},{\"character\":\"Miriam\",\"mode\":\"remote\",\"line\":41,\"evidence\":\"Não confiem na moça.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"gravador de rolo\",\"action\":\"use\",\"line\":40,\"evidence\":\"Agnes apertou o botão.\"}]}",
+ "output_tokens": 213,
+ "input_tokens": 3578,
+ "cli_cost_usd": 0.00034386,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.63,
+ "date": "2026-12-17T02:23:39+00:00",
+ "cost_usd": 0.0004643
+}

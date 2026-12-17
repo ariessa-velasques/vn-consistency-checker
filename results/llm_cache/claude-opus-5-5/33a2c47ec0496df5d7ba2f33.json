@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Firmino\",\"mode\":\"physical\",\"line\":46,\"evidence\":\"No porto, Firmino a esperava com um buquê de ervas\"},{\"character\":\"Elza\",\"mode\":\"physical\",\"line\":47,\"evidence\":\"Você engordou.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Elza\",\"to\":\"away\",\"line\":46,\"evidence\":\"O vapor levou nove dias.\"}],\"emotions\":[{\"character\":\"Firmino\",\"emotion\":\"carinho\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":46,\"evidence\":\"Firmino a esperava com um buquê de ervas\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 228,
+ "input_tokens": 2290,
+ "cli_cost_usd": 0.012225,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.26,
+ "date": "2026-12-17T02:09:31+00:00",
+ "cost_usd": 0.01372
+}

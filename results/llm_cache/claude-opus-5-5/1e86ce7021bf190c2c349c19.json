@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Bia\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Bia me acenava da janela, guardando lugar.\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 7, \"evidence\": \"Primeiro dia do terceiro ano e o ventilador da sala já tinha desistido de funcionar.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 161,
+ "input_tokens": 2530,
+ "cli_cost_usd": 0.0121654,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.71,
+ "date": "2026-12-17T02:13:35+00:00",
+ "cost_usd": 0.01334
+}

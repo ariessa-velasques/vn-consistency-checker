@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Cora\", \"mode\": \"physical\", \"line\": 36, \"evidence\": \"Cora tropeçou num balde, o balde rolou, e um jato de fogo passou a um palmo do chapéu dela.\"}, {\"character\": \"Fuligem\", \"mode\": \"physical\", \"line\": 37, \"evidence\": \"Perdão! Perdão! Achei que fosse um cavaleiro. Eles nunca batem.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Fuligem\", \"emotion\": \"vergonha\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 38, \"evidence\": \"O dragão ofereceu um banquinho, com tanta vergonha que Cora acabou aceitando.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 271,
+ "input_tokens": 2484,
+ "cli_cost_usd": 0.00035716999999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.9,
+ "date": "2026-12-17T02:16:40+00:00",
+ "cost_usd": 0.00038389999999999995
+}

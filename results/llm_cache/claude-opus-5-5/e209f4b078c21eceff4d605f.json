@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Comandante Adra\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Se a automação cair, você vai precisar disto.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 202,
+ "input_tokens": 3508,
+ "cli_cost_usd": 0.0124712,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.71,
+ "date": "2026-12-17T02:19:12+00:00",
+ "cost_usd": 0.018072
+}

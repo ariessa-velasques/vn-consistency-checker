@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Heitor\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"um rapaz de suéter verde tentava dobrar um mapa e perdia\"},{\"character\":\"Lívia\",\"mode\":\"physical\",\"line\":39,\"evidence\":\"Pelo vinco, não pela força.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Heitor\",\"emotion\":\"vergonha\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":40,\"evidence\":\"Ou então eu estou passando muita vergonha.\"}],\"resolutions\":[],\"objects\":[{\"name\":\"mapa\",\"action\":\"use\",\"line\":38,\"evidence\":\"tentava dobrar um mapa e perdia\"}]}",
+ "output_tokens": 1218,
+ "input_tokens": 3589,
+ "cli_cost_usd": 0.0008485599999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.72,
+ "date": "2026-12-17T02:23:29+00:00",
+ "cost_usd": 0.0009679
+}

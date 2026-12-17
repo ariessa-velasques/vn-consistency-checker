@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Caio\", \"mode\": \"physical\", \"line\": 37, \"evidence\": \"No ensaio, Caio leu a primeira fala e o auditório ficou quieto.\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 39, \"evidence\": \"Eu disse o nome do Igor.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"protagonista\", \"emotion\": \"medo\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 39, \"evidence\": \"Medo, talvez.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 881,
+ "input_tokens": 2523,
+ "cli_cost_usd": 0.00066997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.97,
+ "date": "2026-12-17T02:16:46+00:00",
+ "cost_usd": 0.0006927999999999999
+}

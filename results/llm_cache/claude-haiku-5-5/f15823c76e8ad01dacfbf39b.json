@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Murilo pôs o dinheiro na mesa, com um comprovante de farmácia.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Murilo\", \"emotion\": \"arrependimento\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 32, \"evidence\": \"Eu devia ter pedido. Desculpa, Bel, de verdade.\"}, {\"character\": \"Bel\", \"emotion\": \"riso\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 34, \"evidence\": \"Ele riu, eu ri, e acabamos dividindo um miojo na escada, ombro com ombro.\"}], \"resolutions\": [{\"character\": \"Bel\", \"line\": 33, \"evidence\": \"Desculpa pelo ladrão. E pelo parasita. O resto eu mantenho.\"}, {\"character\": \"Murilo\", \"line\": 34, \"evidence\": \"Ele riu, eu ri, e acabamos dividindo um miojo na escada, ombro com ombro.\"}], \"objects\": [{\"name\": \"comprovante de farmácia\", \"action\": \"acquire\", \"line\": 31, \"evidence\": \"Murilo pôs o dinheiro na mesa, com um comprovante de farmácia.\"}]}",
+ "output_tokens": 449,
+ "input_tokens": 2543,
+ "cli_cost_usd": 0.00045797000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.12,
+ "date": "2026-12-17T02:17:47+00:00",
+ "cost_usd": 0.00047880000000000004
+}

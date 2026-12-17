@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Miriam\", \"mode\": \"physical\", \"line\": 52, \"evidence\": \"Miriam tinha caído entre as poltronas, com os lábios roxos.\"}, {\"character\": \"Agnes\", \"mode\": \"physical\", \"line\": 52, \"evidence\": \"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [{\"character\": \"Miriam\", \"line\": 53, \"evidence\": \"A cor foi voltando, devagar.\"}], \"objects\": [{\"name\": \"vidrinho de gotas para o coração\", \"action\": \"use\", \"line\": 53, \"evidence\": \"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\"}]}",
+ "output_tokens": 269,
+ "input_tokens": 2587,
+ "cli_cost_usd": 0.00037677,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.96,
+ "date": "2026-12-17T02:18:26+00:00",
+ "cost_usd": 0.00039319999999999996
+}

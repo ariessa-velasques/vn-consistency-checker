@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Lívia\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"Lívia trabalhava na biblioteca municipal havia dois meses quando encontrou o primeiro bilhete\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 443,
+ "input_tokens": 3602,
+ "cli_cost_usd": 0.0180432,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.68,
+ "date": "2026-12-17T02:20:14+00:00",
+ "cost_usd": 0.023268
+}

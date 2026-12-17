@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Zilá\", \"mode\": \"physical\", \"line\": 50, \"evidence\": \"Zilá rasgava os ingressos e devolvia o canhoto às crianças\"}, {\"character\": \"Dona Mirabel\", \"mode\": \"physical\", \"line\": 51, \"evidence\": \"Casa cheia, Pedrito. Faça alguém rir.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 319,
+ "input_tokens": 2444,
+ "cli_cost_usd": 0.0146374,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.05,
+ "date": "2026-12-17T02:11:32+00:00",
+ "cost_usd": 0.016156
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Bia\",\"mode\":\"physical\",\"line\":43,\"evidence\":\"Bia apareceu com os olhos inchados\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":45,\"evidence\":\"Fiquei na calçada\"}],\"life_status\":[],\"locations\":[{\"character\":\"Bia\",\"to\":\"away\",\"place\":\"Manaus\",\"line\":43,\"evidence\":\"a família inteira ia morar em Manaus\"}],\"emotions\":[{\"character\":\"Bia\",\"emotion\":\"tristeza\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":43,\"evidence\":\"Bia apareceu com os olhos inchados\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 236,
+ "input_tokens": 3585,
+ "cli_cost_usd": 0.0137672,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.78,
+ "date": "2026-12-17T02:19:43+00:00",
+ "cost_usd": 0.01906
+}

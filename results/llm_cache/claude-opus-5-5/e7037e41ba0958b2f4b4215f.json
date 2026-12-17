@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Teo\",\"mode\":\"physical\",\"line\":65,\"evidence\":\"lá estava ele\"},{\"character\":\"Dedé\",\"mode\":\"physical\",\"line\":67,\"evidence\":\"Dedé serviu e, pela primeira vez, sentou-se à mesa junto.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Teo\",\"emotion\":\"aprovação\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":66,\"evidence\":\"Mas o café estava certo. Quero outro.\"},{\"character\":\"Dedé\",\"emotion\":\"aproximação\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":67,\"evidence\":\"pela primeira vez, sentou-se à mesa junto\"}],\"resolutions\":[{\"character\":\"Teo\",\"line\":65,\"evidence\":\"No dia seguinte, às sete e dois, lá estava ele.\"}],\"objects\":[]}",
+ "output_tokens": 306,
+ "input_tokens": 2431,
+ "cli_cost_usd": 0.0142734,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.48,
+ "date": "2026-12-17T02:14:26+00:00",
+ "cost_usd": 0.015844
+}

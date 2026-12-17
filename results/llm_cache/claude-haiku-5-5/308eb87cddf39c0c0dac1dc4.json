@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 7, \"evidence\": \"Voltei ao conservatório depois de doze anos\"}],\n  \"life_status\": [{\"character\": \"Maestro Anselmo\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 7, \"evidence\": \"que nos deixou na primavera passada\"}],\n  \"locations\": [{\"character\": \"protagonista\", \"to\": \"back\", \"place\": \"conservatório\", \"line\": 7, \"evidence\": \"Voltei ao conservatório depois de doze anos\"}],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1174,
+ "input_tokens": 2533,
+ "cli_cost_usd": 0.00081847,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.59,
+ "date": "2026-12-17T02:17:39+00:00",
+ "cost_usd": 0.0008403
+}

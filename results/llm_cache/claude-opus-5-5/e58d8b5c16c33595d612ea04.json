@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Valter\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Valter falou em subir até o mirante\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 32, \"evidence\": \"Fomos em fila pela mata.\"}, {\"character\": \"Tomé\", \"mode\": \"physical\", \"line\": 32, \"evidence\": \"Tomé ia na frente, chutando pedrinhas\"}, {\"character\": \"Nádia\", \"mode\": \"physical\", \"line\": 33, \"evidence\": \"Ninguém sai da trilha. Combinado?\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 235,
+ "input_tokens": 2462,
+ "cli_cost_usd": 0.013101400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.45,
+ "date": "2026-12-17T02:15:01+00:00",
+ "cost_usd": 0.014548
+}

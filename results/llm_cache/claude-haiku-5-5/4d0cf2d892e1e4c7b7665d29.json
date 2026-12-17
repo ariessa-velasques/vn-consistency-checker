@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":49,\"evidence\":\"Não precisa dessa cara, filha. Eu ainda sei quem você é.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":48,\"evidence\":\"para o meu lado\"},{\"character\":\"médico\",\"mode\":\"physical\",\"line\":48,\"evidence\":\"O médico falou devagar\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1167,
+ "input_tokens": 3594,
+ "cli_cost_usd": 0.00082406,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.09,
+ "date": "2026-12-17T02:22:27+00:00",
+ "cost_usd": 0.0009429000000000001
+}

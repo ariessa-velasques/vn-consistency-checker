@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 44, \"evidence\": \"Dedé não arriscou a máquina.\"}, {\"character\": \"te\", \"mode\": \"physical\", \"line\": 45, \"evidence\": \"Nossa. Tem gosto de casa de alguém.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 658,
+ "input_tokens": 2422,
+ "cli_cost_usd": 0.00053827,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.79,
+ "date": "2026-12-17T02:16:46+00:00",
+ "cost_usd": 0.0005712
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Cora, que acordava às três para fazer pão\"},{\"character\":\"Burgomestre\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Coincidência nenhuma. Ele roubou o nosso fogo!\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Burgomestre\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":8,\"evidence\":\"Ele roubou o nosso fogo!\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 845,
+ "input_tokens": 3597,
+ "cli_cost_usd": 0.00066366,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.5,
+ "date": "2026-12-17T02:21:36+00:00",
+ "cost_usd": 0.0007822
+}

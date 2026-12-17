@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Lívia\",\"mode\":\"physical\",\"line\":28,\"evidence\":\"Lívia almoçou em pé a semana inteira.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"bilhete\",\"action\":\"acquire\",\"line\":28,\"evidence\":\"No livro sobre faróis, outro bilhete.\"}]}",
+ "output_tokens": 494,
+ "input_tokens": 3537,
+ "cli_cost_usd": 0.00047616,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.56,
+ "date": "2026-12-17T02:23:11+00:00",
+ "cost_usd": 0.0006007
+}

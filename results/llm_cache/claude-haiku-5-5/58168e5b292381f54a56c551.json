@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Tia Celeste\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Tia Celeste passou o café\"},{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":72,\"evidence\":\"O mar está subindo.\"},{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":73,\"evidence\":\"Então senta logo.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Tia Celeste\",\"emotion\":\"irritação\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":71,\"evidence\":\"reclamou do pó\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 700,
+ "input_tokens": 3566,
+ "cli_cost_usd": 0.00058496,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.44,
+ "date": "2026-12-17T02:23:53+00:00",
+ "cost_usd": 0.0007066
+}

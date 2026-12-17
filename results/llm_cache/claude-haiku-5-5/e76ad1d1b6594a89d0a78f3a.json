@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"Iara acendeu um fogo pequeno\"},{\"character\":\"Moira\",\"mode\":\"memory\",\"line\":31,\"evidence\":\"Ao norte ficava a torre de Moira, a feiticeira que conhecera a sua mãe\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 151,
+ "input_tokens": 3566,
+ "cli_cost_usd": 0.00031046000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.7,
+ "date": "2026-12-17T02:21:59+00:00",
+ "cost_usd": 0.00043210000000000004
+}

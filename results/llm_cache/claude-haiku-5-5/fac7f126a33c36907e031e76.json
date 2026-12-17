@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Lívia\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"Lívia puxou a ficha do atlas\"},{\"character\":\"Seu Amauri\",\"mode\":\"physical\",\"line\":34,\"evidence\":\"Seu Amauri tossiu\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 893,
+ "input_tokens": 3524,
+ "cli_cost_usd": 0.0006730600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.37,
+ "date": "2026-12-17T02:23:20+00:00",
+ "cost_usd": 0.0007989000000000001
+}

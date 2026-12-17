@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"homem de barba por fazer\",\"mode\":\"physical\",\"line\":44,\"evidence\":\"Na cabine, um homem de barba por fazer fritava ovos\"},{\"character\":\"le\",\"mode\":\"physical\",\"line\":45,\"evidence\":\"Eu não estava no carro.\"}],\"life_status\":[{\"character\":\"homem de barba por fazer\",\"status\":\"alive\",\"kind\":\"event\",\"line\":44,\"evidence\":\"Era o mesmo rosto da foto do obituário.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1335,
+ "input_tokens": 3585,
+ "cli_cost_usd": 0.00090626,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.02,
+ "date": "2026-12-17T02:22:21+00:00",
+ "cost_usd": 0.001026
+}

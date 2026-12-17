@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Tânia\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"E quem leva a mãe no médico? Eu, de novo?\"}, {\"character\": \"Rafael\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Eu mando dinheiro, Tânia.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Tânia\", \"emotion\": \"ressentimento\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 19, \"evidence\": \"Dinheiro não segura a mão de ninguém.\"}, {\"character\": \"Rafael\", \"emotion\": \"raiva\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 20, \"evidence\": \"Ele largou o guardanapo no prato e saiu batendo o portão.\"}], \"resolutions\": [{\"character\": \"Rafael\", \"line\": 21, \"evidence\": \"Levamos duas semanas para voltar a nos falar. Foi ele quem ligou primeiro, e choramos os dois feito bobos.\"}, {\"character\": \"Tânia\", \"line\": 21, \"evidence\": \"Levamos duas semanas para voltar a nos falar. Foi ele quem ligou primeiro, e choramos os dois feito bobos.\"}], \"objects\": []}",
+ "output_tokens": 433,
+ "input_tokens": 2503,
+ "cli_cost_usd": 0.0173894,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.44,
+ "date": "2026-12-17T02:13:46+00:00",
+ "cost_usd": 0.018672
+}

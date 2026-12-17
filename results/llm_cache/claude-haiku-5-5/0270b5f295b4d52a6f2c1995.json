@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Otávio\", \"mode\": \"physical\", \"line\": 48, \"evidence\": \"Otávio descobriu que tinha medo de altura na vigésima.\"}, {\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 49, \"evidence\": \"Desce daí, eu termino. Você segura a escada e me elogia.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 155,
+ "input_tokens": 2471,
+ "cli_cost_usd": 0.00029657,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 4.68,
+ "date": "2026-12-17T02:17:43+00:00",
+ "cost_usd": 0.00032460000000000003
+}

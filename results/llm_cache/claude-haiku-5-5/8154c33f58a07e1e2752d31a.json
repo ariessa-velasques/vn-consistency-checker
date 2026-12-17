@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"Trouxe sementes. Não conte a ninguém.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [\n    {\"name\": \"sementes\", \"action\": \"acquire\", \"line\": 76, \"evidence\": \"Trouxe sementes. Não conte a ninguém.\"},\n    {\"name\": \"sementes\", \"action\": \"use\", \"line\": 77, \"evidence\": \"Não contei. Reguei, inclusive.\"}\n  ]\n}",
+ "output_tokens": 1041,
+ "input_tokens": 2437,
+ "cli_cost_usd": 0.0007327700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.76,
+ "date": "2026-12-17T02:18:33+00:00",
+ "cost_usd": 0.0007642
+}

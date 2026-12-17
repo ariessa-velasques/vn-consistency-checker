@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Nádia\", \"mode\": \"physical\", \"line\": 7, \"evidence\": \"Nádia parou o carro embaixo dela\"}, {\"character\": \"Valter\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Valter, que tinha sido monitor ali, conhecia cada pedra\"}, {\"character\": \"Tomé\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Tomé só queria nadar\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 333,
+ "input_tokens": 2509,
+ "cli_cost_usd": 0.0154374,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.03,
+ "date": "2026-12-17T02:14:37+00:00",
+ "cost_usd": 0.016696
+}

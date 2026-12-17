@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 81, \"evidence\": \"Foi a senhora, mãe. Eu só copiei.\"}, {\"character\": \"Dona Lourdes\", \"mode\": \"physical\", \"line\": 79, \"evidence\": \"O bolo afundou no meio, como todos os bolos que eu faço para a família.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 159,
+ "input_tokens": 2443,
+ "cli_cost_usd": 0.00029297000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.68,
+ "date": "2026-12-17T02:17:46+00:00",
+ "cost_usd": 0.0003238
+}

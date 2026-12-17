@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Chovia de lado quando Helena bateu à porta do casarão.\"}, {\"character\": \"Osvaldo\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Quem atendeu foi Osvaldo, o mordomo que a tinha contratado por telefone.\"}], \"life_status\": [{\"character\": \"Dr. Tito\", \"status\": \"dead\", \"kind\": \"event\", \"line\": 9, \"evidence\": \"O patrão não morreu do coração.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 218,
+ "input_tokens": 2545,
+ "cli_cost_usd": 0.0006178000000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.24,
+ "date": "2026-12-17T02:16:07+00:00",
+ "cost_usd": 0.0003635
+}

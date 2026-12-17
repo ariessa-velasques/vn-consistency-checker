@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"Jogamos truco à luz de vela\"},{\"character\":\"Tomé\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"Tomé roubava mal\"},{\"character\":\"va\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"Antigamente a gente ouvia um assobio\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 983,
+ "input_tokens": 3556,
+ "cli_cost_usd": 0.00072446,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.14,
+ "date": "2026-12-17T02:23:18+00:00",
+ "cost_usd": 0.0008471
+}

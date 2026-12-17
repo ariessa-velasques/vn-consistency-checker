@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"marinheiro\", \"mode\": \"physical\", \"line\": 22, \"evidence\": \"um marinheiro jurou ter dormido em Orun e acordado em alto-mar\"}, {\"character\": \"Pipo\", \"mode\": \"physical\", \"line\": 23, \"evidence\": \"Pipo pagou a rodada e anotou tudo num guardanapo\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 623,
+ "input_tokens": 2485,
+ "cli_cost_usd": 0.00053337,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.47,
+ "date": "2026-12-17T02:17:50+00:00",
+ "cost_usd": 0.00056
+}

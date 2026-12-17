@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Leônidas\",\"mode\":\"physical\",\"line\":44,\"evidence\":\"um homem de barba por fazer fritava ovos\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":46,\"evidence\":\"inspetora\"}],\"life_status\":[{\"character\":\"Leônidas\",\"status\":\"alive\",\"kind\":\"event\",\"line\":44,\"evidence\":\"Era o mesmo rosto da foto do obituário\"}],\"locations\":[{\"character\":\"Leônidas\",\"to\":\"back\",\"place\":\"barco\",\"line\":45,\"evidence\":\"Eu não estava no carro\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 220,
+ "input_tokens": 3583,
+ "cli_cost_usd": 0.0134312,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.35,
+ "date": "2026-12-17T02:19:38+00:00",
+ "cost_usd": 0.018732
+}

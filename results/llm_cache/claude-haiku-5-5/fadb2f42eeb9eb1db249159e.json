@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E10\", \"node\": \"cofre\", \"subject\": \"chavinha de prata\", \"message\": \"A chavinha só é obtida na sala, mas no caminho start → escritorio → jantar → varanda/cozinha → cofre Helena a usa para abrir o cofre sem nunca tê-la recebido.\", \"evidence\": [\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\"]}, {\"category\": \"E6\", \"node\": \"final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre no jantar e, em todos os caminhos que chegam a final_clarice, reaparece vivo acompanhando Clarice sem explicação narrada.\", \"evidence\": [\"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"]}]}",
+ "output_tokens": 1756,
+ "input_tokens": 3693,
+ "cli_cost_usd": 0.0016164,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.58,
+ "date": "2026-12-17T02:13:05+00:00",
+ "cost_usd": 0.0012473
+}

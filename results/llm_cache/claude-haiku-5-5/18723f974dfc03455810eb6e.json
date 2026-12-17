@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":36,\"evidence\":\"Cora tropeçou num balde\"},{\"character\":\"Fuligem\",\"mode\":\"physical\",\"line\":37,\"evidence\":\"Perdão! Perdão! Achei que fosse um cavaleiro.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Fuligem\",\"emotion\":\"vergonha\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":38,\"evidence\":\"com tanta vergonha\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1023,
+ "input_tokens": 3553,
+ "cli_cost_usd": 0.00074386,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.99,
+ "date": "2026-12-17T02:22:08+00:00",
+ "cost_usd": 0.0008667999999999999
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Baltazar\", \"mode\": \"physical\", \"line\": 7, \"evidence\": \"Baltazar, o chefe do trem, furava bilhetes como quem assina sentenças.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 632,
+ "input_tokens": 2526,
+ "cli_cost_usd": 0.0005460700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.64,
+ "date": "2026-12-17T02:17:45+00:00",
+ "cost_usd": 0.0005686
+}

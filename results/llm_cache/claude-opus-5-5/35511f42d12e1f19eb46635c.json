@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":31,\"evidence\":\"Murilo pôs o dinheiro na mesa\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":34,\"evidence\":\"eu ri\"},{\"character\":\"Bel\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"Desculpa pelo ladrão\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Murilo\",\"emotion\":\"riso\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":34,\"evidence\":\"Ele riu\"}],\"resolutions\":[{\"character\":\"Bel\",\"line\":34,\"evidence\":\"Ele riu, eu ri, e acabamos dividindo um miojo na escada\"},{\"character\":\"Murilo\",\"line\":32,\"evidence\":\"Desculpa, Bel, de verdade.\"}],\"objects\":[{\"name\":\"comprovante de farmácia\",\"action\":\"use\",\"line\":31,\"evidence\":\"com um comprovante de farmácia\"}]}",
+ "output_tokens": 342,
+ "input_tokens": 3584,
+ "cli_cost_usd": 0.015879200000000003,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.1,
+ "date": "2026-12-17T02:20:29+00:00",
+ "cost_usd": 0.021176
+}

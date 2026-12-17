@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 79, \"evidence\": \"como todos os bolos que eu faço para a família\"}, {\"character\": \"Dona Lourdes\", \"mode\": \"physical\", \"line\": 80, \"evidence\": \"Está uma delícia. Quem fez?\"}, {\"character\": \"Tânia\", \"mode\": \"physical\", \"line\": 81, \"evidence\": \"Foi a senhora, mãe. Eu só copiei.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Dona Lourdes\", \"emotion\": \"apreço\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 80, \"evidence\": \"Está uma delícia.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 540,
+ "input_tokens": 2411,
+ "cli_cost_usd": 0.018793400000000002,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.2,
+ "date": "2026-12-17T02:14:41+00:00",
+ "cost_usd": 0.020444
+}

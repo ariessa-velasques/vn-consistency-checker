@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Fuligem\", \"mode\": \"physical\", \"line\": 53, \"evidence\": \"O forno acendeu com um espirro de Fuligem.\"}, {\"character\": \"Burgomestre\", \"mode\": \"physical\", \"line\": 54, \"evidence\": \"bu \\\"Isso é permitido?\\\"\"}, {\"character\": \"Cora\", \"mode\": \"physical\", \"line\": 55, \"evidence\": \"co \\\"Prove o pão e depois me diga.\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [{\"character\": \"Burgomestre\", \"line\": 56, \"evidence\": \"O burgomestre provou. Nunca mais tocou no assunto.\"}], \"objects\": []}",
+ "output_tokens": 811,
+ "input_tokens": 2463,
+ "cli_cost_usd": 0.00062297,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.5,
+ "date": "2026-12-17T02:16:57+00:00",
+ "cost_usd": 0.0006517999999999999
+}

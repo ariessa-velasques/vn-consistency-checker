@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Caio\", \"mode\": \"physical\", \"line\": 68, \"evidence\": \"Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Caio\", \"emotion\": \"euforia\", \"valence\": \"positive\", \"intensity\": \"strong\", \"line\": 69, \"evidence\": \"Essa música é a nossa cara, vem!\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 178,
+ "input_tokens": 2503,
+ "cli_cost_usd": 0.00031447,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.78,
+ "date": "2026-12-17T02:17:28+00:00",
+ "cost_usd": 0.0003393
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"me virou para o espelho\"},{\"character\":\"Bia\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"Bia prendeu tudo com dois grampos\"},{\"character\":\"Caio\",\"mode\":\"physical\",\"line\":78,\"evidence\":\"Caio gritou nossos nomes\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1190,
+ "input_tokens": 3545,
+ "cli_cost_usd": 0.00082576,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.37,
+ "date": "2026-12-17T02:23:01+00:00",
+ "cost_usd": 0.0009495
+}

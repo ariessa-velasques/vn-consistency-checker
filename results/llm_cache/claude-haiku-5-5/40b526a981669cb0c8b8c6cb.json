@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Baltazar\", \"mode\": \"physical\", \"line\": 46, \"evidence\": \"Baltazar fumava de costas para ela.\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 48, \"evidence\": \"Não sabia. Agora sei.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 136,
+ "input_tokens": 2478,
+ "cli_cost_usd": 0.00028847000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.08,
+ "date": "2026-12-17T02:18:20+00:00",
+ "cost_usd": 0.00031580000000000003
+}

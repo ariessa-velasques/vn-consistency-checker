@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Teo\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"Teo entrou às sete e dois\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 535,
+ "input_tokens": 3526,
+ "cli_cost_usd": 0.00049446,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.86,
+ "date": "2026-12-17T02:21:59+00:00",
+ "cost_usd": 0.0006201000000000001
+}

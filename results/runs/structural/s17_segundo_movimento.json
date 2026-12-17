@@ -1,0 +1,240 @@
+{
+ "script": "s17_segundo_movimento.rpy",
+ "mode": "structural",
+ "model": null,
+ "effort": null,
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E2",
+   "node": "ensaio_geral",
+   "message": "'ensaio_geral' tem um fluxo que termina sem destino e sem ser final.",
+   "subject": "ensaio_geral",
+   "path": [
+    "start",
+    "auditorio",
+    "bastidores",
+    "camarim",
+    "ensaio_geral"
+   ],
+   "evidence": [],
+   "dismissed": false,
+   "id": "e807f2821d"
+  }
+ ],
+ "stats": {
+  "requests": 0,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "latency_s": 0,
+  "models_used": [],
+  "dates": []
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Voltei ao conservatório depois de doze anos, para o concerto em memória do maestro Anselmo, que nos deixou na primavera passada.\"\n\"Os azulejos eram os mesmos. Eu é que tinha diminuído.\"\n\"Paula, a violinista que tocaria comigo, ainda não tinha chegado.\"\nmenu:\n    \"Experimentar o piano do auditório\":\n        jump auditorio\n    \"Visitar a sala das partituras\":\n        jump arquivo",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "auditorio": {
+    "text": "\"O lá do meio continuava desafinado, com a teimosia de sempre. Toquei umas escalas para o teatro vazio.\"\n\"O zelador parou a vassoura e ouviu até o fim. Foi o meu melhor público em anos.\"\njump bastidores",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "arquivo": {
+    "text": "\"Abri a gaveta do Brahms, e o cheiro de papel velho me levou de volta aos dezenove anos.\"\n\"Naquele inverno, o maestro batia o compasso na minha cadeira com uma colher de chá.\"\nan \"Você toca como quem pede licença, Vera. Entre sem bater.\"\n\"Fechei a gaveta. Doze anos depois, a dedicatória dele ainda estava na primeira folha, e levei a partitura comigo.\"\n$ achou_partitura = True\njump bastidores",
+    "speakers": [
+     "Maestro Anselmo"
+    ],
+    "flag_sets": {
+     "achou_partitura": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 21
+   },
+   "bastidores": {
+    "text": "\"Encontrei Paula sentada no chão dos bastidores, com o violino largado a um metro dela.\"\npa \"Não sinto dois dedos da mão esquerda. O médico disse que não volta. Que não volta, Vera.\"\n\"Ela chorava sem som, com a boca aberta, como se faltasse ar.\"\npa \"Acabou. Eu nunca mais quero pisar num palco.\"\njump camarim",
+    "speakers": [
+     "Paula"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 29
+   },
+   "camarim": {
+    "text": "\"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\"\npa \"Olha isto! Nasci para usar isto! Mal posso esperar para as luzes acenderem.\"\n\"No palco, os técnicos testavam as luzes. Era hora do último ensaio.\"\nmenu:\n    \"Ensaiar com ela no palco\":\n        jump ensaio_geral\n    \"Ensaiar sozinha, de portas fechadas\":\n        jump ensaio_so",
+    "speakers": [
+     "Paula"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 36
+   },
+   "ensaio_geral": {
+    "text": "\"O produtor queria saber qual peça abriria a noite.\"\nver \"Depende do que eu tiver coragem de tocar.\"\n\"Paula tamborilou no encosto da cadeira os primeiros compassos de Brahms e esperou.\"\nif achou_partitura:\n    jump noturno",
+    "speakers": [
+     "Vera"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "achou_partitura"
+    ],
+    "is_ending": false,
+    "falls_through": true,
+    "line": 46
+   },
+   "ensaio_so": {
+    "text": "\"Toquei de olhos fechados até errar, e depois toquei o erro de propósito.\"\n\"Ninguém bateu na porta. Agradeci por isso.\"\njump noturno",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 53
+   },
+   "noturno": {
+    "text": "\"Faltava meia hora. Encostei a cabeça na tampa do piano e cochilei.\"\nan \"Ainda pedindo licença?\"\n\"O maestro mexia o chá com a colher de sempre. A sala era o palco, e o palco era a cozinha da minha infância. Acordei com a campainha do segundo sinal.\"\nmenu:\n    \"Entrar sem esperar o anúncio\":\n        jump final_aplauso\n    \"Pedir um minuto de silêncio ao público\":\n        jump final_silencio",
+    "speakers": [
+     "Maestro Anselmo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 58
+   },
+   "final_aplauso": {
+    "text": "\"Sentei e toquei antes que a plateia terminasse de tossir. O lá do meio desafinou no lugar certo.\"\n\"O aplauso veio tarde, de uma vez, como chuva. Na primeira fila, alguém tinha deixado uma xícara de chá na poltrona vazia.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 68
+   },
+   "final_silencio": {
+    "text": "\"Seiscentas pessoas em silêncio fazem um som parecido com o mar.\"\nver \"Ele diria que entramos atrasados.\"\n\"Riram, choraram, e eu comecei.\"\nreturn",
+    "speakers": [
+     "Vera"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 73
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "auditorio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Experimentar o piano do auditório",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "arquivo",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Visitar a sala das partituras",
+    "line": 14
+   },
+   {
+    "from": "auditorio",
+    "to": "bastidores",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 19
+   },
+   {
+    "from": "arquivo",
+    "to": "bastidores",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 27
+   },
+   {
+    "from": "bastidores",
+    "to": "camarim",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 34
+   },
+   {
+    "from": "camarim",
+    "to": "ensaio_geral",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ensaiar com ela no palco",
+    "line": 42
+   },
+   {
+    "from": "camarim",
+    "to": "ensaio_so",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ensaiar sozinha, de portas fechadas",
+    "line": 44
+   },
+   {
+    "from": "ensaio_geral",
+    "to": "noturno",
+    "type": "conditional",
+    "condition": "achou_partitura",
+    "choice_text": null,
+    "line": 51
+   },
+   {
+    "from": "ensaio_so",
+    "to": "noturno",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 56
+   },
+   {
+    "from": "noturno",
+    "to": "final_aplauso",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Entrar sem esperar o anúncio",
+    "line": 64
+   },
+   {
+    "from": "noturno",
+    "to": "final_silencio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Pedir um minuto de silêncio ao público",
+    "line": 66
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

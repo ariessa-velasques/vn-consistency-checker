@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Treinador Nilo\",\"mode\":\"physical\",\"line\":27,\"evidence\":\"É só abrir os braços, Tati.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 91,
+ "input_tokens": 3506,
+ "cli_cost_usd": 0.0102352,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 4.96,
+ "date": "2026-12-17T02:11:51+00:00",
+ "cost_usd": 0.015844
+}

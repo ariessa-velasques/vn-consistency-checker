@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 64, \"evidence\": \"Respondi às mensagens dele com figurinhas e fotos do cachorro.\"}, {\"character\": \"Rafael\", \"mode\": \"remote\", \"line\": 64, \"evidence\": \"Respondi às mensagens dele com figurinhas e fotos do cachorro.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 1359,
+ "input_tokens": 2459,
+ "cli_cost_usd": 0.0008961700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.06,
+ "date": "2026-12-17T02:17:32+00:00",
+ "cost_usd": 0.0009253999999999999
+}

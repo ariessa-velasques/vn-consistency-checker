@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Baltazar\",\"mode\":\"physical\",\"line\":46,\"evidence\":\"Baltazar fumava de costas para ela\"},{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":48,\"evidence\":\"Não sabia. Agora sei.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Baltazar\",\"emotion\":\"ressentimento\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":47,\"evidence\":\"O coronel mandou demitir meu irmão, sabia?\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 199,
+ "input_tokens": 3522,
+ "cli_cost_usd": 0.012523199999999998,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.59,
+ "date": "2026-12-17T02:20:53+00:00",
+ "cost_usd": 0.018068
+}

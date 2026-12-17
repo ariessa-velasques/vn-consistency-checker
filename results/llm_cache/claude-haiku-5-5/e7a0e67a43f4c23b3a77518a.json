@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Bel\", \"mode\": \"physical\", \"line\": 19, \"evidence\": \"\\\"Cadê o dinheiro, Murilo?\\\"\"}, {\"character\": \"Murilo\", \"mode\": \"physical\", \"line\": 20, \"evidence\": \"\\\"Eu ia repor.\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"protagonista\", \"emotion\": \"raiva\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 21, \"evidence\": \"\\\"Gritei coisas que a vizinhança inteira anotou.\\\"\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 214,
+ "input_tokens": 2491,
+ "cli_cost_usd": 0.00033007,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.77,
+ "date": "2026-12-17T02:17:33+00:00",
+ "cost_usd": 0.00035610000000000004
+}

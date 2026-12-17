@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Cora\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Cora pendurou o sino na cintura.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"sino de cobre\", \"action\": \"acquire\", \"line\": 17, \"evidence\": \"tinha um sino de cobre.\"}]}",
+ "output_tokens": 135,
+ "input_tokens": 2445,
+ "cli_cost_usd": 0.00028136999999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.08,
+ "date": "2026-12-17T02:16:16+00:00",
+ "cost_usd": 0.000312
+}

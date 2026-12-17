@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":53,\"evidence\":\"Fui eu.\"},{\"character\":\"Caio\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Caio demorou a responder.\"},{\"character\":\"Bia\",\"mode\":\"memory\",\"line\":53,\"evidence\":\"Eu falei para ela dar o papel ao Igor.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Caio\",\"to\":\"back\",\"place\":\"patio\",\"line\":57,\"evidence\":\"Ele foi embora esmagando o roteiro na mão.\"}],\"emotions\":[{\"character\":\"Caio\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":56,\"evidence\":\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\"},{\"character\":\"Caio\",\"emotion\":\"magoado\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":55,\"evidence\":\"Eu contei para você o quanto aquilo importava. Só para você.\"}],\"resolutions\":[],\"objects\":[{\"name\":\"roteiro\",\"action\":\"lose\",\"line\":57,\"evidence\":\"Ele foi embora esmagando o roteiro na mão.\"}]}",
+ "output_tokens": 402,
+ "input_tokens": 3575,
+ "cli_cost_usd": 0.00043776000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.06,
+ "date": "2026-12-17T02:22:32+00:00",
+ "cost_usd": 0.0005585
+}

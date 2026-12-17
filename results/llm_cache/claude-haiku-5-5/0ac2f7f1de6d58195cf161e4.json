@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Irene\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Ele tinha alergia às outras.\"},\n    {\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 19, \"evidence\": \"A senhora parece cansada.\"}\n  ],\n  \"life_status\": [\n    {\"character\": \"Leônidas\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 20, \"evidence\": \"Agora descansa aqui.\"}\n  ],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1694,
+ "input_tokens": 2476,
+ "cli_cost_usd": 0.00106707,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.2,
+ "date": "2026-12-17T02:16:19+00:00",
+ "cost_usd": 0.0010945999999999998
+}

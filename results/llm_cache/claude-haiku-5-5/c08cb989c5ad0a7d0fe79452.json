@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Lívia\",\"mode\":\"remote\",\"line\":48,\"evidence\":\"lv \\\"Trabalho. E bilhete em livro dá multa, sabia?\\\"\"},{\"character\":\"Heitor\",\"mode\":\"remote\",\"line\":49,\"evidence\":\"ht \\\"Quanto?\\\"\"},{\"character\":\"Seu Amauri\",\"mode\":\"physical\",\"line\":51,\"evidence\":\"Seu Amauri preencheu a última linha das cruzadas\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"bilhete\",\"action\":\"use\",\"line\":48,\"evidence\":\"E bilhete em livro dá multa, sabia?\"}]}",
+ "output_tokens": 239,
+ "input_tokens": 3519,
+ "cli_cost_usd": 0.00034506,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.01,
+ "date": "2026-12-17T02:23:34+00:00",
+ "cost_usd": 0.0004714
+}

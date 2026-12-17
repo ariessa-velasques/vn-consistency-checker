@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 7, \"evidence\": \"Dedé amarrou o avental do avesso e encarou a máquina de espresso como quem encara um cavalo.\"}, {\"character\": \"Marli\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Ela sente medo, hein? Vai com firmeza.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 612,
+ "input_tokens": 2510,
+ "cli_cost_usd": 0.0008078,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.06,
+ "date": "2026-12-17T02:16:08+00:00",
+ "cost_usd": 0.000557
+}

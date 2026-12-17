@@ -1,0 +1,629 @@
+{
+ "script": "s04_domingo_em_casa.rpy",
+ "mode": "zero_shot",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E2",
+   "node": "silencio",
+   "message": "'silencio' tem um fluxo que termina sem destino e sem ser final.",
+   "subject": "silencio",
+   "path": [
+    "start",
+    "aeroporto",
+    "casa",
+    "consulta",
+    "silencio"
+   ],
+   "evidence": [],
+   "dismissed": false,
+   "id": "41c764126d"
+  },
+  {
+   "category": "E7",
+   "node": "aeroporto",
+   "message": "Rafael parte em 'start' e aparece em 'aeroporto' sem ter voltado.",
+   "subject": "Rafael",
+   "path": [
+    "start",
+    "aeroporto"
+   ],
+   "evidence": [
+    "Consegui o emprego em Lisboa.",
+    "São três anos. Passa voando."
+   ],
+   "dismissed": false,
+   "id": "098df4d046"
+  },
+  {
+   "category": "E7",
+   "node": "discussao",
+   "message": "Rafael parte em 'start' e aparece em 'discussao' sem ter voltado.",
+   "subject": "Rafael",
+   "path": [
+    "start",
+    "discussao"
+   ],
+   "evidence": [
+    "Consegui o emprego em Lisboa.",
+    "Eu mando dinheiro, Tânia."
+   ],
+   "dismissed": false,
+   "id": "ece2923d64"
+  },
+  {
+   "category": "E7",
+   "node": "aniversario",
+   "message": "Rafael parte em 'ligacao' e aparece em 'aniversario' sem ter voltado.",
+   "subject": "Rafael",
+   "path": [
+    "start",
+    "aeroporto",
+    "casa",
+    "consulta",
+    "ligacao",
+    "aniversario"
+   ],
+   "evidence": [
+    "Ouvi meu irmão respirar do outro lado do oceano.",
+    "Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns."
+   ],
+   "dismissed": false,
+   "id": "bfa5d8152d"
+  }
+ ],
+ "stats": {
+  "requests": 11,
+  "invalid_json": 0,
+  "facts": 32,
+  "ungrounded": 0,
+  "calls": 11,
+  "input_tokens": 27473,
+  "output_tokens": 11921,
+  "cost_usd": 0.0087078,
+  "latency_s": 114.14,
+  "models_used": [
+   "claude-haiku-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Domingo era dia de frango com quiabo na casa da mãe. Rafael esperou todo mundo se servir.\"\nra \"Consegui o emprego em Lisboa. Contrato de três anos.\"\n\"Dona Lourdes continuou mexendo o arroz, que já estava pronto fazia tempo.\"\nmenu:\n    \"Dar os parabéns ao meu irmão\":\n        ta \"Vai, Rafa. Alguém desta família tem que conhecer o mar do outro lado.\"\n        jump aeroporto\n    \"Dizer que ele está fugindo\":\n        jump discussao",
+    "speakers": [
+     "Rafael",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "discussao": {
+    "text": "ta \"E quem leva a mãe no médico? Eu, de novo?\"\nra \"Eu mando dinheiro, Tânia.\"\nta \"Dinheiro não segura a mão de ninguém.\"\n\"Ele largou o guardanapo no prato e saiu batendo o portão.\"\n\"Levamos duas semanas para voltar a nos falar. Foi ele quem ligou primeiro, e choramos os dois feito bobos.\"\njump aeroporto",
+    "speakers": [
+     "Rafael",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 16
+   },
+   "aeroporto": {
+    "text": "\"No aeroporto, a mãe enfiou um pote de doce de leite na mochila dele, apesar dos meus avisos sobre a alfândega.\"\nra \"São três anos. Passa voando.\"\n\"O avião subiu às dez e quarenta. Dona Lourdes ficou olhando o painel até o voo sumir da lista.\"\nmenu:\n    \"Passar a tarde com a mãe\":\n        jump casa\n    \"Voltar para a padaria\":\n        jump padaria",
+    "speakers": [
+     "Rafael"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 24
+   },
+   "casa": {
+    "text": "\"Fizemos café para três, por costume, e jogamos uma xícara fora.\"\n\"No dia seguinte o telefone tocou cedo. A ligação chiava.\"\nra \"Cheguei. Faz um frio danado e o padeiro me chamou de rapaz.\"\nlo \"Está comendo direito?\"\njump consulta",
+    "speakers": [
+     "Dona Lourdes",
+     "Rafael"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 34
+   },
+   "padaria": {
+    "text": "\"Sovei massa até os braços reclamarem. Padaria é bom para isso: ninguém estranha se você bate em alguma coisa.\"\n\"Quando cheguei em casa, a mãe tinha posto três pratos na mesa. Guardei um sem comentar.\"\njump consulta",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 41
+   },
+   "consulta": {
+    "text": "\"Em março ela esqueceu o caminho da feira. Em abril, o nome da vizinha.\"\n\"O médico falou devagar, empurrando a caixa de lenços para o meu lado.\"\nlo \"Não precisa dessa cara, filha. Eu ainda sei quem você é.\"\nmenu:\n    \"Contar ao Rafael\":\n        jump ligacao\n    \"Não preocupar ninguém por enquanto\":\n        jump silencio",
+    "speakers": [
+     "Dona Lourdes"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 46
+   },
+   "ligacao": {
+    "text": "\"Ele atendeu no terceiro toque, com barulho de bonde atrás.\"\nra \"Há quanto tempo você sabe?\"\nta \"Desde quinta.\"\n\"Ouvi meu irmão respirar do outro lado do oceano. Depois ele pediu para falar com a mãe, e eu passei o telefone.\"\njump aniversario",
+    "speakers": [
+     "Rafael",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 56
+   },
+   "silencio": {
+    "text": "\"Respondi às mensagens dele com figurinhas e fotos do cachorro.\"\n\"Toda noite eu ensaiava a conversa. Toda noite a mãe perguntava se o Rafa já tinha jantado.\"\nta \"Já, mãe. Já jantou.\"",
+    "speakers": [
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": true,
+    "line": 63
+   },
+   "aniversario": {
+    "text": "\"Dois meses depois, setenta anos. A sala ficou pequena para tanto primo.\"\n\"Dona Lourdes usou o vestido azul e perguntou duas vezes de quem era a festa.\"\n\"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"\nmenu:\n    \"Servir o bolo\":\n        jump final_mesa\n    \"Buscar o álbum de fotografias\":\n        jump final_album",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 68
+   },
+   "final_mesa": {
+    "text": "\"O bolo afundou no meio, como todos os bolos que eu faço para a família.\"\nlo \"Está uma delícia. Quem fez?\"\nta \"Foi a senhora, mãe. Eu só copiei.\"\nreturn",
+    "speakers": [
+     "Dona Lourdes",
+     "Tânia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 78
+   },
+   "final_album": {
+    "text": "\"Ela parou numa foto de 1982, os dois filhos sem dentes, e passou a mão por cima.\"\nlo \"Esses eu conheço.\"\n\"Fiquei do lado dela até a última página.\"\nreturn",
+    "speakers": [
+     "Dona Lourdes"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 84
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "aeroporto",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Dar os parabéns ao meu irmão",
+    "line": 12
+   },
+   {
+    "from": "start",
+    "to": "discussao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Dizer que ele está fugindo",
+    "line": 14
+   },
+   {
+    "from": "discussao",
+    "to": "aeroporto",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 22
+   },
+   {
+    "from": "aeroporto",
+    "to": "casa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Passar a tarde com a mãe",
+    "line": 30
+   },
+   {
+    "from": "aeroporto",
+    "to": "padaria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Voltar para a padaria",
+    "line": 32
+   },
+   {
+    "from": "casa",
+    "to": "consulta",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 39
+   },
+   {
+    "from": "padaria",
+    "to": "consulta",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 44
+   },
+   {
+    "from": "consulta",
+    "to": "ligacao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Contar ao Rafael",
+    "line": 52
+   },
+   {
+    "from": "consulta",
+    "to": "silencio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Não preocupar ninguém por enquanto",
+    "line": 54
+   },
+   {
+    "from": "ligacao",
+    "to": "aniversario",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 61
+   },
+   {
+    "from": "aniversario",
+    "to": "final_mesa",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Servir o bolo",
+    "line": 74
+   },
+   {
+    "from": "aniversario",
+    "to": "final_album",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Buscar o álbum de fotografias",
+    "line": 76
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 6,
+     "evidence": "Rafael esperou todo mundo se servir.",
+     "character": "Rafael",
+     "mode": "physical"
+    },
+    {
+     "line": 8,
+     "evidence": "Dona Lourdes continuou mexendo o arroz, que já estava pronto fazia tempo.",
+     "character": "Dona Lourdes",
+     "mode": "physical"
+    },
+    {
+     "line": 11,
+     "evidence": "Vai, Rafa. Alguém desta família tem que conhecer o mar do outro lado.",
+     "character": "Tânia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 7,
+     "evidence": "Consegui o emprego em Lisboa.",
+     "character": "Rafael",
+     "to": "away",
+     "place": "Lisboa"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "discussao": {
+   "characters_present": [
+    {
+     "line": 17,
+     "evidence": "E quem leva a mãe no médico? Eu, de novo?",
+     "character": "Tânia",
+     "mode": "physical"
+    },
+    {
+     "line": 18,
+     "evidence": "Eu mando dinheiro, Tânia.",
+     "character": "Rafael",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 19,
+     "evidence": "Dinheiro não segura a mão de ninguém.",
+     "character": "Tânia",
+     "emotion": "irritação com Rafael por não levar a mãe ao médico",
+     "valence": "negative",
+     "intensity": "mild"
+    },
+    {
+     "line": 20,
+     "evidence": "Ele largou o guardanapo no prato e saiu batendo o portão.",
+     "character": "Rafael",
+     "emotion": "saída abrupta após discussão",
+     "valence": "negative",
+     "intensity": "strong"
+    },
+    {
+     "line": 21,
+     "evidence": "choramos os dois feito bobos.",
+     "character": "Rafael",
+     "emotion": "emoção ao reatar o contato",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [
+    {
+     "line": 21,
+     "evidence": "Foi ele quem ligou primeiro, e choramos os dois feito bobos.",
+     "character": "Rafael"
+    }
+   ],
+   "objects": []
+  },
+  "aeroporto": {
+   "characters_present": [
+    {
+     "line": 25,
+     "evidence": "apesar dos meus avisos sobre a alfândega.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 25,
+     "evidence": "a mãe enfiou um pote de doce de leite na mochila dele",
+     "character": "Dona Lourdes",
+     "mode": "physical"
+    },
+    {
+     "line": 26,
+     "evidence": "São três anos. Passa voando.",
+     "character": "Rafael",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 27,
+     "evidence": "O avião subiu às dez e quarenta.",
+     "character": "Rafael",
+     "to": "away",
+     "place": ""
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "casa": {
+   "characters_present": [
+    {
+     "line": 35,
+     "evidence": "Fizemos café para três, por costume, e jogamos uma xícara fora.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 37,
+     "evidence": "Cheguei. Faz um frio danado e o padeiro me chamou de rapaz.",
+     "character": "Rafael",
+     "mode": "remote"
+    },
+    {
+     "line": 38,
+     "evidence": "Está comendo direito?",
+     "character": "Dona Lourdes",
+     "mode": "remote"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 37,
+     "evidence": "Cheguei.",
+     "character": "Rafael",
+     "to": "back",
+     "place": ""
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "padaria": {
+   "characters_present": [
+    {
+     "line": 42,
+     "evidence": "Sovei massa até os braços reclamarem.",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 43,
+     "evidence": "Quando cheguei em casa",
+     "character": "protagonista",
+     "to": "back",
+     "place": "casa"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "consulta": {
+   "characters_present": [
+    {
+     "line": 49,
+     "evidence": "Não precisa dessa cara, filha. Eu ainda sei quem você é.",
+     "character": "Dona Lourdes",
+     "mode": "physical"
+    },
+    {
+     "line": 48,
+     "evidence": "O médico falou devagar, empurrando a caixa de lenços para o meu lado.",
+     "character": "médico",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "ligacao": {
+   "characters_present": [
+    {
+     "line": 58,
+     "evidence": "ra \"Há quanto tempo você sabe?\"",
+     "character": "Rafael",
+     "mode": "remote"
+    },
+    {
+     "line": 59,
+     "evidence": "ta \"Desde quinta.\"",
+     "character": "Tânia",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 60,
+     "evidence": "Ouvi meu irmão respirar do outro lado do oceano.",
+     "character": "Rafael",
+     "to": "away",
+     "place": "do outro lado do oceano"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "silencio": {
+   "characters_present": [
+    {
+     "line": 64,
+     "evidence": "Respondi às mensagens dele com figurinhas e fotos do cachorro.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 64,
+     "evidence": "Respondi às mensagens dele com figurinhas e fotos do cachorro.",
+     "character": "Rafael",
+     "mode": "remote"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "aniversario": {
+   "characters_present": [
+    {
+     "line": 70,
+     "evidence": "Dona Lourdes usou o vestido azul e perguntou duas vezes de quem era a festa.",
+     "character": "Dona Lourdes",
+     "mode": "physical"
+    },
+    {
+     "line": 71,
+     "evidence": "Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.",
+     "character": "Rafael",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_mesa": {
+   "characters_present": [
+    {
+     "line": 81,
+     "evidence": "Foi a senhora, mãe. Eu só copiei.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 79,
+     "evidence": "O bolo afundou no meio, como todos os bolos que eu faço para a família.",
+     "character": "Dona Lourdes",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_album": {
+   "characters_present": [
+    {
+     "line": 87,
+     "evidence": "Fiquei do lado dela até a última página.",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

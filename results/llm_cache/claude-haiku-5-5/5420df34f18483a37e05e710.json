@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"Teo\", \"mode\": \"physical\", \"line\": 59, \"evidence\": \"Teo voltou com a gravata no bolso e um sorriso que não cabia na rua.\"}, {\"character\": \"Marli\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Ele sai às quatro.\"}],\n  \"life_status\": [],\n  \"locations\": [{\"character\": \"Teo\", \"to\": \"back\", \"place\": \"\", \"line\": 59, \"evidence\": \"Teo voltou com a gravata no bolso e um sorriso que não cabia na rua.\"}],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 803,
+ "input_tokens": 2437,
+ "cli_cost_usd": 0.00061377,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.05,
+ "date": "2026-12-17T02:17:06+00:00",
+ "cost_usd": 0.0006452000000000001
+}

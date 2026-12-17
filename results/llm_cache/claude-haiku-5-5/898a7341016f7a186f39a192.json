@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Otávio\", \"mode\": \"physical\", \"line\": 24, \"evidence\": \"Ele passou a noite sentado do lado de fora do quarto dela.\"}, {\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 26, \"evidence\": \"A porta demorou, mas abriu.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [{\"character\": \"Mirela\", \"line\": 26, \"evidence\": \"Conversaram até clarear, e ele rasgou a autorização na frente dela.\"}], \"objects\": [{\"name\": \"autorização\", \"action\": \"lose\", \"line\": 26, \"evidence\": \"ele rasgou a autorização na frente dela.\"}]}",
+ "output_tokens": 241,
+ "input_tokens": 2526,
+ "cli_cost_usd": 0.00035057,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.27,
+ "date": "2026-12-17T02:17:24+00:00",
+ "cost_usd": 0.0003731
+}

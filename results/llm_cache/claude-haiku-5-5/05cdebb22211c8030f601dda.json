@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 42, \"evidence\": \"Sovei massa até os braços reclamarem.\"}],\n  \"life_status\": [],\n  \"locations\": [{\"character\": \"protagonista\", \"to\": \"back\", \"place\": \"casa\", \"line\": 43, \"evidence\": \"Quando cheguei em casa\"}],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 862,
+ "input_tokens": 2461,
+ "cli_cost_usd": 0.00064807,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.93,
+ "date": "2026-12-17T02:16:54+00:00",
+ "cost_usd": 0.0006771
+}

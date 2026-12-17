@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Eu estava no controle da comporta leste\"},{\"character\":\"Ravi\",\"mode\":\"remote\",\"line\":9,\"evidence\":\"Aqui é o Ravi.\"},{\"character\":\"Naomi\",\"mode\":\"physical\",\"line\":10,\"evidence\":\"Se você abrir agora, entra areia no filtro de todo mundo.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 826,
+ "input_tokens": 3618,
+ "cli_cost_usd": 0.00065836,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.72,
+ "date": "2026-12-17T02:22:46+00:00",
+ "cost_usd": 0.0007748
+}

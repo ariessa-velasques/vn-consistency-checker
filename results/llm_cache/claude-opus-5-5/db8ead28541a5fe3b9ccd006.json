@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Cora\", \"mode\": \"physical\", \"line\": 60, \"evidence\": \"toda terça Cora subia o morro com um avental extra\"}, {\"character\": \"Fuligem\", \"mode\": \"physical\", \"line\": 61, \"evidence\": \"Fuligem chorou de alegria e apagou o fogo sem querer\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Fuligem\", \"emotion\": \"alegria\", \"valence\": \"positive\", \"intensity\": \"strong\", \"line\": 61, \"evidence\": \"Fuligem chorou de alegria\"}], \"resolutions\": [{\"character\": \"Fuligem\", \"line\": 61, \"evidence\": \"Na quinta terça, os biscoitos saíram dourados.\"}], \"objects\": []}",
+ "output_tokens": 261,
+ "input_tokens": 2455,
+ "cli_cost_usd": 0.0135654,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.31,
+ "date": "2026-12-17T02:14:25+00:00",
+ "cost_usd": 0.01504
+}

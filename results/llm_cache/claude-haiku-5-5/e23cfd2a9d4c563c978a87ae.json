@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"Paula\", \"mode\": \"physical\", \"line\": 37, \"evidence\": \"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [{\"character\": \"Paula\", \"emotion\": \"euforia\", \"valence\": \"positive\", \"intensity\": \"strong\", \"line\": 38, \"evidence\": \"Nasci para usar isto!\"}],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 942,
+ "input_tokens": 2545,
+ "cli_cost_usd": 0.00070487,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.9,
+ "date": "2026-12-17T02:18:12+00:00",
+ "cost_usd": 0.0007255
+}

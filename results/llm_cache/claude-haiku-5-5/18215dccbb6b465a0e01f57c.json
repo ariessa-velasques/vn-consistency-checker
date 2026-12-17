@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Marli\", \"mode\": \"physical\", \"line\": 19, \"evidence\": \"de \\\"Marli! Olha! É uma folha!\\\"\"}, {\"character\": \"Dedé\", \"mode\": \"physical\", \"line\": 19, \"evidence\": \"de \\\"Marli! Olha! É uma folha!\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 145,
+ "input_tokens": 2462,
+ "cli_cost_usd": 0.00028977,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.22,
+ "date": "2026-12-17T02:16:13+00:00",
+ "cost_usd": 0.00031870000000000005
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Henrique\", \"mode\": \"physical\", \"line\": 62, \"evidence\": \"Henrique segurou a armação enquanto eu acendia o pavio\"},\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 62, \"evidence\": \"enquanto eu acendia o pavio\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 830,
+ "input_tokens": 2492,
+ "cli_cost_usd": 0.00063827,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.61,
+ "date": "2026-12-17T02:17:12+00:00",
+ "cost_usd": 0.0006642000000000001
+}

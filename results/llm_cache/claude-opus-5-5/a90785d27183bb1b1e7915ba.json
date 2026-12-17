@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Clarice\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Detetive? O Osvaldo e as suas ideias.\"}, {\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 21, \"evidence\": \"Helena guardou a chave no bolso do casaco.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Clarice\", \"emotion\": \"incômodo\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 18, \"evidence\": \"O Osvaldo e as suas ideias.\"}], \"resolutions\": [], \"objects\": [{\"name\": \"chavinha de prata\", \"action\": \"acquire\", \"line\": 21, \"evidence\": \"Helena guardou a chave no bolso do casaco.\"}]}",
+ "output_tokens": 524,
+ "input_tokens": 2489,
+ "cli_cost_usd": 0.0190974,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.18,
+ "date": "2026-12-17T02:13:46+00:00",
+ "cost_usd": 0.020436
+}

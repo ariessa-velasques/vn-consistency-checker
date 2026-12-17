@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Vigia\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"Vaga doze? Não sei de nada.\"},{\"character\":\"Norma\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"Norma alisou no balcão o papel carimbado\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"recibo\",\"action\":\"use\",\"line\":33,\"evidence\":\"Norma alisou no balcão o papel carimbado\"}]}",
+ "output_tokens": 1183,
+ "input_tokens": 3653,
+ "cli_cost_usd": 0.00084386,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.5,
+ "date": "2026-12-17T02:22:10+00:00",
+ "cost_usd": 0.0009568
+}

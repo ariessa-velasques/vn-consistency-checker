@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Pipo\",\"mode\":\"physical\",\"line\":35,\"evidence\":\"Norte tem pedra. Sul não tem nada.\"},{\"character\":\"Capitã Inês\",\"mode\":\"physical\",\"line\":36,\"evidence\":\"É do nada que eu desconfio.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"mapa da ilha de Orun\",\"action\":\"use\",\"line\":34,\"evidence\":\"o mapa ficou úmido e a ilha mudou de lugar no papel\"}]}",
+ "output_tokens": 194,
+ "input_tokens": 3588,
+ "cli_cost_usd": 0.0129512,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.08,
+ "date": "2026-12-17T02:20:38+00:00",
+ "cost_usd": 0.018232
+}

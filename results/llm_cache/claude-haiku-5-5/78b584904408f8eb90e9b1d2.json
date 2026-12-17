@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Sofia\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"É egoísta o que eu vou dizer. Fica.\"},{\"character\":\"Henrique\",\"mode\":\"physical\",\"line\":19,\"evidence\":\"Então eu fico.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 598,
+ "input_tokens": 3523,
+ "cli_cost_usd": 0.00052536,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.82,
+ "date": "2026-12-17T02:21:44+00:00",
+ "cost_usd": 0.0006513
+}

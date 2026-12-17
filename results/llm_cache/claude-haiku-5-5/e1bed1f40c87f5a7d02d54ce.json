@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Sol\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"Sol prendia as ampolas nas gavetas\"},{\"character\":\"so\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"Quatrocentos dormindo e nenhum seguro de vida.\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"Prometi dar o recado e desci.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1399,
+ "input_tokens": 3536,
+ "cli_cost_usd": 0.0009284600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.79,
+ "date": "2026-12-17T02:21:57+00:00",
+ "cost_usd": 0.0010531
+}

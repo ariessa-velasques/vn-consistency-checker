@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Miriam\", \"mode\": \"physical\", \"line\": 74, \"evidence\": \"Na capital, Miriam esperou que todos descessem.\"},\n    {\"character\": \"Agnes\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"Agnes chamou o guarda, mas antes lhe comprou um café com leite.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1215,
+ "input_tokens": 2485,
+ "cli_cost_usd": 0.0008293700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.9,
+ "date": "2026-12-17T02:18:51+00:00",
+ "cost_usd": 0.000856
+}

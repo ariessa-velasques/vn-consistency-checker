@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dona Cida\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"Dona Cida pendurava meia\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":27,\"evidence\":\"Murilo apareceu com os pregadores na boca\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 727,
+ "input_tokens": 3545,
+ "cli_cost_usd": 0.00059426,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.83,
+ "date": "2026-12-17T02:23:10+00:00",
+ "cost_usd": 0.000718
+}

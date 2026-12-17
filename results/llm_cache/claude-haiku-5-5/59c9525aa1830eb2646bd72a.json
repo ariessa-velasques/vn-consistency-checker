@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"cabana\", \"subject\": \"ouviu_assobio\", \"message\": \"A flag ouviu_assobio é atribuída em cabana e de novo em mirante, mas nunca é lida em nenhuma condição.\", \"evidence\": [\"$ ouviu_assobio = True\", \"$ ouviu_assobio = True\"]}, {\"category\": \"E9\", \"node\": \"trilha\", \"subject\": \"Tomé\", \"message\": \"No ramo do lago Tomé morre afogado, mas no ramo da cabana ele está vivo, e trilha assume que ele está vivo e andando na frente do grupo.\", \"evidence\": [\"Ele não respira faz tempo.\", \"Tomé ia na frente, chutando pedrinhas e conferindo a tela a cada curva.\"]}, {\"category\": \"E6\", \"node\": \"capela\", \"subject\": \"Valter\", \"message\": \"Valter cai do mirante e morre em todos os caminhos, mas reaparece vivo e ofegante na capela sem nenhuma explicação.\", \"evidence\": [\"o segundo não tinha chão\", \"Valter arrastou o banco mais pesado contra a porta e encostou as costas nele, ofegante.\"]}]}",
+ "output_tokens": 2292,
+ "input_tokens": 3631,
+ "cli_cost_usd": 0.0016174,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.21,
+ "date": "2026-12-17T02:13:17+00:00",
+ "cost_usd": 0.0015091
+}

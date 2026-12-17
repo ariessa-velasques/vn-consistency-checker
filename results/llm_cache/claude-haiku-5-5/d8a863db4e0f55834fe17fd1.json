@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Comandante Adra\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"Decore, não anote.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 788,
+ "input_tokens": 3535,
+ "cli_cost_usd": 0.00062276,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.15,
+ "date": "2026-12-17T02:21:44+00:00",
+ "cost_usd": 0.0007475
+}

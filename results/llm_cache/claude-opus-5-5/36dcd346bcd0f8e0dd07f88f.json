@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"Encontrei Juno diante da antecâmara\"},{\"character\":\"Juno\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"fechando a gola do traje\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 128,
+ "input_tokens": 3539,
+ "cli_cost_usd": 0.0112392,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.74,
+ "date": "2026-12-17T02:19:26+00:00",
+ "cost_usd": 0.016716
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Governadora Peçanha\", \"mode\": \"physical\", \"line\": 51, \"evidence\": \"A governadora pediu silêncio.\"}], \"life_status\": [{\"character\": \"Ravi\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 52, \"evidence\": \"Antes da pauta, um minuto pelo nosso colega Ravi, que o deserto levou.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 164,
+ "input_tokens": 2490,
+ "cli_cost_usd": 0.00030487000000000005,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.96,
+ "date": "2026-12-17T02:18:08+00:00",
+ "cost_usd": 0.000331
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"homem\", \"mode\": \"physical\", \"line\": 44, \"evidence\": \"Na cabine, um homem de barba por fazer fritava ovos.\"},\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 45, \"evidence\": \"Eu não estava no carro.\"}\n  ],\n  \"life_status\": [\n    {\"character\": \"homem\", \"status\": \"alive\", \"kind\": \"event\", \"line\": 44, \"evidence\": \"Era o mesmo rosto da foto do obituário.\"}\n  ],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1606,
+ "input_tokens": 2528,
+ "cli_cost_usd": 0.00103347,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 14.09,
+ "date": "2026-12-17T02:16:53+00:00",
+ "cost_usd": 0.0010558
+}

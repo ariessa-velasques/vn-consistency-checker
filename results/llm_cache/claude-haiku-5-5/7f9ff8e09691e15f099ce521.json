@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Tânia\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"E quem leva a mãe no médico? Eu, de novo?\"},{\"character\":\"Rafael\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"Eu mando dinheiro, Tânia.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Tânia\",\"emotion\":\"irritação\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":17,\"evidence\":\"Eu, de novo?\"},{\"character\":\"Rafael\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":20,\"evidence\":\"saiu batendo o portão\"}],\"resolutions\":[{\"character\":\"Rafael\",\"line\":21,\"evidence\":\"Foi ele quem ligou primeiro\"},{\"character\":\"Tânia\",\"line\":21,\"evidence\":\"choramos os dois feito bobos\"}],\"objects\":[]}",
+ "output_tokens": 1369,
+ "input_tokens": 3596,
+ "cli_cost_usd": 0.00092546,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.62,
+ "date": "2026-12-17T02:21:44+00:00",
+ "cost_usd": 0.0010440999999999998
+}

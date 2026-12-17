@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":59,\"evidence\":\"Encostei a cabeça na tampa do piano e cochilei.\"},{\"character\":\"Maestro Anselmo\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Ainda pedindo licença?\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 851,
+ "input_tokens": 3609,
+ "cli_cost_usd": 0.00066906,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.49,
+ "date": "2026-12-17T02:23:59+00:00",
+ "cost_usd": 0.0007864000000000001
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":54,\"evidence\":\"Contei os degraus\"},{\"character\":\"a coisa\",\"mode\":\"physical\",\"line\":56,\"evidence\":\"Encostou a testa do outro lado da medalha\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"medalha de São Bento\",\"action\":\"use\",\"line\":55,\"evidence\":\"Ergui a prata benta na altura do rosto\"}]}",
+ "output_tokens": 1049,
+ "input_tokens": 3599,
+ "cli_cost_usd": 0.00076606,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.9,
+ "date": "2026-12-17T02:22:34+00:00",
+ "cost_usd": 0.0008844000000000001
+}

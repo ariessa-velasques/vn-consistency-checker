@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 50, \"evidence\": \"Helena embrulhou o frasco num guardanapo e o guardou na bolsa.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"frasco\", \"action\": \"acquire\", \"line\": 50, \"evidence\": \"Helena embrulhou o frasco num guardanapo e o guardou na bolsa.\"}, {\"name\": \"frasco\", \"action\": \"acquire\", \"line\": 48, \"evidence\": \"No lixo, embaixo das cascas de batata, um vidrinho sem rótulo. O cheiro de amêndoas não deixava dúvida.\"}]}",
+ "output_tokens": 245,
+ "input_tokens": 2471,
+ "cli_cost_usd": 0.00034156999999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.65,
+ "date": "2026-12-17T02:16:47+00:00",
+ "cost_usd": 0.00036960000000000004
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Comemos no sofá\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":72,\"evidence\":\"Vai ser a gente indo embora, um dia.\"},{\"character\":\"Bel\",\"mode\":\"physical\",\"line\":73,\"evidence\":\"Vai. Passa a canela.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 742,
+ "input_tokens": 3524,
+ "cli_cost_usd": 0.00059756,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.76,
+ "date": "2026-12-17T02:24:17+00:00",
+ "cost_usd": 0.0007234000000000001
+}

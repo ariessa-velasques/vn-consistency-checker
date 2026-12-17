@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"Seguimos o sinal do traje\"},{\"character\":\"Naomi\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"Naomi se ajoelhou\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"localizador\",\"action\":\"use\",\"line\":26,\"evidence\":\"desligou o localizador\"}]}",
+ "output_tokens": 160,
+ "input_tokens": 3539,
+ "cli_cost_usd": 0.00030956,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 4.97,
+ "date": "2026-12-17T02:22:59+00:00",
+ "cost_usd": 0.00043390000000000003
+}

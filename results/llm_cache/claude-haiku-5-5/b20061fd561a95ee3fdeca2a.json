@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Osvaldo\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"tombou por cima da toalha\"},{\"character\":\"Dr. Tito\",\"mode\":\"physical\",\"line\":34,\"evidence\":\"Não há pulso. Está morto.\"}],\"life_status\":[{\"character\":\"Osvaldo\",\"status\":\"dead\",\"kind\":\"event\",\"line\":34,\"evidence\":\"Não há pulso. Está morto.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1328,
+ "input_tokens": 3632,
+ "cli_cost_usd": 0.00091216,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.57,
+ "date": "2026-12-17T02:22:03+00:00",
+ "cost_usd": 0.0010272
+}

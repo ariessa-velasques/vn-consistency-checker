@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Irene\", \"mode\": \"physical\", \"line\": 79, \"evidence\": \"Irene esperava na plataforma com duas passagens e um vestido amarelo.\"}, {\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 80, \"evidence\": \"Bonito. A senhora não usa luto?\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"duas passagens\", \"action\": \"acquire\", \"line\": 79, \"evidence\": \"Irene esperava na plataforma com duas passagens\"}]}",
+ "output_tokens": 200,
+ "input_tokens": 2447,
+ "cli_cost_usd": 0.0122814,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.39,
+ "date": "2026-12-17T02:14:36+00:00",
+ "cost_usd": 0.013788
+}

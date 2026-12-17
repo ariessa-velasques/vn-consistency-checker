@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Tânia\", \"mode\": \"physical\", \"line\": 17, \"evidence\": \"E quem leva a mãe no médico? Eu, de novo?\"}, {\"character\": \"Rafael\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Eu mando dinheiro, Tânia.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Tânia\", \"emotion\": \"irritação com Rafael por não levar a mãe ao médico\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 19, \"evidence\": \"Dinheiro não segura a mão de ninguém.\"}, {\"character\": \"Rafael\", \"emotion\": \"saída abrupta após discussão\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 20, \"evidence\": \"Ele largou o guardanapo no prato e saiu batendo o portão.\"}, {\"character\": \"Rafael\", \"emotion\": \"emoção ao reatar o contato\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 21, \"evidence\": \"choramos os dois feito bobos.\"}], \"resolutions\": [{\"character\": \"Rafael\", \"line\": 21, \"evidence\": \"Foi ele quem ligou primeiro, e choramos os dois feito bobos.\"}], \"objects\": []}",
+ "output_tokens": 436,
+ "input_tokens": 2527,
+ "cli_cost_usd": 0.00044827,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.71,
+ "date": "2026-12-17T02:16:19+00:00",
+ "cost_usd": 0.00047070000000000006
+}

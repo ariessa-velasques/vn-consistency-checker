@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Pedrito\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Pedrito, o palhaço, pintava o rosto em frente ao espelho rachado\"},{\"character\":\"Zilá\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"Hoje faço o salto triplo. Sem rede.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 153,
+ "input_tokens": 3444,
+ "cli_cost_usd": 0.030604000000000003,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.93,
+ "date": "2026-12-17T02:09:39+00:00",
+ "cost_usd": 0.016836
+}

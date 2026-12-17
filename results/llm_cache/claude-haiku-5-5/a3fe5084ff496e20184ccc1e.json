@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Vó Zulmira\",\"mode\":\"memory\",\"line\":28,\"evidence\":\"Os pés não encostavam no assoalho\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"apertou meu braço até doer\"},{\"character\":\"Duda\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"Duda apertou meu braço até doer.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1384,
+ "input_tokens": 3581,
+ "cli_cost_usd": 0.00092996,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.7,
+ "date": "2026-12-17T02:22:06+00:00",
+ "cost_usd": 0.0010501
+}

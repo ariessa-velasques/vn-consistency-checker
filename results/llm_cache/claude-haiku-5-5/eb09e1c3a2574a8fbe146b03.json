@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Pipo\",\"mode\":\"physical\",\"line\":66,\"evidence\":\"Enquanto Pipo amarrava o bote\"},{\"character\":\"Salomão\",\"mode\":\"physical\",\"line\":66,\"evidence\":\"Salomão já tinha aberto o pergaminho\"},{\"character\":\"Capitã Inês\",\"mode\":\"physical\",\"line\":67,\"evidence\":\"Depressa. Ela não vai ficar aqui para sempre.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"mapa da ilha de Orun\",\"action\":\"acquire\",\"line\":66,\"evidence\":\"Salomão já tinha aberto o pergaminho\"},{\"name\":\"mapa da ilha de Orun\",\"action\":\"use\",\"line\":66,\"evidence\":\"riscava o contorno da praia\"}]}",
+ "output_tokens": 1314,
+ "input_tokens": 3639,
+ "cli_cost_usd": 0.00090656,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.52,
+ "date": "2026-12-17T02:24:04+00:00",
+ "cost_usd": 0.0010209000000000001
+}

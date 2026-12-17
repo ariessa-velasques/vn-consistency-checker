@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Eu estava no controle da comporta leste quando o rádio chiou.\"},\n    {\"character\": \"Ravi\", \"mode\": \"remote\", \"line\": 9, \"evidence\": \"Aqui é o Ravi. Estou a cem metros. Não enxergo a minha própria mão.\"},\n    {\"character\": \"Naomi\", \"mode\": \"physical\", \"line\": 10, \"evidence\": \"Se você abrir agora, entra areia no filtro de todo mundo. Pense bem.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1404,
+ "input_tokens": 2551,
+ "cli_cost_usd": 0.0009370700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.8,
+ "date": "2026-12-17T02:17:27+00:00",
+ "cost_usd": 0.0009571
+}

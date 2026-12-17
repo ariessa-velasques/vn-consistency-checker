@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":31,\"evidence\":\"Passamos o recreio escondidas entre as estantes\"},{\"character\":\"Bia\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"O novato se inscreveu no teatro.\"},{\"character\":\"Nina\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"Vou, mas só se for para cuidar do cenário.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 930,
+ "input_tokens": 3531,
+ "cli_cost_usd": 0.0006929600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.74,
+ "date": "2026-12-17T02:22:03+00:00",
+ "cost_usd": 0.0008181
+}

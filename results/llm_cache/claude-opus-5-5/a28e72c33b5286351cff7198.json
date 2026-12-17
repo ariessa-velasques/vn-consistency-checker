@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Damião\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"O veio desce mais.\"}],\"life_status\":[],\"locations\":[{\"character\":\"Firmino\",\"to\":\"away\",\"place\":\"Belém\",\"line\":7,\"evidence\":\"Firmino, o irmão de Elza, tinha ido tentar a vida em Belém\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 144,
+ "input_tokens": 3582,
+ "cli_cost_usd": 0.031528,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.16,
+ "date": "2026-12-17T02:11:38+00:00",
+ "cost_usd": 0.017208
+}

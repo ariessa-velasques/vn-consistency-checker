@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Pipo\",\"mode\":\"physical\",\"line\":80,\"evidence\":\"Pipo demorou um mês para perceber\"},{\"character\":\"Capitã Inês\",\"mode\":\"physical\",\"line\":81,\"evidence\":\"Então estamos ricos, menino.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 132,
+ "input_tokens": 3541,
+ "cli_cost_usd": 0.0113352,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.18,
+ "date": "2026-12-17T02:21:17+00:00",
+ "cost_usd": 0.016804
+}

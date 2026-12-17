@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"VEGA\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Temperatura do reator acima do limite\"},{\"character\":\"Juno\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Juno, o engenheiro, já corria para a popa\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":9,\"evidence\":\"Eu, a piloto reserva, parei na bifurcação\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 821,
+ "input_tokens": 3603,
+ "cli_cost_usd": 0.00065286,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.18,
+ "date": "2026-12-17T02:21:36+00:00",
+ "cost_usd": 0.0007708
+}

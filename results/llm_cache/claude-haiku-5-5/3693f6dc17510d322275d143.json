@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Helena\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Helena bateu à porta do casarão\"},{\"character\":\"Osvaldo\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Quem atendeu foi Osvaldo\"},{\"character\":\"Dr. Tito\",\"mode\":\"memory\",\"line\":8,\"evidence\":\"o patrão não morreu do coração\"}],\"life_status\":[{\"character\":\"Dr. Tito\",\"status\":\"dead\",\"kind\":\"event\",\"line\":9,\"evidence\":\"O patrão não morreu do coração.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 224,
+ "input_tokens": 3618,
+ "cli_cost_usd": 0.0008354,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.81,
+ "date": "2026-12-17T02:21:34+00:00",
+ "cost_usd": 0.0004738
+}

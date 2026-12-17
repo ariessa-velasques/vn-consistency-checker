@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Lívia\", \"mode\": \"physical\", \"line\": 39, \"evidence\": \"Pelo vinco, não pela força.\"}, {\"character\": \"Heitor\", \"mode\": \"physical\", \"line\": 40, \"evidence\": \"Você veio por causa do atlas.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Heitor\", \"emotion\": \"vergonha\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 40, \"evidence\": \"eu estou passando muita vergonha\"}], \"resolutions\": [], \"objects\": [{\"name\": \"mapa\", \"action\": \"use\", \"line\": 38, \"evidence\": \"tentava dobrar um mapa e perdia\"}]}",
+ "output_tokens": 1563,
+ "input_tokens": 2527,
+ "cli_cost_usd": 0.00101177,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.29,
+ "date": "2026-12-17T02:18:00+00:00",
+ "cost_usd": 0.0010342
+}

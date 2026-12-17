@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Lívia\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"Lívia puxou a ficha do atlas.\"},{\"character\":\"Seu Amauri\",\"mode\":\"physical\",\"line\":34,\"evidence\":\"Seu Amauri tossiu de um jeito que não era tosse.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"ficha do atlas\",\"action\":\"use\",\"line\":32,\"evidence\":\"Lívia puxou a ficha do atlas.\"}]}",
+ "output_tokens": 189,
+ "input_tokens": 2426,
+ "cli_cost_usd": 0.0118934,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.47,
+ "date": "2026-12-17T02:14:54+00:00",
+ "cost_usd": 0.013484
+}

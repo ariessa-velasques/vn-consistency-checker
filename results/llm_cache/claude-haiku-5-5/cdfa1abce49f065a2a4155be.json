@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Caio\",\"mode\":\"physical\",\"line\":68,\"evidence\":\"Caio veio correndo na minha direção\"},{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":68,\"evidence\":\"me girou até eu ficar tonta\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Caio\",\"emotion\":\"euforia\",\"valence\":\"positive\",\"intensity\":\"strong\",\"line\":68,\"evidence\":\"Caio veio correndo na minha direção\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1126,
+ "input_tokens": 3565,
+ "cli_cost_usd": 0.00079776,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.71,
+ "date": "2026-12-17T02:22:50+00:00",
+ "cost_usd": 0.0009195
+}

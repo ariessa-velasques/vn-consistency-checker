@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Coronel Prado\", \"mode\": \"physical\", \"line\": 16, \"evidence\": \"O coronel Prado devolveu o chá pela terceira vez.\"}, {\"character\": \"Miriam\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"uma moça pálida chamada Miriam levava a mão ao peito a cada solavanco\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Coronel Prado\", \"emotion\": \"irritação\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 17, \"evidence\": \"Morno! Nesta companhia até o incêndio seria morno!\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 240,
+ "input_tokens": 2470,
+ "cli_cost_usd": 0.0132654,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.27,
+ "date": "2026-12-17T02:14:51+00:00",
+ "cost_usd": 0.01468
+}

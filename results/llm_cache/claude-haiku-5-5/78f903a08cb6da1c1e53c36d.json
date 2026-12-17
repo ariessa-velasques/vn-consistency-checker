@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":30,\"evidence\":\"Encontrei Paula sentada no chão\"},{\"character\":\"Paula\",\"mode\":\"physical\",\"line\":31,\"evidence\":\"Não sinto dois dedos da mão esquerda.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Paula\",\"emotion\":\"desespero\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":32,\"evidence\":\"Ela chorava sem som\"},{\"character\":\"Paula\",\"emotion\":\"ruptura\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":33,\"evidence\":\"Eu nunca mais quero pisar num palco.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 959,
+ "input_tokens": 3574,
+ "cli_cost_usd": 0.00071606,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.51,
+ "date": "2026-12-17T02:23:28+00:00",
+ "cost_usd": 0.0008369000000000001
+}

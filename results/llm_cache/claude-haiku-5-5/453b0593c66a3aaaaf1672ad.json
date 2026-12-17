@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dedé\",\"mode\":\"physical\",\"line\":7,\"evidence\":\"Dedé amarrou o avental do avesso\"},{\"character\":\"Marli\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Ela sente medo, hein?\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 659,
+ "input_tokens": 3576,
+ "cli_cost_usd": 0.00056646,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.74,
+ "date": "2026-12-17T02:21:36+00:00",
+ "cost_usd": 0.0006871000000000001
+}

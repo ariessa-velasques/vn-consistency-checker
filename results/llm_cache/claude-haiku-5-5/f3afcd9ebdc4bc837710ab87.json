@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 482,
+ "input_tokens": 2469,
+ "cli_cost_usd": 0.00045967,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.18,
+ "date": "2026-12-17T02:17:56+00:00",
+ "cost_usd": 0.0004879
+}

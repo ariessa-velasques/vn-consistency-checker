@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Dedé\",\"mode\":\"physical\",\"line\":19,\"evidence\":\"Marli! Olha! É uma folha!\"},{\"character\":\"Marli\",\"mode\":\"physical\",\"line\":20,\"evidence\":\"É uma couve, mas está ótima.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Dedé\",\"emotion\":\"empolgação\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":19,\"evidence\":\"Marli! Olha! É uma folha!\"},{\"character\":\"Marli\",\"emotion\":\"aprovação\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":20,\"evidence\":\"mas está ótima\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 242,
+ "input_tokens": 2438,
+ "cli_cost_usd": 0.013049400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.58,
+ "date": "2026-12-17T02:13:43+00:00",
+ "cost_usd": 0.014592
+}

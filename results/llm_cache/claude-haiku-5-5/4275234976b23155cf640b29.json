@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Inês\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"Inês passou o polegar na letra inicial.\"}], \"life_status\": [{\"character\": \"Garça\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 75, \"evidence\": \"O último, ainda fresco, era Garça.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 143,
+ "input_tokens": 2493,
+ "cli_cost_usd": 0.00029497000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.62,
+ "date": "2026-12-17T02:18:36+00:00",
+ "cost_usd": 0.0003208
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Otávio\", \"mode\": \"physical\", \"line\": 25, \"evidence\": \"Eu fiz errado. Estou devendo dinheiro e tive vergonha de contar. Me perdoa.\"}, {\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 26, \"evidence\": \"A porta demorou, mas abriu.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Otávio\", \"emotion\": \"vergonha\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 25, \"evidence\": \"tive vergonha de contar\"}, {\"character\": \"Mirela\", \"emotion\": \"carinho\", \"valence\": \"positive\", \"intensity\": \"mild\", \"line\": 27, \"evidence\": \"deu a ele o de gema inteira\"}], \"resolutions\": [{\"character\": \"Mirela\", \"line\": 26, \"evidence\": \"Conversaram até clarear, e ele rasgou a autorização na frente dela.\"}], \"objects\": [{\"name\": \"autorização\", \"action\": \"lose\", \"line\": 26, \"evidence\": \"ele rasgou a autorização na frente dela\"}]}",
+ "output_tokens": 380,
+ "input_tokens": 2501,
+ "cli_cost_usd": 0.0163134,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.41,
+ "date": "2026-12-17T02:14:50+00:00",
+ "cost_usd": 0.017604
+}

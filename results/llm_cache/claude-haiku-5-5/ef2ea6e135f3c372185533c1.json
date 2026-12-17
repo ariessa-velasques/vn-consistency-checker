@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":32,\"evidence\":\"Ele ia deixar a casa cair antes de vender.\"},{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"Ia. E ia dizer que o problema era a maresia.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Mirela\",\"emotion\":\"riso\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":34,\"evidence\":\"Riram baixo, os dois\"},{\"character\":\"Otávio\",\"emotion\":\"riso\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":34,\"evidence\":\"Riram baixo, os dois\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 962,
+ "input_tokens": 3547,
+ "cli_cost_usd": 0.00071216,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.35,
+ "date": "2026-12-17T02:23:01+00:00",
+ "cost_usd": 0.0008357000000000001
+}

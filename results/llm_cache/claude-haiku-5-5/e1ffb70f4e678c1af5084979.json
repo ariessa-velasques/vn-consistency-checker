@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Lívia\", \"mode\": \"physical\", \"line\": 32, \"evidence\": \"Lívia puxou a ficha do atlas.\"},\n    {\"character\": \"Seu Amauri\", \"mode\": \"physical\", \"line\": 34, \"evidence\": \"Seu Amauri tossiu de um jeito que não era tosse.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [\n    {\"name\": \"ficha do atlas\", \"action\": \"acquire\", \"line\": 32, \"evidence\": \"Lívia puxou a ficha do atlas.\"}\n  ]\n}",
+ "output_tokens": 798,
+ "input_tokens": 2455,
+ "cli_cost_usd": 0.00061487,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.54,
+ "date": "2026-12-17T02:17:48+00:00",
+ "cost_usd": 0.0006445
+}

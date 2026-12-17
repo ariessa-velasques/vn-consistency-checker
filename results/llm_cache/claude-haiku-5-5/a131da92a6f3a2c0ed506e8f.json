@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Capitã Inês\", \"mode\": \"memory\", \"line\": 7, \"evidence\": \"Inês tinha um mapa da ilha de Orun, que muda de lugar conforme a maré.\"}, {\"character\": \"Pipo\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"pi \\\"Capitã, eu ouvi falar de um mercado. E de uma taverna. Mais da taverna.\\\"\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"mapa da ilha de Orun\", \"action\": \"use\", \"line\": 7, \"evidence\": \"Inês tinha um mapa da ilha de Orun, que muda de lugar conforme a maré.\"}]}",
+ "output_tokens": 255,
+ "input_tokens": 2539,
+ "cli_cost_usd": 0.00036017000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.92,
+ "date": "2026-12-17T02:17:32+00:00",
+ "cost_usd": 0.0003814
+}

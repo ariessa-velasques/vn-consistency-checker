@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Bia\", \"mode\": \"physical\", \"line\": 76, \"evidence\": \"Bia prendeu tudo com dois grampos e me virou para o espelho.\"}, {\"character\": \"Caio\", \"mode\": \"physical\", \"line\": 78, \"evidence\": \"Lá de fora, Caio gritou nossos nomes.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 152,
+ "input_tokens": 2445,
+ "cli_cost_usd": 0.0113054,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.18,
+ "date": "2026-12-17T02:14:35+00:00",
+ "cost_usd": 0.01282
+}

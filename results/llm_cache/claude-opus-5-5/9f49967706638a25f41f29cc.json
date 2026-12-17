@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Duda\", \"mode\": \"physical\", \"line\": 46, \"evidence\": \"A janela da área é baixa. Dá para pular.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 92,
+ "input_tokens": 2450,
+ "cli_cost_usd": 0.010145399999999999,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.14,
+ "date": "2026-12-17T02:14:10+00:00",
+ "cost_usd": 0.01164
+}

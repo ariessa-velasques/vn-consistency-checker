@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Bel\",\"mode\":\"physical\",\"line\":19,\"evidence\":\"Cadê o dinheiro, Murilo?\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":20,\"evidence\":\"Eu ia repor.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Bel\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":21,\"evidence\":\"Gritei coisas que a vizinhança inteira anotou. Disse que ele era um parasita e que eu não dividia teto com ladrão.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 218,
+ "input_tokens": 2467,
+ "cli_cost_usd": 0.012801400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.37,
+ "date": "2026-12-17T02:14:42+00:00",
+ "cost_usd": 0.014228
+}

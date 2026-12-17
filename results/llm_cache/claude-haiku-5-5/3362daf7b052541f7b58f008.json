@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Capitã Inês\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"Inês passou o polegar na letra inicial\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 358,
+ "input_tokens": 3558,
+ "cli_cost_usd": 0.00041235999999999996,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.62,
+ "date": "2026-12-17T02:24:11+00:00",
+ "cost_usd": 0.0005348
+}

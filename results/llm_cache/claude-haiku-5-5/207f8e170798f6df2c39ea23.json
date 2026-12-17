@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"dividiu o pão de queijo comigo sem eu pedir.\"},\n    {\"character\": \"Caio\", \"mode\": \"physical\", \"line\": 18, \"evidence\": \"Ele se chamava Caio e dividiu o pão de queijo comigo sem eu pedir.\"},\n    {\"character\": \"Nina\", \"mode\": \"physical\", \"line\": 20, \"evidence\": \"Todo mundo perdeu metade da matéria de química, relaxa.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [\n    {\"character\": \"Caio\", \"to\": \"back\", \"place\": \"Uberaba\", \"line\": 19, \"evidence\": \"Vim de Uberaba.\"}\n  ],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [\n    {\"name\": \"caderno de química\", \"action\": \"lose\", \"line\": 22, \"evidence\": \"Emprestar meu caderno de química\"},\n    {\"name\": \"caderno de química\", \"action\": \"use\", \"line\": 24, \"evidence\": \"Ele folheou as páginas com cuidado, como se fossem de vidro.\"}\n  ]\n}",
+ "output_tokens": 2146,
+ "input_tokens": 2591,
+ "cli_cost_usd": 0.00131607,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 16.53,
+ "date": "2026-12-17T02:16:27+00:00",
+ "cost_usd": 0.0013321
+}

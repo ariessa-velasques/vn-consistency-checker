@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Norma\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"Para um morto, é bem pontual.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"recibo\",\"action\":\"acquire\",\"line\":27,\"evidence\":\"Ela dobrou o recibo e o guardou na carteira.\"}]}",
+ "output_tokens": 1127,
+ "input_tokens": 3574,
+ "cli_cost_usd": 0.00080006,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.79,
+ "date": "2026-12-17T02:22:01+00:00",
+ "cost_usd": 0.0009209000000000001
+}

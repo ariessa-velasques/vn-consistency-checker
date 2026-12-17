@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":6,\"evidence\":\"Enterramos a vó Zulmira em junho\"},{\"character\":\"Duda\",\"mode\":\"physical\",\"line\":8,\"evidence\":\"Lia. Me diz que é o encanamento.\"}],\"life_status\":[{\"character\":\"Vó Zulmira\",\"status\":\"dead\",\"kind\":\"reference\",\"line\":6,\"evidence\":\"Enterramos a vó Zulmira em junho\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1511,
+ "input_tokens": 3606,
+ "cli_cost_usd": 0.00099846,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.68,
+ "date": "2026-12-17T02:21:40+00:00",
+ "cost_usd": 0.0011160999999999999
+}

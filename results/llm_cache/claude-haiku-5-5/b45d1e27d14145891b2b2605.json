@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Juno\", \"mode\": \"physical\", \"line\": 69, \"evidence\": \"Juno foi na frente, testando o chão com a ponta da bota\"}], \"life_status\": [], \"locations\": [{\"character\": \"Juno\", \"to\": \"back\", \"place\": \"\", \"line\": 69, \"evidence\": \"A rampa desceu. Juno foi na frente\"}], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 148,
+ "input_tokens": 2479,
+ "cli_cost_usd": 0.00029467,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.15,
+ "date": "2026-12-17T02:17:20+00:00",
+ "cost_usd": 0.00032189999999999996
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Clarice\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Eram quatro à mesa: Clarice, o doutor Tito, Helena e, por insistência dela, o próprio Osvaldo.\"},\n    {\"character\": \"Dr. Tito\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Eram quatro à mesa: Clarice, o doutor Tito, Helena e, por insistência dela, o próprio Osvaldo.\"},\n    {\"character\": \"Helena\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Eram quatro à mesa: Clarice, o doutor Tito, Helena e, por insistência dela, o próprio Osvaldo.\"},\n    {\"character\": \"Osvaldo\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Eram quatro à mesa: Clarice, o doutor Tito, Helena e, por insistência dela, o próprio Osvaldo.\"}\n  ],\n  \"life_status\": [\n    {\"character\": \"Osvaldo\", \"status\": \"dead\", \"kind\": \"event\", \"line\": 34, \"evidence\": \"Não há pulso. Está morto. Sinto muito.\"}\n  ],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1197,
+ "input_tokens": 2558,
+ "cli_cost_usd": 0.00083497,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 11.07,
+ "date": "2026-12-17T02:16:33+00:00",
+ "cost_usd": 0.0008543
+}

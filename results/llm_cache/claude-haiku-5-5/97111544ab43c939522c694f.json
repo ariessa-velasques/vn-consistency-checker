@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":39,\"evidence\":\"Eu só olhei o celular por um minuto\"},{\"character\":\"Júlio\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Era a última!\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Júlio\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":40,\"evidence\":\"Era a última!\"},{\"character\":\"Júlio\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":41,\"evidence\":\"Estava chorando de raiva.\"},{\"character\":\"Júlio\",\"emotion\":\"ruptura\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":42,\"evidence\":\"Sai daqui, Sofia. Some.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1426,
+ "input_tokens": 3585,
+ "cli_cost_usd": 0.00095176,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.58,
+ "date": "2026-12-17T02:22:11+00:00",
+ "cost_usd": 0.0010715
+}

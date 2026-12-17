@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Iara\",\"mode\":\"physical\",\"line\":75,\"evidence\":\"Prefiro perder o reino e saber quem perdeu.\"},{\"character\":\"Moira\",\"mode\":\"physical\",\"line\":76,\"evidence\":\"Moira soprou\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"coroa de cinzas\",\"action\":\"lose\",\"line\":76,\"evidence\":\"a coroa se desfez sobre a pedra\"}]}",
+ "output_tokens": 738,
+ "input_tokens": 3533,
+ "cli_cost_usd": 0.00059736,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.76,
+ "date": "2026-12-17T02:22:38+00:00",
+ "cost_usd": 0.0007222999999999999
+}

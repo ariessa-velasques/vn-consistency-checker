@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 27, \"evidence\": \"Ela dobrou o recibo e o guardou na carteira.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": [{\"name\": \"recibo\", \"action\": \"acquire\", \"line\": 24, \"evidence\": \"No fundo da terceira, um recibo da marina do Tamarindo.\"}]}",
+ "output_tokens": 151,
+ "input_tokens": 2509,
+ "cli_cost_usd": 0.00030217000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.77,
+ "date": "2026-12-17T02:16:26+00:00",
+ "cost_usd": 0.00032639999999999996
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":35,\"evidence\":\"Fizemos café para três\"},{\"character\":\"Rafael\",\"mode\":\"remote\",\"line\":37,\"evidence\":\"Cheguei. Faz um frio danado\"},{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"Está comendo direito?\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Dona Lourdes\",\"emotion\":\"carinho\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":38,\"evidence\":\"Está comendo direito?\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 422,
+ "input_tokens": 3524,
+ "cli_cost_usd": 0.0169992,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.46,
+ "date": "2026-12-17T02:19:39+00:00",
+ "cost_usd": 0.022536
+}

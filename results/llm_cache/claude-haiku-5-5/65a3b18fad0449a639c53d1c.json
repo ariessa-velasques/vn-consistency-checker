@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":74,\"evidence\":\"Jogamos todas as partidas de dominó possíveis.\"},{\"character\":\"so\",\"mode\":\"physical\",\"line\":75,\"evidence\":\"Quando perguntarem, diga que foi ele quem trouxe a gente.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1230,
+ "input_tokens": 3518,
+ "cli_cost_usd": 0.00084036,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.98,
+ "date": "2026-12-17T02:22:54+00:00",
+ "cost_usd": 0.0009668
+}

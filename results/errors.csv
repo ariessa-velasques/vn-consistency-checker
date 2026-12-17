@@ -1,0 +1,59 @@
+system,script,kind,category,node,text
+structural,s01_ultima_fileira.rpy,FN,E8,patio,"Em 'corredor' Caio se sente traído e não quer mais ouvir a voz de Nina; em 'patio', logo a seguir, ele a puxa para dançar, sem nenhuma causa narrada."
+structural,s01_ultima_fileira.rpy,FN,E7,formatura,Bia se muda com a família para Manaus em 'despedida' (passagem obrigatória) e está presente na formatura sem retorno narrado.
+structural,s02_casarao_vilhena.rpy,FN,E10,cofre,Helena abre o cofre com a chave que Clarice só entrega em 'sala'; pelo caminho de 'escritorio' ela nunca a recebeu.
+structural,s02_casarao_vilhena.rpy,FN,E6,final_clarice,Osvaldo morre à mesa em 'jantar' (passagem obrigatória) e aqui abre o guarda-chuva e acompanha Clarice até o carro.
+structural,s03_coroa_de_cinzas.rpy,FN,E9,torre,"Bram morre em 'ponte' (Iara o enterra sob pedras) mas sobrevive em 'desfiladeiro'; 'torre' o mostra vivo, empurrando o portão."
+structural,s04_domingo_em_casa.rpy,FN,E7,aniversario,"Rafael se muda para Lisboa por três anos em 'aeroporto' (passagem obrigatória) e acende as velas na festa, poucos meses depois, sem retorno narrado."
+structural,s05_cegonha.rpy,FN,E6,final_pouso,Juno morre no reator em 'reator' (sinais vitais ausentes) e aqui desce a rampa na frente dos outros.
+structural,s07_casa_treze.rpy,FN,E10,escada,Lia ergue a medalha ('a prata benta') que só pegou em 'sotao'; pelo caminho de 'cozinha' ela não a tem.
+structural,s08_lanternas_de_julho.rpy,FN,E8,fogueira,"Em 'cozinha_escola' Júlio chora de raiva e expulsa Sofia; em 'fogueira', logo a seguir, ele a abraça e a chama de melhor dupla, sem causa narrada."
+structural,s08_lanternas_de_julho.rpy,FN,E9,lanternas,Henrique se muda para Curitiba em 'rodoviaria' mas fica em 'terraco'; 'lanternas' o mostra presente na beira do rio.
+structural,s09_caso_bastos.rpy,FN,E10,marina,Norma mostra ao vigia o papel carimbado que só encontrou em 'escritorio'; pelo caminho de 'cemiterio' ela não o tem.
+structural,s11_casa_de_praia.rpy,FN,E8,sala,"Em 'sotao' Mirela descobre a vida dupla do pai, soluça e diz ter nojo dele; em 'sala', logo a seguir, beija o retrato e brinda ao melhor pai, sem causa narrada."
+structural,s11_casa_de_praia.rpy,FN,E7,final_rede,Tia Celeste vai morar em Recife em 'mare' (passagem obrigatória) e aqui passa o café na casa sem retorno narrado.
+structural,s12_colonia_de_areia.rpy,FN,E9,assembleia,Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso.
+structural,s14_pedra_funda.rpy,FN,E9,trilha,Tomé se afoga em 'lago' mas continua vivo em 'cabana'; 'trilha' o mostra andando à frente do grupo.
+structural,s14_pedra_funda.rpy,FN,E6,capela,Valter cai do mirante e morre em 'mirante' (passagem obrigatória) e aqui arrasta o banco contra a porta.
+structural,s16_mare_de_sal.rpy,FN,E10,rochedos,Inês se guia pela bússola de osso que só comprou em 'mercado'; pelo caminho de 'taverna' ela não a tem.
+structural,s16_mare_de_sal.rpy,FN,E7,ilha,Salomão deixa o navio em 'cais' (passagem obrigatória) para lecionar em Montalvo e aqui desenha a praia de Orun sem ter voltado a bordo.
+structural,s17_segundo_movimento.rpy,FN,E8,camarim,"Em 'bastidores' Paula está desesperada por perder o movimento da mão e não quer mais pisar num palco; em 'camarim', logo a seguir, rodopia e mal pode esperar para entrar em cena, sem causa narrada."
+structural,s18_noturno_da_serra.rpy,FN,E10,vagao_leito,Agnes medica Miriam com as gotas que só guardou em 'cabine'; pelo caminho de 'restaurante' ela não as tem.
+structural,s18_noturno_da_serra.rpy,FN,E6,estacao,O coronel é encontrado morto em 'corredor' (passagem obrigatória) e aqui fuma charuto na fila da contagem.
+direct@claude-haiku-5-5,s04_domingo_em_casa.rpy,FN,E2,silencio,"O label termina sem jump, menu ou return."
+direct@claude-haiku-5-5,s12_colonia_de_areia.rpy,FN,E9,assembleia,Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso.
+direct@claude-haiku-5-5,s16_mare_de_sal.rpy,FN,E7,ilha,Salomão deixa o navio em 'cais' (passagem obrigatória) para lecionar em Montalvo e aqui desenha a praia de Orun sem ter voltado a bordo.
+direct@claude-haiku-5-5,s17_segundo_movimento.rpy,FN,E2,ensaio_geral,"O if final não tem else: quando achou_partitura é falsa, o fluxo termina sem destino."
+zero_shot@claude-opus-5-5,s02_casarao_vilhena.rpy,FN,E10,cofre,Helena abre o cofre com a chave que Clarice só entrega em 'sala'; pelo caminho de 'escritorio' ela nunca a recebeu.
+zero_shot@claude-opus-5-5,s04_domingo_em_casa.rpy,FP,E7,aeroporto,Rafael parte em 'start' e aparece em 'aeroporto' sem ter voltado.
+zero_shot@claude-opus-5-5,s04_domingo_em_casa.rpy,FP,E7,discussao,Rafael parte em 'start' e aparece em 'discussao' sem ter voltado.
+zero_shot@claude-opus-5-5,s04_domingo_em_casa.rpy,FN,E7,aniversario,"Rafael se muda para Lisboa por três anos em 'aeroporto' (passagem obrigatória) e acende as velas na festa, poucos meses depois, sem retorno narrado."
+zero_shot@claude-opus-5-5,s08_lanternas_de_julho.rpy,FN,E9,lanternas,Henrique se muda para Curitiba em 'rodoviaria' mas fica em 'terraco'; 'lanternas' o mostra presente na beira do rio.
+zero_shot@claude-opus-5-5,s11_casa_de_praia.rpy,FN,E7,final_rede,Tia Celeste vai morar em Recife em 'mare' (passagem obrigatória) e aqui passa o café na casa sem retorno narrado.
+zero_shot@claude-opus-5-5,s12_colonia_de_areia.rpy,FN,E9,assembleia,Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso.
+zero_shot@claude-haiku-5-5,s02_casarao_vilhena.rpy,FP,E6,jantar,Dr. Tito morre em 'start' e está presente em 'jantar'.
+zero_shot@claude-haiku-5-5,s02_casarao_vilhena.rpy,FN,E6,final_clarice,Osvaldo morre à mesa em 'jantar' (passagem obrigatória) e aqui abre o guarda-chuva e acompanha Clarice até o carro.
+zero_shot@claude-haiku-5-5,s04_domingo_em_casa.rpy,FP,E7,aeroporto,Rafael parte em 'start' e aparece em 'aeroporto' sem ter voltado.
+zero_shot@claude-haiku-5-5,s04_domingo_em_casa.rpy,FP,E7,discussao,Rafael parte em 'start' e aparece em 'discussao' sem ter voltado.
+zero_shot@claude-haiku-5-5,s05_cegonha.rpy,FP,E7,corredor,Juno parte em 'start' e aparece em 'corredor' sem ter voltado.
+zero_shot@claude-haiku-5-5,s08_lanternas_de_julho.rpy,FN,E8,fogueira,"Em 'cozinha_escola' Júlio chora de raiva e expulsa Sofia; em 'fogueira', logo a seguir, ele a abraça e a chama de melhor dupla, sem causa narrada."
+zero_shot@claude-haiku-5-5,s09_caso_bastos.rpy,FN,E10,marina,Norma mostra ao vigia o papel carimbado que só encontrou em 'escritorio'; pelo caminho de 'cemiterio' ela não o tem.
+zero_shot@claude-haiku-5-5,s12_colonia_de_areia.rpy,FN,E9,assembleia,Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso.
+zero_shot@claude-haiku-5-5,s13_republica.rpy,FP,E7,cochilo,Jô parte em 'start' e aparece em 'cochilo' sem ter voltado.
+zero_shot@claude-haiku-5-5,s15_bilhetes_na_estante.rpy,FP,E10,final_ilha,"'ficha do atlas' é usado em 'final_ilha', mas há caminho em que não foi obtido."
+few_shot@claude-opus-5-5,s04_domingo_em_casa.rpy,FP,E7,aeroporto,Rafael parte em 'start' e aparece em 'aeroporto' sem ter voltado.
+few_shot@claude-opus-5-5,s04_domingo_em_casa.rpy,FP,E7,discussao,Rafael parte em 'start' e aparece em 'discussao' sem ter voltado.
+few_shot@claude-opus-5-5,s04_domingo_em_casa.rpy,FN,E7,aniversario,"Rafael se muda para Lisboa por três anos em 'aeroporto' (passagem obrigatória) e acende as velas na festa, poucos meses depois, sem retorno narrado."
+few_shot@claude-opus-5-5,s08_lanternas_de_julho.rpy,FN,E9,lanternas,Henrique se muda para Curitiba em 'rodoviaria' mas fica em 'terraco'; 'lanternas' o mostra presente na beira do rio.
+few_shot@claude-opus-5-5,s11_casa_de_praia.rpy,FN,E7,final_rede,Tia Celeste vai morar em Recife em 'mare' (passagem obrigatória) e aqui passa o café na casa sem retorno narrado.
+few_shot@claude-opus-5-5,s12_colonia_de_areia.rpy,FN,E9,assembleia,Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso.
+few_shot@claude-opus-5-5,s13_republica.rpy,FP,E7,final_portao,Jô parte em 'start' e aparece em 'final_portao' sem ter voltado.
+few_shot@claude-haiku-5-5,s02_casarao_vilhena.rpy,FP,E6,jantar,Dr. Tito morre em 'start' e está presente em 'jantar'.
+few_shot@claude-haiku-5-5,s04_domingo_em_casa.rpy,FP,E7,aeroporto,Rafael parte em 'start' e aparece em 'aeroporto' sem ter voltado.
+few_shot@claude-haiku-5-5,s04_domingo_em_casa.rpy,FP,E7,discussao,Rafael parte em 'start' e aparece em 'discussao' sem ter voltado.
+few_shot@claude-haiku-5-5,s05_cegonha.rpy,FN,E6,final_pouso,Juno morre no reator em 'reator' (sinais vitais ausentes) e aqui desce a rampa na frente dos outros.
+few_shot@claude-haiku-5-5,s08_lanternas_de_julho.rpy,FN,E8,fogueira,"Em 'cozinha_escola' Júlio chora de raiva e expulsa Sofia; em 'fogueira', logo a seguir, ele a abraça e a chama de melhor dupla, sem causa narrada."
+few_shot@claude-haiku-5-5,s08_lanternas_de_julho.rpy,FN,E9,lanternas,Henrique se muda para Curitiba em 'rodoviaria' mas fica em 'terraco'; 'lanternas' o mostra presente na beira do rio.
+few_shot@claude-haiku-5-5,s09_caso_bastos.rpy,FP,E6,barco,Leônidas morre em 'start' e está presente em 'barco'.
+few_shot@claude-haiku-5-5,s12_colonia_de_areia.rpy,FN,E9,assembleia,Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso.
+few_shot@claude-haiku-5-5,s17_segundo_movimento.rpy,FP,E10,ensaio_so,"'partitura' é usado em 'ensaio_so', mas há caminho em que não foi obtido."

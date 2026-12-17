@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Vera\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Encontrei Paula sentada no chão dos bastidores, com o violino largado a um metro dela.\"}, {\"character\": \"Paula\", \"mode\": \"physical\", \"line\": 30, \"evidence\": \"Encontrei Paula sentada no chão dos bastidores, com o violino largado a um metro dela.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Paula\", \"emotion\": \"desespero\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 32, \"evidence\": \"Ela chorava sem som, com a boca aberta, como se faltasse ar.\"}, {\"character\": \"Paula\", \"emotion\": \"desespero\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 33, \"evidence\": \"Acabou. Eu nunca mais quero pisar num palco.\"}], \"resolutions\": [], \"objects\": [{\"name\": \"violino\", \"action\": \"use\", \"line\": 30, \"evidence\": \"Encontrei Paula sentada no chão dos bastidores, com o violino largado a um metro dela.\"}]}",
+ "output_tokens": 384,
+ "input_tokens": 2504,
+ "cli_cost_usd": 0.00041767,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.28,
+ "date": "2026-12-17T02:18:02+00:00",
+ "cost_usd": 0.00044239999999999997
+}

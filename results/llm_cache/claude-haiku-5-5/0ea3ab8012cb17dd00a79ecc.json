@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Baltazar\",\"mode\":\"physical\",\"line\":63,\"evidence\":\"Baltazar mandou descer todo mundo\"},{\"character\":\"Agnes\",\"mode\":\"physical\",\"line\":64,\"evidence\":\"Agnes percorreu a fila\"},{\"character\":\"Coronel Prado\",\"mode\":\"physical\",\"line\":64,\"evidence\":\"O coronel Prado batia a cinza do charuto\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 1064,
+ "input_tokens": 3608,
+ "cli_cost_usd": 0.00077536,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.39,
+ "date": "2026-12-17T02:24:05+00:00",
+ "cost_usd": 0.0008927999999999999
+}

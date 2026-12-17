@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 6, \"evidence\": \"minha mãe pediu que eu e a Duda dormíssemos na casa para encaixotar as coisas.\"}, {\"character\": \"Duda\", \"mode\": \"physical\", \"line\": 8, \"evidence\": \"Lia. Me diz que é o encanamento.\"}], \"life_status\": [{\"character\": \"Vó Zulmira\", \"status\": \"dead\", \"kind\": \"reference\", \"line\": 6, \"evidence\": \"Enterramos a vó Zulmira em junho.\"}], \"locations\": [], \"emotions\": [{\"character\": \"Duda\", \"emotion\": \"medo\", \"valence\": \"negative\", \"intensity\": \"mild\", \"line\": 8, \"evidence\": \"Lia. Me diz que é o encanamento.\"}], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 2040,
+ "input_tokens": 2533,
+ "cli_cost_usd": 0.0015263999999999998,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 14.85,
+ "date": "2026-12-17T02:16:15+00:00",
+ "cost_usd": 0.0012733
+}

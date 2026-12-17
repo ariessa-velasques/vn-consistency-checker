@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"camarim\", \"subject\": \"Paula\", \"message\": \"Após chorar desesperada nos bastidores por ter perdido os movimentos da mão e declarar que nunca mais quer pisar num palco, Paula aparece no camarim rodopiando feliz e ansiosa pelas luzes, sem nenhuma explicação narrada.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Olha isto! Nasci para usar isto! Mal posso esperar para as luzes acenderem.\"]}]}",
+ "output_tokens": 2344,
+ "input_tokens": 3675,
+ "cli_cost_usd": 0.0016522,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 14.97,
+ "date": "2026-12-17T02:13:23+00:00",
+ "cost_usd": 0.0015395
+}

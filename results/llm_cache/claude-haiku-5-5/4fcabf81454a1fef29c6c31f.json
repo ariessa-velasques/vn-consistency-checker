@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Mirela\", \"mode\": \"physical\", \"line\": 54, \"evidence\": \"Num baú, embaixo das redes, Mirela achou um maço de cartas.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [{\"character\": \"Mirela\", \"emotion\": \"desespero\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 55, \"evidence\": \"soluçando\"}, {\"character\": \"Mirela\", \"emotion\": \"nojo\", \"valence\": \"negative\", \"intensity\": \"strong\", \"line\": 56, \"evidence\": \"Eu tenho nojo dele, Otávio. Nojo.\"}], \"resolutions\": [], \"objects\": [{\"name\": \"maço de cartas\", \"action\": \"acquire\", \"line\": 54, \"evidence\": \"Mirela achou um maço de cartas\"}, {\"name\": \"maço de cartas\", \"action\": \"lose\", \"line\": 55, \"evidence\": \"Depois rasgou uma por uma\"}]}",
+ "output_tokens": 1248,
+ "input_tokens": 2522,
+ "cli_cost_usd": 0.00085327,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.15,
+ "date": "2026-12-17T02:17:53+00:00",
+ "cost_usd": 0.0008762
+}

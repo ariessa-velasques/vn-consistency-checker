@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":66,\"evidence\":\"Ficamos olhando a bomba de gasolina\"},{\"character\":\"Nádia\",\"mode\":\"physical\",\"line\":66,\"evidence\":\"Nádia só parou no posto\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 131,
+ "input_tokens": 3506,
+ "cli_cost_usd": 0.00028846000000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.04,
+ "date": "2026-12-17T02:23:57+00:00",
+ "cost_usd": 0.00041610000000000003
+}

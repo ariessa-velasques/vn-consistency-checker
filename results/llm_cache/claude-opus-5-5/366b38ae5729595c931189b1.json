@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Otávio\",\"mode\":\"physical\",\"line\":24,\"evidence\":\"Ele passou a noite sentado do lado de fora do quarto dela\"},{\"character\":\"Mirela\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"A porta demorou, mas abriu\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Mirela\",\"emotion\":\"carinho\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":27,\"evidence\":\"deu a ele o de gema inteira\"}],\"resolutions\":[{\"character\":\"Mirela\",\"line\":26,\"evidence\":\"Conversaram até clarear\"}],\"objects\":[{\"name\":\"autorização\",\"action\":\"lose\",\"line\":26,\"evidence\":\"ele rasgou a autorização na frente dela\"}]}",
+ "output_tokens": 270,
+ "input_tokens": 3573,
+ "cli_cost_usd": 0.0143512,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.03,
+ "date": "2026-12-17T02:20:17+00:00",
+ "cost_usd": 0.019692
+}

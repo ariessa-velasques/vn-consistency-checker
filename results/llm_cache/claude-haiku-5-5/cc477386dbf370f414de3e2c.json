@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":62,\"evidence\":\"eu acendia o pavio\"},{\"character\":\"Henrique\",\"mode\":\"physical\",\"line\":62,\"evidence\":\"Henrique segurou a armação\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"lanterna\",\"action\":\"use\",\"line\":62,\"evidence\":\"eu acendia o pavio\"},{\"name\":\"lanterna\",\"action\":\"use\",\"line\":64,\"evidence\":\"Soltamos juntos\"}]}",
+ "output_tokens": 1025,
+ "input_tokens": 3551,
+ "cli_cost_usd": 0.0007444600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.19,
+ "date": "2026-12-17T02:22:39+00:00",
+ "cost_usd": 0.0008676000000000001
+}

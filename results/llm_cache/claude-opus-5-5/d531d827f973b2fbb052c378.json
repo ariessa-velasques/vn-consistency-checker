@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Cora subia o morro\"},{\"character\":\"Fuligem\",\"mode\":\"physical\",\"line\":61,\"evidence\":\"Fuligem chorou de alegria\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Fuligem\",\"emotion\":\"alegria\",\"valence\":\"positive\",\"intensity\":\"strong\",\"line\":61,\"evidence\":\"Fuligem chorou de alegria\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 183,
+ "input_tokens": 3523,
+ "cli_cost_usd": 0.0122112,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.6,
+ "date": "2026-12-17T02:19:54+00:00",
+ "cost_usd": 0.017752
+}

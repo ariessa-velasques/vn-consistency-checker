@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Damião\",\"mode\":\"physical\",\"line\":21,\"evidence\":\"Damião reclamou de cada uma\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Damião\",\"emotion\":\"incômodo\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":21,\"evidence\":\"Damião reclamou de cada uma\"},{\"character\":\"Damião\",\"emotion\":\"satisfação\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":22,\"evidence\":\"Está bonito. Dá até para morar.\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 383,
+ "input_tokens": 3303,
+ "cli_cost_usd": 0.015402800000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.59,
+ "date": "2026-12-17T02:09:53+00:00",
+ "cost_usd": 0.020872
+}

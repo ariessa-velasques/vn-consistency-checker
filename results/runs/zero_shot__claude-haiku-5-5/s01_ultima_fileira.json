@@ -1,0 +1,599 @@
+{
+ "script": "s01_ultima_fileira.rpy",
+ "mode": "zero_shot",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E4",
+   "node": "intervalo",
+   "message": "A flag 'emprestou_caderno' é definida (linha 23) mas nunca é checada.",
+   "subject": "emprestou_caderno",
+   "path": [],
+   "evidence": [],
+   "dismissed": false,
+   "id": "0852781a8d"
+  },
+  {
+   "category": "E8",
+   "node": "patio",
+   "message": "Caio vai de raiva em 'corredor' para euforia em 'patio' sem explicação.",
+   "subject": "Caio",
+   "path": [
+    "start",
+    "intervalo",
+    "ensaio",
+    "despedida",
+    "corredor",
+    "patio"
+   ],
+   "evidence": [
+    "Ele foi embora esmagando o roteiro na mão.",
+    "Essa música é a nossa cara, vem!"
+   ],
+   "dismissed": false,
+   "id": "5e94513446"
+  },
+  {
+   "category": "E7",
+   "node": "formatura",
+   "message": "Bia parte em 'despedida' e aparece em 'formatura' sem ter voltado.",
+   "subject": "Bia",
+   "path": [
+    "start",
+    "intervalo",
+    "ensaio",
+    "despedida",
+    "corredor",
+    "patio",
+    "formatura"
+   ],
+   "evidence": [
+    "a família inteira ia morar em Manaus",
+    "Bia prendeu tudo com dois grampos e me virou para o espelho."
+   ],
+   "dismissed": false,
+   "id": "1079da9c1c"
+  }
+ ],
+ "stats": {
+  "requests": 10,
+  "invalid_json": 0,
+  "facts": 32,
+  "ungrounded": 0,
+  "calls": 10,
+  "input_tokens": 25055,
+  "output_tokens": 8988,
+  "cost_usd": 0.0069995,
+  "latency_s": 100.25,
+  "models_used": [
+   "claude-haiku-5-5"
+  ],
+  "dates": [
+   "2026-12-17"
+  ]
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"Primeiro dia do terceiro ano e o ventilador da sala já tinha desistido de funcionar.\"\n\"Bia me acenava da janela, guardando lugar. Na última fileira, o aluno novo lia um mangá de cabeça baixa.\"\nb \"Nina, corre, senão a Jaque rouba a sua cadeira!\"\nmenu:\n    \"Sentar na última fileira, do lado do novato\":\n        $ sentou_junto = True\n        jump intervalo\n    \"Sentar com a Bia, como sempre\":\n        jump biblioteca",
+    "speakers": [
+     "Bia"
+    ],
+    "flag_sets": {
+     "sentou_junto": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "intervalo": {
+    "text": "\"Ele se chamava Caio e dividiu o pão de queijo comigo sem eu pedir.\"\nc \"Vim de Uberaba. Não conheço ninguém e já perdi metade da matéria de química.\"\nn \"Todo mundo perdeu metade da matéria de química, relaxa.\"\nmenu:\n    \"Emprestar meu caderno de química\":\n        $ emprestou_caderno = True\n        \"Ele folheou as páginas com cuidado, como se fossem de vidro.\"\n        jump ensaio\n    \"Dizer que também preciso estudar\":\n        c \"Justo. Eu copio do quadro.\"\n        jump ensaio",
+    "speakers": [
+     "Caio",
+     "Nina"
+    ],
+    "flag_sets": {
+     "emprestou_caderno": "True"
+    },
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 17
+   },
+   "biblioteca": {
+    "text": "\"Passamos o recreio escondidas entre as estantes, porque a Bia queria fofocar sem plateia.\"\nb \"O novato se inscreveu no teatro. Caio, o nome dele. Você também vai, né?\"\nn \"Vou, mas só se for para cuidar do cenário.\"\njump ensaio",
+    "speakers": [
+     "Bia",
+     "Nina"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 30
+   },
+   "ensaio": {
+    "text": "\"No ensaio, Caio leu a primeira fala e o auditório ficou quieto. Ele era bom. Bom demais para a timidez que tinha.\"\n\"Nas semanas seguintes ele me contou, aos pedaços, que aquele palco era a única coisa boa da mudança.\"\n\"Um dia a professora me puxou para o canto e perguntou quem devia ficar com o papel principal. Eu disse o nome do Igor. Nem sei por quê. Medo, talvez.\"\njump despedida",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 36
+   },
+   "despedida": {
+    "text": "\"Na sexta, Bia apareceu com os olhos inchados. O pai tinha sido transferido e a família inteira ia morar em Manaus.\"\nb \"O caminhão já levou tudo. Só falta a gente.\"\n\"Fiquei na calçada até o carro deles virar a esquina e a rua ficar grande demais.\"\nmenu:\n    \"Contar ao Caio o que eu disse à professora\":\n        jump corredor\n    \"Guardar isso para mim e me enfiar nos estudos\":\n        jump provas",
+    "speakers": [
+     "Bia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 42
+   },
+   "corredor": {
+    "text": "n \"Fui eu. Eu falei para ela dar o papel ao Igor.\"\n\"Caio demorou a responder. Quando respondeu, a voz saiu tremendo.\"\nc \"Eu contei para você o quanto aquilo importava. Só para você.\"\nc \"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\"\n\"Ele foi embora esmagando o roteiro na mão.\"\njump patio",
+    "speakers": [
+     "Caio",
+     "Nina"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 52
+   },
+   "provas": {
+    "text": "\"Novembro virou uma pilha de simulados. Eu e Caio trocávamos respostas pelo vidro da cantina.\"\nc \"Se cair estequiometria, eu fujo para o mato.\"\n\"Eu ri, e o segredo continuou onde estava.\"\njump patio",
+    "speakers": [
+     "Caio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 60
+   },
+   "patio": {
+    "text": "\"O grêmio tinha ligado a caixa de som no pátio, e o chão tremia.\"\n\"Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.\"\nc \"Nina! Estava te procurando. Essa música é a nossa cara, vem!\"\nif sentou_junto:\n    jump formatura\nelse:\n    jump final_quieto",
+    "speakers": [
+     "Caio"
+    ],
+    "flag_sets": {},
+    "flag_checks": [
+     "sentou_junto"
+    ],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 66
+   },
+   "formatura": {
+    "text": "\"A beca pinicava e o capelo não parava na minha cabeça. Bia prendeu tudo com dois grampos e me virou para o espelho.\"\nb \"Pronto. Agora parece gente formada.\"\n\"Lá de fora, Caio gritou nossos nomes. Saímos as duas tropeçando na barra da roupa.\"\nreturn",
+    "speakers": [
+     "Bia"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 75
+   },
+   "final_quieto": {
+    "text": "\"Não fui à festa de formatura. Na última tarde, fiquei na sala vazia, escutando o som que vinha do pátio.\"\n\"Alguém tinha riscado um coração na carteira da última fileira. Passei o dedo por cima e apaguei a luz.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 81
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "intervalo",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Sentar na última fileira, do lado do novato",
+    "line": 13
+   },
+   {
+    "from": "start",
+    "to": "biblioteca",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Sentar com a Bia, como sempre",
+    "line": 15
+   },
+   {
+    "from": "intervalo",
+    "to": "ensaio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Emprestar meu caderno de química",
+    "line": 25
+   },
+   {
+    "from": "intervalo",
+    "to": "ensaio",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Dizer que também preciso estudar",
+    "line": 28
+   },
+   {
+    "from": "biblioteca",
+    "to": "ensaio",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 34
+   },
+   {
+    "from": "ensaio",
+    "to": "despedida",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 40
+   },
+   {
+    "from": "despedida",
+    "to": "corredor",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Contar ao Caio o que eu disse à professora",
+    "line": 48
+   },
+   {
+    "from": "despedida",
+    "to": "provas",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Guardar isso para mim e me enfiar nos estudos",
+    "line": 50
+   },
+   {
+    "from": "corredor",
+    "to": "patio",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 58
+   },
+   {
+    "from": "provas",
+    "to": "patio",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 64
+   },
+   {
+    "from": "patio",
+    "to": "formatura",
+    "type": "conditional",
+    "condition": "sentou_junto",
+    "choice_text": null,
+    "line": 71
+   },
+   {
+    "from": "patio",
+    "to": "final_quieto",
+    "type": "conditional",
+    "condition": "else",
+    "choice_text": null,
+    "line": 73
+   }
+  ],
+  "start": "start"
+ },
+ "states": {
+  "start": {
+   "characters_present": [
+    {
+     "line": 8,
+     "evidence": "Bia me acenava da janela, guardando lugar.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 8,
+     "evidence": "Bia me acenava da janela, guardando lugar.",
+     "character": "Bia",
+     "mode": "physical"
+    },
+    {
+     "line": 8,
+     "evidence": "o aluno novo lia um mangá de cabeça baixa.",
+     "character": "aluno novo",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "intervalo": {
+   "characters_present": [
+    {
+     "line": 18,
+     "evidence": "dividiu o pão de queijo comigo sem eu pedir.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 18,
+     "evidence": "Ele se chamava Caio e dividiu o pão de queijo comigo sem eu pedir.",
+     "character": "Caio",
+     "mode": "physical"
+    },
+    {
+     "line": 20,
+     "evidence": "Todo mundo perdeu metade da matéria de química, relaxa.",
+     "character": "Nina",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 19,
+     "evidence": "Vim de Uberaba.",
+     "character": "Caio",
+     "to": "back",
+     "place": "Uberaba"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 22,
+     "evidence": "Emprestar meu caderno de química",
+     "name": "caderno de química",
+     "action": "lose"
+    },
+    {
+     "line": 24,
+     "evidence": "Ele folheou as páginas com cuidado, como se fossem de vidro.",
+     "name": "caderno de química",
+     "action": "use"
+    }
+   ]
+  },
+  "biblioteca": {
+   "characters_present": [
+    {
+     "line": 31,
+     "evidence": "Passamos o recreio escondidas entre as estantes",
+     "character": "Nina",
+     "mode": "physical"
+    },
+    {
+     "line": 32,
+     "evidence": "b \"O novato se inscreveu no teatro. Caio, o nome dele. Você também vai, né?\"",
+     "character": "Bia",
+     "mode": "physical"
+    },
+    {
+     "line": 32,
+     "evidence": "O novato se inscreveu no teatro. Caio, o nome dele.",
+     "character": "Caio",
+     "mode": "memory"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "ensaio": {
+   "characters_present": [
+    {
+     "line": 37,
+     "evidence": "No ensaio, Caio leu a primeira fala e o auditório ficou quieto.",
+     "character": "Caio",
+     "mode": "physical"
+    },
+    {
+     "line": 39,
+     "evidence": "Eu disse o nome do Igor.",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 39,
+     "evidence": "Medo, talvez.",
+     "character": "protagonista",
+     "emotion": "medo",
+     "valence": "negative",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "despedida": {
+   "characters_present": [
+    {
+     "line": 43,
+     "evidence": "Bia apareceu com os olhos inchados.",
+     "character": "Bia",
+     "mode": "physical"
+    },
+    {
+     "line": 45,
+     "evidence": "Fiquei na calçada até o carro deles virar a esquina",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [
+    {
+     "line": 43,
+     "evidence": "a família inteira ia morar em Manaus",
+     "character": "Bia",
+     "to": "away",
+     "place": "Manaus"
+    }
+   ],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "corredor": {
+   "characters_present": [
+    {
+     "line": 53,
+     "evidence": "Fui eu. Eu falei para ela dar o papel ao Igor.",
+     "character": "Nina",
+     "mode": "physical"
+    },
+    {
+     "line": 54,
+     "evidence": "Caio demorou a responder.",
+     "character": "Caio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 56,
+     "evidence": "Não me procura mais. Sério.",
+     "character": "Caio",
+     "emotion": "ruptura",
+     "valence": "negative",
+     "intensity": "strong"
+    },
+    {
+     "line": 57,
+     "evidence": "Ele foi embora esmagando o roteiro na mão.",
+     "character": "Caio",
+     "emotion": "raiva",
+     "valence": "negative",
+     "intensity": "strong"
+    }
+   ],
+   "resolutions": [],
+   "objects": [
+    {
+     "line": 57,
+     "evidence": "Ele foi embora esmagando o roteiro na mão.",
+     "name": "roteiro",
+     "action": "acquire"
+    }
+   ]
+  },
+  "provas": {
+   "characters_present": [
+    {
+     "line": 61,
+     "evidence": "Eu e Caio trocávamos respostas pelo vidro da cantina.",
+     "character": "protagonista",
+     "mode": "physical"
+    },
+    {
+     "line": 61,
+     "evidence": "Eu e Caio trocávamos respostas pelo vidro da cantina.",
+     "character": "Caio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 63,
+     "evidence": "Eu ri, e o segredo continuou onde estava.",
+     "character": "protagonista",
+     "emotion": "riso",
+     "valence": "positive",
+     "intensity": "mild"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "patio": {
+   "characters_present": [
+    {
+     "line": 68,
+     "evidence": "Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.",
+     "character": "Caio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [
+    {
+     "line": 69,
+     "evidence": "Essa música é a nossa cara, vem!",
+     "character": "Caio",
+     "emotion": "euforia",
+     "valence": "positive",
+     "intensity": "strong"
+    }
+   ],
+   "resolutions": [],
+   "objects": []
+  },
+  "formatura": {
+   "characters_present": [
+    {
+     "line": 76,
+     "evidence": "A beca pinicava e o capelo não parava na minha cabeça.",
+     "character": "Nina",
+     "mode": "physical"
+    },
+    {
+     "line": 76,
+     "evidence": "Bia prendeu tudo com dois grampos e me virou para o espelho.",
+     "character": "Bia",
+     "mode": "physical"
+    },
+    {
+     "line": 78,
+     "evidence": "Lá de fora, Caio gritou nossos nomes.",
+     "character": "Caio",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  },
+  "final_quieto": {
+   "characters_present": [
+    {
+     "line": 82,
+     "evidence": "Não fui à festa de formatura. Na última tarde, fiquei na sala vazia, escutando o som que vinha do pátio.",
+     "character": "protagonista",
+     "mode": "physical"
+    }
+   ],
+   "life_status": [],
+   "locations": [],
+   "emotions": [],
+   "resolutions": [],
+   "objects": []
+  }
+ }
+}

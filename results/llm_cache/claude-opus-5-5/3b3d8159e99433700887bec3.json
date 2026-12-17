@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"Seguimos o sinal do traje até uma duna que não existia na véspera.\"},{\"character\":\"Naomi\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"Naomi se ajoelhou, desligou o localizador\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"localizador\",\"action\":\"use\",\"line\":26,\"evidence\":\"desligou o localizador\"}]}",
+ "output_tokens": 335,
+ "input_tokens": 2444,
+ "cli_cost_usd": 0.014957400000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.84,
+ "date": "2026-12-17T02:14:47+00:00",
+ "cost_usd": 0.016476
+}

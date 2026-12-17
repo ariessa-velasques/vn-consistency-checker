@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"votacao\", \"subject\": \"naomi_aliada\", \"message\": \"A opção de menu condicionada a naomi_aliada lê uma flag que nunca é atribuída nem declarada com default em nenhum caminho.\", \"evidence\": [\"\\\"Pedir que Naomi defenda a estufa\\\" if naomi_aliada:\"]}]}",
+ "output_tokens": 1899,
+ "input_tokens": 3694,
+ "cli_cost_usd": 0.0014335,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.15,
+ "date": "2026-12-17T02:13:16+00:00",
+ "cost_usd": 0.0013189
+}

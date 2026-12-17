@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Leônidas\", \"mode\": \"physical\", \"line\": 44, \"evidence\": \"Na cabine, um homem de barba por fazer fritava ovos\"}, {\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 46, \"evidence\": \"Iam me matar de verdade, inspetora.\"}], \"life_status\": [{\"character\": \"Leônidas\", \"status\": \"alive\", \"kind\": \"event\", \"line\": 44, \"evidence\": \"Era o mesmo rosto da foto do obituário.\"}], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 204,
+ "input_tokens": 2499,
+ "cli_cost_usd": 0.0127774,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.57,
+ "date": "2026-12-17T02:14:04+00:00",
+ "cost_usd": 0.014076
+}

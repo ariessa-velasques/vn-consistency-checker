@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":16,\"evidence\":\"que eu jurava ter visto fechado\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"medalha de São Bento\",\"action\":\"acquire\",\"line\":18,\"evidence\":\"Passei o cordão pelo pescoço\"}]}",
+ "output_tokens": 837,
+ "input_tokens": 3534,
+ "cli_cost_usd": 0.00064706,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.38,
+ "date": "2026-12-17T02:21:48+00:00",
+ "cost_usd": 0.0007719000000000001
+}

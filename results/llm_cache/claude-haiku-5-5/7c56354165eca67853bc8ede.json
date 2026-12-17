@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":59,\"evidence\":\"Bram encostou o ombro no portão\"},{\"character\":\"Bram\",\"mode\":\"physical\",\"line\":59,\"evidence\":\"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"},{\"character\":\"Moira\",\"mode\":\"physical\",\"line\":60,\"evidence\":\"Vocês fazem mais barulho do que o exército que os persegue.\"},{\"character\":\"Iara\",\"mode\":\"physical\",\"line\":59,\"evidence\":\"A torre não tinha sentinelas.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"coroa de cinzas\",\"action\":\"acquire\",\"line\":61,\"evidence\":\"Moira desceu a escada com uma coroa de cinzas nas mãos.\"}]}",
+ "output_tokens": 292,
+ "input_tokens": 3610,
+ "cli_cost_usd": 0.00038976000000000006,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.64,
+ "date": "2026-12-17T02:22:24+00:00",
+ "cost_usd": 0.000507
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Nina\", \"mode\": \"physical\", \"line\": 31, \"evidence\": \"Passamos o recreio escondidas entre as estantes\"}, {\"character\": \"Bia\", \"mode\": \"physical\", \"line\": 32, \"evidence\": \"b \\\"O novato se inscreveu no teatro. Caio, o nome dele. Você também vai, né?\\\"\"}, {\"character\": \"Caio\", \"mode\": \"memory\", \"line\": 32, \"evidence\": \"O novato se inscreveu no teatro. Caio, o nome dele.\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 217,
+ "input_tokens": 2461,
+ "cli_cost_usd": 0.00032557000000000007,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 7.73,
+ "date": "2026-12-17T02:16:35+00:00",
+ "cost_usd": 0.0003546
+}

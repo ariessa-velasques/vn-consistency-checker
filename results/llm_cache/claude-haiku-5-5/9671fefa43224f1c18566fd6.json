@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Valter\",\"mode\":\"physical\",\"line\":38,\"evidence\":\"Valter deu um passo para ouvir melhor\"},{\"character\":\"Nádia\",\"mode\":\"physical\",\"line\":40,\"evidence\":\"Nádia tirou o próprio casaco\"}],\"life_status\":[{\"character\":\"Valter\",\"status\":\"dead\",\"kind\":\"event\",\"line\":40,\"evidence\":\"cobriu o rosto dele\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 931,
+ "input_tokens": 3645,
+ "cli_cost_usd": 0.00071626,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 9.28,
+ "date": "2026-12-17T02:23:36+00:00",
+ "cost_usd": 0.00083
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 69, \"evidence\": \"Norma recortou a página, grampeou no processo e, pela primeira vez no mês, foi almoçar sentada.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": [{\"name\": \"página do jornal\", \"action\": \"use\", \"line\": 69, \"evidence\": \"Norma recortou a página, grampeou no processo\"}]\n}",
+ "output_tokens": 770,
+ "input_tokens": 2454,
+ "cli_cost_usd": 0.00060067,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.51,
+ "date": "2026-12-17T02:17:21+00:00",
+ "cost_usd": 0.0006303999999999999
+}

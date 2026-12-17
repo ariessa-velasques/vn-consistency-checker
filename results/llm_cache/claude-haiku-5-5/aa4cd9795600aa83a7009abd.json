@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [{\"character\": \"protagonista\", \"mode\": \"physical\", \"line\": 82, \"evidence\": \"Não fui à festa de formatura. Na última tarde, fiquei na sala vazia, escutando o som que vinha do pátio.\"}],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 382,
+ "input_tokens": 2452,
+ "cli_cost_usd": 0.00040627,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.53,
+ "date": "2026-12-17T02:17:40+00:00",
+ "cost_usd": 0.00043620000000000003
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife (entrega o chalé e sobe no ônibus) na passagem mare, e reaparece distribuindo canecas na casa de praia no final_rede sem nenhum retorno narrado, em todos os caminhos que chegam ali.\", \"evidence\": [\"L39: ce \\\"A Lígia já pintou o quarto para mim. Amarelo. Recife é quente demais para amarelo, mas vá dizer isso a ela.\\\"\", \"L40: \\\"O ônibus das seis parou na estrada. Ela beijou a testa de cada um e subiu sem olhar para o mar.\\\"\", \"L71: \\\"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas, uma para cada mão estendida.\\\"\"]}, {\"category\": \"E8\", \"node\": \"sala\", \"subject\": \"Mirela\", \"message\": \"No caminho pelo sotão, Mirela expressa nojo intenso do pai e, na passagem seguinte (sala), aparece cantarolando e exaltando o pai, sem explicação narrada da mudança.\", \"evidence\": [\"L56: mi \\\"Quarenta anos de mentira. Eu tenho nojo dele, Otávio. Nojo. Não fala o nome desse homem perto de mim.\\\"\", \"L60: \\\"Mirela veio cantarolando da cozinha com uma garrafa de vinho. Deu um beijo no retrato do pai e o endireitou na parede.\\\"\", \"L61: mi \\\"Ao melhor pai que alguém já teve! Anda, Otávio, levanta esse copo.\\\"\"]}]}",
+ "output_tokens": 3227,
+ "input_tokens": 3856,
+ "cli_cost_usd": 0.0021298999999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 19.01,
+ "date": "2026-12-17T02:13:21+00:00",
+ "cost_usd": 0.0019990999999999997
+}

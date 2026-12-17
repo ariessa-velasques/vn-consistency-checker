@@ -1,0 +1,268 @@
+{
+ "script": "s16_mare_de_sal.rpy",
+ "mode": "structural",
+ "model": null,
+ "effort": null,
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E3",
+   "node": "calmaria",
+   "message": "O ciclo calmaria → sargaco nunca chega a um final.",
+   "subject": "calmaria,sargaco",
+   "path": [
+    "start",
+    "mercado",
+    "cais",
+    "mar_aberto",
+    "calmaria"
+   ],
+   "evidence": [],
+   "dismissed": false,
+   "id": "bc7261fbdf"
+  }
+ ],
+ "stats": {
+  "requests": 0,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "latency_s": 0,
+  "models_used": [],
+  "dates": []
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"O navio Garça encostou em Vila do Sal com o porão vazio e a tripulação de mau humor.\"\n\"Inês tinha um mapa da ilha de Orun, que muda de lugar conforme a maré. Faltava saber como segui-la.\"\npi \"Capitã, eu ouvi falar de um mercado. E de uma taverna. Mais da taverna.\"\nmenu:\n    \"Ir ao mercado\":\n        jump mercado\n    \"Ir à taverna\":\n        jump taverna",
+    "speakers": [
+     "Pipo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 5
+   },
+   "mercado": {
+    "text": "\"Uma velha sem sobrancelhas vendia bússolas de osso. A agulha não apontava para o norte: apontava para o que se move.\"\nine \"Quanto?\"\n\"Custou o anel do primeiro marido. Inês achou barato e amarrou a bússola no cinto.\"\njump cais",
+    "speakers": [
+     "Capitã Inês"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 15
+   },
+   "taverna": {
+    "text": "\"Na taverna, um marinheiro jurou ter dormido em Orun e acordado em alto-mar, sem sair da cama.\"\n\"Pipo pagou a rodada e anotou tudo num guardanapo: o cheiro de louro, as aves brancas, os rochedos em forma de dentes.\"\njump cais",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 21
+   },
+   "cais": {
+    "text": "\"No cais, Salomão, o cartógrafo, pôs os livros numa carroça.\"\nsa \"A universidade de Montalvo me deu a cadeira de geografia, capitã. Fica do outro lado da serra. Lá, pelo menos, a terra não sai do lugar.\"\nine \"Vai sentir falta do balanço.\"\n\"Ele apertou a mão dela, entregou a Pipo o compasso velho e subiu ao lado do carroceiro. A Garça zarpou na maré da tarde.\"\njump mar_aberto",
+    "speakers": [
+     "Capitã Inês",
+     "Salomão"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 26
+   },
+   "mar_aberto": {
+    "text": "\"Três dias de azul. No quarto, o mapa ficou úmido e a ilha mudou de lugar no papel.\"\npi \"Norte tem pedra. Sul não tem nada.\"\nine \"É do nada que eu desconfio.\"\nmenu:\n    \"Rumo norte, pelas pedras\":\n        jump rochedos\n    \"Rumo sul, pelas águas paradas\":\n        jump calmaria",
+    "speakers": [
+     "Capitã Inês",
+     "Pipo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 33
+   },
+   "calmaria": {
+    "text": "\"O vento morreu. As velas pendiam como roupa esquecida, e o mar virou vidro.\"\npi \"Capitã, aquela gaivota está parada no ar.\"\nmenu:\n    \"Mandar remar\":\n        jump sargaco\n    \"Esperar o vento\":\n        jump calmaria",
+    "speakers": [
+     "Pipo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 43
+   },
+   "sargaco": {
+    "text": "\"Remaram até as mãos abrirem. O sargaço se fechava atrás da popa e se abria à frente, gentil como um criado.\"\n\"Ao anoitecer, a água clareou, lisa, sem uma ruga. A gaivota continuava no mesmo lugar.\"\njump calmaria",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 52
+   },
+   "rochedos": {
+    "text": "\"Os rochedos surgiram da espuma, e mudavam de posição a cada onda.\"\n\"Inês abriu na palma a tampa de osso. A agulha tremeu, girou e foi acompanhando a passagem, que andava entre as pedras.\"\nine \"Dois graus a bombordo. Agora três. Ninguém respira.\"\n\"A quilha raspou uma vez só.\"\njump ilha",
+    "speakers": [
+     "Capitã Inês"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 57
+   },
+   "ilha": {
+    "text": "\"Orun cheirava a louro. A areia era tão branca que doía.\"\n\"Enquanto Pipo amarrava o bote, Salomão já tinha aberto o pergaminho sobre uma pedra e riscava o contorno da praia, com a língua entre os dentes.\"\nine \"Depressa. Ela não vai ficar aqui para sempre.\"\nmenu:\n    \"Subir até o templo\":\n        jump final_templo\n    \"Encher os barris de água e partir\":\n        jump final_barris",
+    "speakers": [
+     "Capitã Inês"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 64
+   },
+   "final_templo": {
+    "text": "\"No templo não havia ouro, só uma parede com os nomes de todos os navios que chegaram ali. O último, ainda fresco, era Garça.\"\n\"Inês passou o polegar na letra inicial. A ilha se mexeu, de leve, como quem se ajeita para dormir.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 74
+   },
+   "final_barris": {
+    "text": "\"A água de Orun não acaba no barril. Pipo demorou um mês para perceber, e mais um para ter coragem de contar.\"\nine \"Então estamos ricos, menino.\"\npi \"De água, capitã?\"\nine \"Pergunte isso a alguém no meio do mar.\"\nreturn",
+    "speakers": [
+     "Capitã Inês",
+     "Pipo"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 79
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "mercado",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir ao mercado",
+    "line": 11
+   },
+   {
+    "from": "start",
+    "to": "taverna",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Ir à taverna",
+    "line": 13
+   },
+   {
+    "from": "mercado",
+    "to": "cais",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 19
+   },
+   {
+    "from": "taverna",
+    "to": "cais",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 24
+   },
+   {
+    "from": "cais",
+    "to": "mar_aberto",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 31
+   },
+   {
+    "from": "mar_aberto",
+    "to": "rochedos",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Rumo norte, pelas pedras",
+    "line": 39
+   },
+   {
+    "from": "mar_aberto",
+    "to": "calmaria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Rumo sul, pelas águas paradas",
+    "line": 41
+   },
+   {
+    "from": "calmaria",
+    "to": "sargaco",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Mandar remar",
+    "line": 48
+   },
+   {
+    "from": "calmaria",
+    "to": "calmaria",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Esperar o vento",
+    "line": 50
+   },
+   {
+    "from": "sargaco",
+    "to": "calmaria",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 55
+   },
+   {
+    "from": "rochedos",
+    "to": "ilha",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 62
+   },
+   {
+    "from": "ilha",
+    "to": "final_templo",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Subir até o templo",
+    "line": 70
+   },
+   {
+    "from": "ilha",
+    "to": "final_barris",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Encher os barris de água e partir",
+    "line": 72
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

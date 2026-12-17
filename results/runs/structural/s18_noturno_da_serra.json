@@ -1,0 +1,246 @@
+{
+ "script": "s18_noturno_da_serra.rpy",
+ "mode": "structural",
+ "model": null,
+ "effort": null,
+ "rep": 1,
+ "alerts": [
+  {
+   "category": "E1",
+   "node": "final_ponte",
+   "message": "O final 'final_ponte' não é alcançado por nenhum caminho a partir do início.",
+   "subject": "final_ponte",
+   "path": [],
+   "evidence": [],
+   "dismissed": false,
+   "id": "a1ad11f94e"
+  }
+ ],
+ "stats": {
+  "requests": 0,
+  "invalid_json": 0,
+  "facts": 0,
+  "ungrounded": 0,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "latency_s": 0,
+  "models_used": [],
+  "dates": []
+ },
+ "graph": {
+  "nodes": {
+   "start": {
+    "text": "\"O noturno da serra saiu com sete passageiros e vinte minutos de atraso. Baltazar, o chefe do trem, furava bilhetes como quem assina sentenças.\"\n\"Agnes, aposentada da perícia, tinha prometido à filha que não ia se meter em nada.\"\nmenu:\n    \"Jantar no vagão-restaurante\":\n        jump restaurante\n    \"Procurar a sua cabine\":\n        jump cabine",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 6
+   },
+   "restaurante": {
+    "text": "\"O coronel Prado devolveu o chá pela terceira vez.\"\ncp \"Morno! Nesta companhia até o incêndio seria morno!\"\n\"Na mesa ao lado, uma moça pálida chamada Miriam levava a mão ao peito a cada solavanco.\"\nmr \"É só o coração. Ele não gosta de serra.\"\njump corredor",
+    "speakers": [
+     "Coronel Prado",
+     "Miriam"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 15
+   },
+   "cabine": {
+    "text": "\"A cabine sete era estreita e já tinha dona: uma moça pálida, Miriam, que se desculpou pela confusão e saiu.\"\n\"No banco ficou um vidrinho de gotas para o coração. Agnes o guardou na bolsa para devolver assim que a visse.\"\n\"Pela parede, ouvia-se o coronel Prado reclamar do chá.\"\njump corredor",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 22
+   },
+   "corredor": {
+    "text": "\"Às duas da manhã, Baltazar bateu na porta de Agnes. Segurava o quepe com as duas mãos.\"\nba \"A senhora entende dessas coisas. É o coronel.\"\n\"Prado estava recostado no leito, com a xícara ainda morna no pires. Agnes fechou-lhe os olhos e puxou o lençol até em cima.\"\nag \"Ninguém mais toma chá neste trem.\"\nmenu:\n    \"Revistar o vagão de bagagens\":\n        jump bagageiro\n    \"Tomar ar na plataforma\":\n        jump plataforma",
+    "speakers": [
+     "Agnes",
+     "Baltazar"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 28
+   },
+   "bagageiro": {
+    "text": "\"Na mala do coronel havia um gravador de rolo, com uma etiqueta da véspera. Agnes apertou o botão.\"\ncp \"Se ouvirem isto, é porque ela embarcou. Não confiem na moça. Nem no homem do quepe.\"\n\"A fita estalou e terminou. Agnes deixou o gravador onde estava e fechou a mala.\"\njump vagao_leito",
+    "speakers": [
+     "Coronel Prado"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 39
+   },
+   "plataforma": {
+    "text": "\"Na plataforma, o vento cortava. Baltazar fumava de costas para ela.\"\nba \"Vinte e dois anos de linha. O coronel mandou demitir meu irmão, sabia?\"\nag \"Não sabia. Agora sei.\"\njump vagao_leito",
+    "speakers": [
+     "Agnes",
+     "Baltazar"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 45
+   },
+   "vagao_leito": {
+    "text": "\"Um baque no vagão-leito. Miriam tinha caído entre as poltronas, com os lábios roxos.\"\n\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua. Esperou. A cor foi voltando, devagar.\"\nmr \"A senhora não devia ter me ajudado.\"\n\"O trem começava a descer. Dava tempo de puxar o freio na próxima parada.\"\nmenu:\n    \"Mandar parar o trem\":\n        jump estacao\n    \"Deixar que chegue à capital\":\n        jump final_capital",
+    "speakers": [
+     "Miriam"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 51
+   },
+   "estacao": {
+    "text": "\"Parou numa estação sem nome, coberta de neblina. Baltazar mandou descer todo mundo para a contagem.\"\n\"Agnes percorreu a fila com a lanterna do chefe do trem: um padre, duas irmãs, Miriam enrolada na manta. O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"\nag \"Alguém aqui não comprou bilhete para a volta.\"\njump final_neblina",
+    "speakers": [
+     "Agnes"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": false,
+    "falls_through": false,
+    "line": 62
+   },
+   "final_neblina": {
+    "text": "\"Quando a neblina abriu, o quepe de Baltazar estava pendurado no gancho da plataforma, e Baltazar não estava em parte alguma.\"\n\"Agnes pendurou a lanterna ao lado do quepe. Prometera não se meter, e de certa forma tinha cumprido.\"\nreturn",
+    "speakers": [],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 68
+   },
+   "final_capital": {
+    "text": "\"Na capital, Miriam esperou que todos descessem.\"\nmr \"Ele expulsou meus pais da terra deles. Eu só pus açúcar no chá. O açúcar era meu.\"\n\"Agnes chamou o guarda, mas antes lhe comprou um café com leite.\"\nreturn",
+    "speakers": [
+     "Miriam"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 73
+   },
+   "final_ponte": {
+    "text": "\"No meio da ponte, o trem parou por conta própria. Lá embaixo, o rio não se via, só se ouvia.\"\nba \"Fim da linha, dona Agnes.\"\n\"Ela olhou o relógio. Pela primeira vez em vinte e dois anos, o noturno estava na hora.\"\nreturn",
+    "speakers": [
+     "Baltazar"
+    ],
+    "flag_sets": {},
+    "flag_checks": [],
+    "is_ending": true,
+    "falls_through": false,
+    "line": 79
+   }
+  },
+  "edges": [
+   {
+    "from": "start",
+    "to": "restaurante",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Jantar no vagão-restaurante",
+    "line": 11
+   },
+   {
+    "from": "start",
+    "to": "cabine",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Procurar a sua cabine",
+    "line": 13
+   },
+   {
+    "from": "restaurante",
+    "to": "corredor",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 20
+   },
+   {
+    "from": "cabine",
+    "to": "corredor",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 26
+   },
+   {
+    "from": "corredor",
+    "to": "bagageiro",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Revistar o vagão de bagagens",
+    "line": 35
+   },
+   {
+    "from": "corredor",
+    "to": "plataforma",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Tomar ar na plataforma",
+    "line": 37
+   },
+   {
+    "from": "bagageiro",
+    "to": "vagao_leito",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 43
+   },
+   {
+    "from": "plataforma",
+    "to": "vagao_leito",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 49
+   },
+   {
+    "from": "vagao_leito",
+    "to": "estacao",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Mandar parar o trem",
+    "line": 58
+   },
+   {
+    "from": "vagao_leito",
+    "to": "final_capital",
+    "type": "choice",
+    "condition": null,
+    "choice_text": "Deixar que chegue à capital",
+    "line": 60
+   },
+   {
+    "from": "estacao",
+    "to": "final_neblina",
+    "type": "jump",
+    "condition": null,
+    "choice_text": null,
+    "line": 66
+   }
+  ],
+  "start": "start"
+ },
+ "states": {}
+}

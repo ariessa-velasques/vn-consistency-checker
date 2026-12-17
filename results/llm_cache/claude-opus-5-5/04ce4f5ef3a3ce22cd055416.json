@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Comemos no sofá, eu e Murilo\"},{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":72,\"evidence\":\"Vai ser a gente indo embora, um dia.\"},{\"character\":\"Bel\",\"mode\":\"physical\",\"line\":73,\"evidence\":\"Vai. Passa a canela.\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"protagonista\",\"emotion\":\"carinho\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":71,\"evidence\":\"debaixo do mesmo cobertor de sempre\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 237,
+ "input_tokens": 3510,
+ "cli_cost_usd": 0.0131872,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.55,
+ "date": "2026-12-17T02:21:04+00:00",
+ "cost_usd": 0.01878
+}

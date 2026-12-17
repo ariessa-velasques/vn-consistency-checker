@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E9\", \"node\": \"barranco\", \"subject\": \"Damião\", \"message\": \"No caminho da galeria Damião morre no desabamento, mas a passagem barranco o mostra vivo garimpando, assumindo apenas o ramo da escora.\", \"evidence\": [\"Quando abriram passagem, já era tarde para Damião. Elza lhe pôs o chapéu no peito.\", \"Damião enfiou a bateia na lama, girou devagar e assobiou\"]}]}",
+ "output_tokens": 170,
+ "input_tokens": 2983,
+ "cli_cost_usd": 0.027256000000000002,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.64,
+ "date": "2026-12-17T02:08:50+00:00",
+ "cost_usd": 0.015332
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\": [{\"character\": \"Iara\", \"mode\": \"physical\", \"line\": 49, \"evidence\": \"São iguais às minhas. Será que eu já passei por aqui?\"}], \"life_status\": [], \"locations\": [], \"emotions\": [], \"resolutions\": [], \"objects\": []}",
+ "output_tokens": 507,
+ "input_tokens": 2463,
+ "cli_cost_usd": 0.00047096999999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.15,
+ "date": "2026-12-17T02:16:44+00:00",
+ "cost_usd": 0.0004998
+}

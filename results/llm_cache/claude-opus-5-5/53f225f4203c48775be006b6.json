@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Rosana\",\"mode\":\"physical\",\"line\":34,\"evidence\":\"Rosana bateu o último no canto que tinha treinado\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Rosana\",\"emotion\":\"euforia\",\"valence\":\"positive\",\"intensity\":\"strong\",\"line\":35,\"evidence\":\"Final! A gente está na final!\"}],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 150,
+ "input_tokens": 2303,
+ "cli_cost_usd": 0.010768999999999999,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.36,
+ "date": "2026-12-17T02:09:15+00:00",
+ "cost_usd": 0.012212
+}

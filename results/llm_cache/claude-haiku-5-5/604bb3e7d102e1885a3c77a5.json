@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"Murilo\",\"mode\":\"physical\",\"line\":31,\"evidence\":\"Murilo pôs o dinheiro na mesa\"},{\"character\":\"Bel\",\"mode\":\"physical\",\"line\":33,\"evidence\":\"Desculpa pelo ladrão\"}],\"life_status\":[],\"locations\":[],\"emotions\":[{\"character\":\"Bel\",\"emotion\":\"raiva\",\"valence\":\"negative\",\"intensity\":\"strong\",\"line\":33,\"evidence\":\"O resto eu mantenho.\"},{\"character\":\"Bel\",\"emotion\":\"alegria\",\"valence\":\"positive\",\"intensity\":\"mild\",\"line\":34,\"evidence\":\"Ele riu, eu ri\"},{\"character\":\"Murilo\",\"emotion\":\"arrependimento\",\"valence\":\"negative\",\"intensity\":\"mild\",\"line\":32,\"evidence\":\"Desculpa, Bel, de verdade.\"}],\"resolutions\":[{\"character\":\"Bel\",\"line\":34,\"evidence\":\"Ele riu, eu ri\"}],\"objects\":[]}",
+ "output_tokens": 1930,
+ "input_tokens": 3606,
+ "cli_cost_usd": 0.0012079600000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.82,
+ "date": "2026-12-17T02:23:23+00:00",
+ "cost_usd": 0.0013256
+}

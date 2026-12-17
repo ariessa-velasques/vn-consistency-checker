@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"intervalo\", \"subject\": \"emprestou_caderno\", \"message\": \"A flag emprestou_caderno é atribuída mas nunca é lida em nenhuma condição.\", \"evidence\": [\"$ emprestou_caderno = True\"]}, {\"category\": \"E8\", \"node\": \"patio\", \"subject\": \"Caio\", \"message\": \"Logo após Caio dizer que não quer nem ouvir a voz de Nina, ele a procura e dança com ela alegremente sem qualquer reconciliação ou passagem de tempo narrada.\", \"evidence\": [\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\", \"Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.\"]}, {\"category\": \"E7\", \"node\": \"formatura\", \"subject\": \"Bia\", \"message\": \"Bia se mudou com a família para Manaus e reaparece na formatura ajudando Nina com a beca sem retorno narrado.\", \"evidence\": [\"a família inteira ia morar em Manaus\", \"Bia prendeu tudo com dois grampos e me virou para o espelho.\"]}]}",
+ "output_tokens": 403,
+ "input_tokens": 3841,
+ "cli_cost_usd": 0.028328,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.34,
+ "date": "2026-12-17T02:12:41+00:00",
+ "cost_usd": 0.023424
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":70,\"evidence\":\"Desci os quatro degraus que faltavam\"},{\"character\":\"Duda\",\"mode\":\"physical\",\"line\":71,\"evidence\":\"Duda ainda chama o meu nome\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 813,
+ "input_tokens": 3521,
+ "cli_cost_usd": 0.00063246,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 8.26,
+ "date": "2026-12-17T02:22:50+00:00",
+ "cost_usd": 0.0007586
+}

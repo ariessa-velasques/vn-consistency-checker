@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"ferreiro\",\"mode\":\"physical\",\"line\":17,\"evidence\":\"O ferreiro não tinha espada que prestasse\"},{\"character\":\"Cora\",\"mode\":\"physical\",\"line\":18,\"evidence\":\"Cora pendurou o sino na cintura\"}],\"life_status\":[],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[{\"name\":\"sino de cobre\",\"action\":\"acquire\",\"line\":18,\"evidence\":\"Cora pendurou o sino na cintura\"}]}",
+ "output_tokens": 180,
+ "input_tokens": 3492,
+ "cli_cost_usd": 0.011903200000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 5.89,
+ "date": "2026-12-17T02:19:15+00:00",
+ "cost_usd": 0.017568
+}

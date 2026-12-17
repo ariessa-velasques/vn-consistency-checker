@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":25,\"evidence\":\"apesar dos meus avisos sobre a alfândega\"},{\"character\":\"Rafael\",\"mode\":\"physical\",\"line\":26,\"evidence\":\"São três anos. Passa voando.\"},{\"character\":\"Dona Lourdes\",\"mode\":\"physical\",\"line\":27,\"evidence\":\"Dona Lourdes ficou olhando o painel até o voo sumir da lista\"}],\"life_status\":[],\"locations\":[{\"character\":\"Rafael\",\"to\":\"away\",\"place\":\"\",\"line\":27,\"evidence\":\"O avião subiu às dez e quarenta\"}],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 658,
+ "input_tokens": 3583,
+ "cli_cost_usd": 0.022191199999999998,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.9,
+ "date": "2026-12-17T02:19:29+00:00",
+ "cost_usd": 0.027492
+}

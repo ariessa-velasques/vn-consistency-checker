@@ -1,0 +1,16 @@
+{
+ "text": "{\n  \"characters_present\": [\n    {\"character\": \"Norma\", \"mode\": \"physical\", \"line\": 58, \"evidence\": \"Conversaram no convés, com a cidade acesa do outro lado da baía.\"},\n    {\"character\": \"Leônidas\", \"mode\": \"physical\", \"line\": 58, \"evidence\": \"Conversaram no convés, com a cidade acesa do outro lado da baía.\"}\n  ],\n  \"life_status\": [],\n  \"locations\": [],\n  \"emotions\": [],\n  \"resolutions\": [],\n  \"objects\": []\n}",
+ "output_tokens": 1097,
+ "input_tokens": 2507,
+ "cli_cost_usd": 0.0007747700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 10.21,
+ "date": "2026-12-17T02:17:12+00:00",
+ "cost_usd": 0.0007992
+}
