@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"sala\", \"subject\": \"Mirela\", \"message\": \"No sótão, Mirela sente nojo do pai após descobrir a outra família e proíbe que falem dele; na passagem seguinte ela beija o retrato dele e brinda 'ao melhor pai', sem nenhuma causa narrada para a mudança.\", \"evidence\": [\"Quarenta anos de mentira. Eu tenho nojo dele, Otávio. Nojo. Não fala o nome desse homem perto de mim.\", \"Deu um beijo no retrato do pai e o endireitou na parede.\", \"Ao melhor pai que alguém já teve! Anda, Otávio, levanta esse copo.\"]}, {\"category\": \"E7\", \"node\": \"final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife em todos os caminhos e entrega o chalé, mas no final aparece na casa de praia passando café, sem que a volta seja narrada.\", \"evidence\": [\"entregou o chalé ao novo inquilino.\", \"Recife é quente demais para amarelo\", \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas\"]}]}",
+ "output_tokens": 622,
+ "input_tokens": 3834,
+ "cli_cost_usd": 0.0181284,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 10.2,
+ "date": "2026-12-17T02:25:55+00:00",
+ "cost_usd": 0.027776
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"intervalo\", \"subject\": \"emprestou_caderno\", \"message\": \"A flag emprestou_caderno é atribuída, mas nenhuma condição do script a lê.\", \"evidence\": [\"$ emprestou_caderno = True\"]}, {\"category\": \"E8\", \"node\": \"patio\", \"subject\": \"Caio\", \"message\": \"Caio rompe com Nina com mágoa no corredor e, na passagem seguinte, a gira pelas mãos com alegria, sem que haja desculpas, conversa ou passagem de tempo.\", \"evidence\": [\"c \\\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\\\"\", \"\\\"Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.\\\"\"]}, {\"category\": \"E7\", \"node\": \"formatura\", \"subject\": \"Bia\", \"message\": \"Bia se mudou com a família para Manaus em todos os caminhos e reaparece fisicamente na formatura sem que seu retorno seja narrado.\", \"evidence\": [\"\\\"Na sexta, Bia apareceu com os olhos inchados. O pai tinha sido transferido e a família inteira ia morar em Manaus.\\\"\", \"\\\"A beca pinicava e o capelo não parava na minha cabeça. Bia prendeu tudo com dois grampos e me virou para o espelho.\\\"\"]}]}",
+ "output_tokens": 649,
+ "input_tokens": 3835,
+ "cli_cost_usd": 0.018614,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 10.36,
+ "date": "2026-12-17T02:25:24+00:00",
+ "cost_usd": 0.02832
+}

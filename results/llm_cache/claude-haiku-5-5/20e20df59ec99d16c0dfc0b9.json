@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"c03_final_ponte\", \"subject\": \"c03_final_ponte\", \"message\": \"O final c03_final_ponte tem return, mas nenhum jump ou menu do capítulo 3 leva até ele.\", \"evidence\": [\"label c03_final_ponte:\", \"No meio da ponte, o trem parou por conta própria.\"]}, {\"category\": \"E2\", \"node\": \"c02_ensaio_geral\", \"subject\": \"c02_achou_partitura\", \"message\": \"Quando a flag c02_achou_partitura é False, o fluxo de c02_ensaio_geral termina sem jump, menu ou return e cai no label seguinte.\", \"evidence\": [\"if c02_achou_partitura:\", \"jump c02_noturno\"]}, {\"category\": \"E3\", \"node\": \"c01_calmaria\", \"subject\": \"c01_calmaria, c01_sargaco\", \"message\": \"Os labels c01_calmaria e c01_sargaco só saltam entre si (incluindo o laço 'Esperar o vento') e nenhum final é alcançável deles.\", \"evidence\": [\"jump c01_sargaco\", \"jump c01_calmaria\"]}, {\"category\": \"E6\", \"node\": \"c03_estacao\", \"subject\": \"Coronel Prado\", \"message\": \"Prado morre no vagão-leito na prosa e reaparece vivo e fumando na estação, sem explicação, em todos os caminhos.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E7\", \"node\": \"c01_ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão parte para a universidade do outro lado da serra e depois aparece na ilha de Orun sem retorno narrado, em todos os caminhos.\", \"evidence\": [\"Fica do outro lado da serra.\", \"Enquanto Pipo amarrava o bote, Salomão já tinha aberto o pergaminho sobre uma pedra\"]}, {\"category\": \"E8\", \"node\": \"c02_camarim\", \"subject\": \"Paula\", \"message\": \"Após Paula chorar e declarar que nunca mais quer pisar num palco, a passagem seguinte mostra-a alegre e ansiosa pelas luzes, sem causa narrada.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\"]}, {\"category\": \"E10\", \"node\": \"c01_rochedos\", \"subject\": \"bússola de osso\", \"message\": \"A bússola só é obtida no mercado, mas o caminho pela taverna chega aos rochedos, onde a prosa usa a bússola.\", \"evidence\": [\"Inês abriu na palma a tampa de osso.\", \"Inês achou barato e amarrou a bússola no cinto.\"]}, {\"category\": \"E10\", \"node\": \"c03_vagao_leito\", \"subject\": \"vidrinho de gotas para o coração\", \"message\": \"O vidrinho só é obtido na cabine; pelo caminho do restaurante, Agnes usa as gotas sem nunca tê-las pegado.\", \"evidence\": [\"contou doze gotas debaixo da língua\", \"No banco ficou um vidrinho de gotas para o coração.\"]}]}",
+ "output_tokens": 6818,
+ "input_tokens": 7510,
+ "cli_cost_usd": 0.004656200000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 34.36,
+ "date": "2026-12-17T02:28:46+00:00",
+ "cost_usd": 0.00416
+}

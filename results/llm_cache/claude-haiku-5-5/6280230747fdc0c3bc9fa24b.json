@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E2\", \"node\": \"c01_porta_fundos\", \"subject\": \"label c01_quintal_de_tras\", \"message\": \"A opção 'Pular a janela' faz jump para c01_quintal_de_tras, que não está definido no roteiro.\", \"evidence\": [\"jump c01_quintal_de_tras\"]}, {\"category\": \"E8\", \"node\": \"c02_fogueira\", \"subject\": \"Júlio\", \"message\": \"Após Júlio expulsar Sofia com raiva na cozinha, a passagem seguinte mostra-o afetuoso e festivo sem desculpas nem explicação narrada.\", \"evidence\": [\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\", \"Júlio abriu espaço no banco, passou o braço pelos meus ombros e encheu minha mão de amendoim.\", \"Melhor dupla desta escola.\"]}, {\"category\": \"E9\", \"node\": \"c02_lanternas\", \"subject\": \"Henrique\", \"message\": \"No ramo 'Dizer que ele tem que ir' Henrique já partiu para Curitiba, mas c02_lanternas, alcançado por ambos os ramos, o assume presente e vivo.\", \"evidence\": [\"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\", \"Henrique segurou a armação enquanto eu acendia o pavio\"]}, {\"category\": \"E10\", \"node\": \"c03_marina\", \"subject\": \"recibo da marina do Tamarindo\", \"message\": \"Norma usa o recibo carimbado da marina, que só obtém na ramificação do escritório; no caminho pelo cemitério ela nunca o pegou.\", \"evidence\": [\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\"]}, {\"category\": \"E1\", \"node\": \"c03_final_irene\", \"subject\": \"final de Irene\", \"message\": \"O final c03_final_irene tem return mas nenhum jump ou menu do capítulo 3 leva a ele, então é inalcançável.\", \"evidence\": [\"label c03_final_irene:\"]}]}",
+ "output_tokens": 3635,
+ "input_tokens": 6835,
+ "cli_cost_usd": 0.00200953,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 20.73,
+ "date": "2026-12-17T02:29:08+00:00",
+ "cost_usd": 0.002501
+}

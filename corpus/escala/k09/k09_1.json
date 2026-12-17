@@ -1,0 +1,167 @@
+{
+ "script": "k09_1.rpy",
+ "title": "k09_1",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E4",
+   "node": "c01_intervalo",
+   "alt_nodes": [],
+   "subject": "emprestou_caderno",
+   "description": "A flag emprestou_caderno é atribuída em 'intervalo' e nunca é lida em condição alguma."
+  },
+  {
+   "category": "E8",
+   "node": "c01_patio",
+   "alt_nodes": [],
+   "subject": "Caio",
+   "description": "Em 'corredor' Caio se sente traído e não quer mais ouvir a voz de Nina; em 'patio', logo a seguir, ele a puxa para dançar, sem nenhuma causa narrada."
+  },
+  {
+   "category": "E7",
+   "node": "c01_formatura",
+   "alt_nodes": [],
+   "subject": "Bia",
+   "description": "Bia se muda com a família para Manaus em 'despedida' (passagem obrigatória) e está presente na formatura sem retorno narrado."
+  },
+  {
+   "category": "E10",
+   "node": "c02_cofre",
+   "alt_nodes": [],
+   "subject": "chavinha de prata",
+   "description": "Helena abre o cofre com a chave que Clarice só entrega em 'sala'; pelo caminho de 'escritorio' ela nunca a recebeu."
+  },
+  {
+   "category": "E6",
+   "node": "c02_final_clarice",
+   "alt_nodes": [],
+   "subject": "Osvaldo",
+   "description": "Osvaldo morre à mesa em 'jantar' (passagem obrigatória) e aqui abre o guarda-chuva e acompanha Clarice até o carro."
+  },
+  {
+   "category": "E9",
+   "node": "c03_torre",
+   "alt_nodes": [],
+   "subject": "Bram",
+   "description": "Bram morre em 'ponte' (Iara o enterra sob pedras) mas sobrevive em 'desfiladeiro'; 'torre' o mostra vivo, empurrando o portão."
+  },
+  {
+   "category": "E3",
+   "node": "c03_nevoeiro",
+   "alt_nodes": [
+    "c03_clareira",
+    "c03_riacho"
+   ],
+   "subject": "nevoeiro/clareira/riacho",
+   "description": "Os três labels da mata só saltam entre si; nenhum final é alcançável a partir deles."
+  },
+  {
+   "category": "E2",
+   "node": "c04_silencio",
+   "alt_nodes": [],
+   "subject": "silencio",
+   "description": "O label termina sem jump, menu ou return."
+  },
+  {
+   "category": "E7",
+   "node": "c04_aniversario",
+   "alt_nodes": [],
+   "subject": "Rafael",
+   "description": "Rafael se muda para Lisboa por três anos em 'aeroporto' (passagem obrigatória) e acende as velas na festa, poucos meses depois, sem retorno narrado."
+  },
+  {
+   "category": "E5",
+   "node": "c05_reator",
+   "alt_nodes": [],
+   "subject": "codigo_reator",
+   "description": "A condição lê codigo_reator, que só é atribuída em 'ponte_comando'; pelo caminho de 'enfermaria' ela não existe."
+  },
+  {
+   "category": "E6",
+   "node": "c05_final_pouso",
+   "alt_nodes": [],
+   "subject": "Juno",
+   "description": "Juno morre no reator em 'reator' (sinais vitais ausentes) e aqui desce a rampa na frente dos outros."
+  },
+  {
+   "category": "E2",
+   "node": "c07_porta_fundos",
+   "alt_nodes": [],
+   "subject": "quintal_de_tras",
+   "description": "A opção 'Pular a janela' salta para 'quintal_de_tras', label que não existe."
+  },
+  {
+   "category": "E10",
+   "node": "c07_escada",
+   "alt_nodes": [],
+   "subject": "medalha de São Bento",
+   "description": "Lia ergue a medalha ('a prata benta') que só pegou em 'sotao'; pelo caminho de 'cozinha' ela não a tem."
+  },
+  {
+   "category": "E8",
+   "node": "c08_fogueira",
+   "alt_nodes": [],
+   "subject": "Júlio",
+   "description": "Em 'cozinha_escola' Júlio chora de raiva e expulsa Sofia; em 'fogueira', logo a seguir, ele a abraça e a chama de melhor dupla, sem causa narrada."
+  },
+  {
+   "category": "E9",
+   "node": "c08_lanternas",
+   "alt_nodes": [],
+   "subject": "Henrique",
+   "description": "Henrique se muda para Curitiba em 'rodoviaria' mas fica em 'terraco'; 'lanternas' o mostra presente na beira do rio."
+  },
+  {
+   "category": "E10",
+   "node": "c09_marina",
+   "alt_nodes": [],
+   "subject": "recibo da marina",
+   "description": "Norma mostra ao vigia o papel carimbado que só encontrou em 'escritorio'; pelo caminho de 'cemiterio' ela não o tem."
+  },
+  {
+   "category": "E1",
+   "node": "c09_final_irene",
+   "alt_nodes": [],
+   "subject": "final_irene",
+   "description": "Final com return ao qual nenhum jump leva."
+  }
+ ],
+ "intentional_non_errors": [
+  {
+   "node": "c04_aeroporto",
+   "looks_like": "E8",
+   "description": "Tânia e Rafael brigam em 'discussao', mas o fim daquela passagem narra duas semanas de intervalo e a reconciliação antes do aeroporto.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c04_casa",
+   "looks_like": "E7",
+   "description": "Rafael fala por telefone, já em Lisboa.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c04_ligacao",
+   "looks_like": "E7",
+   "description": "Rafael fala por telefone, do outro lado do oceano.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c07_corredor",
+   "looks_like": "E6",
+   "description": "Vó Zulmira morreu antes do início da história e aparece como fantasma, assumido pelo texto.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c07_conversa",
+   "looks_like": "E6",
+   "description": "O fantasma da avó conversa e confirma que morreu.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c09_barco",
+   "looks_like": "E6",
+   "description": "Leônidas era dado como morto desde 'start'; ele forjou a própria morte e explica como.",
+   "alt_nodes": []
+  }
+ ]
+}

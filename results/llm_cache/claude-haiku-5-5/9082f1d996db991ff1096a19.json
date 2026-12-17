@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E9\", \"node\": \"trilha\", \"subject\": \"Tomé\", \"message\": \"No caminho pelo lago, Tomé morre afogado e fica no barracão, mas na trilha ele aparece vivo e andando à frente do grupo; no caminho pela cabana ele está vivo, então a passagem assume só um dos estados.\", \"evidence\": [\"Nós o deixamos no barracão dos barcos, enrolado num cobertor.\", \"Tomé ia na frente, chutando pedrinhas e conferindo a tela a cada curva.\"]}, {\"category\": \"E6\", \"node\": \"capela\", \"subject\": \"Valter\", \"message\": \"Valter morre ao cair do mirante, que todos os caminhos atravessam, e reaparece vivo e ofegante na capela sem explicação.\", \"evidence\": [\"o segundo não tinha chão.\", \"Valter arrastou o banco mais pesado contra a porta e encostou as costas nele, ofegante.\"]}, {\"category\": \"E4\", \"node\": \"cabana\", \"subject\": \"ouviu_assobio\", \"message\": \"A flag ouviu_assobio é atribuída em cabana e também em mirante, mas nunca é lida em nenhuma condição; no script não há nenhum if que a consulte.\", \"evidence\": [\"$ ouviu_assobio = True\"]}]}",
+ "output_tokens": 2571,
+ "input_tokens": 3632,
+ "cli_cost_usd": 0.0014453099999999998,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 17.07,
+ "date": "2026-12-17T02:27:11+00:00",
+ "cost_usd": 0.0016487000000000001
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"nevoeiro\", \"subject\": \"nevoeiro, clareira, riacho\", \"message\": \"Os labels nevoeiro, clareira e riacho só saltam entre si (nevoeiro→clareira/riacho, clareira→nevoeiro, riacho→clareira), e nenhum deles alcança um final, então o jogador fica preso nesse ciclo sem saída.\", \"evidence\": [\"jump nevoeiro\", \"jump clareira\", \"jump riacho\"]}, {\"category\": \"E9\", \"node\": \"torre\", \"subject\": \"Bram\", \"message\": \"No caminho pela ponte Bram morre (a ponte é cortada com ele), mas no caminho pelo desfiladeiro ele segue vivo; ambos chegam a torre, que o trata como presente e vivo.\", \"evidence\": [\"A ponte foi embora com os cavaleiros e com ele.\", \"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"]}]}",
+ "output_tokens": 1471,
+ "input_tokens": 3653,
+ "cli_cost_usd": 0.0008960900000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 11.92,
+ "date": "2026-12-17T02:26:51+00:00",
+ "cost_usd": 0.0011007999999999999
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"reator\", \"subject\": \"codigo_reator\", \"message\": \"A condição lê codigo_reator, mas essa flag só é atribuída em ponte_comando; pelo caminho start → enfermaria → corredor → reator ela nunca foi definida e não há default.\", \"evidence\": [\"if codigo_reator:\"]}, {\"category\": \"E6\", \"node\": \"final_pouso\", \"subject\": \"Juno\", \"message\": \"Juno morre no reator (sinais vitais ausentes, luva escorrega) em todos os caminhos e reaparece vivo e agindo no final de pouso sem explicação.\", \"evidence\": [\"Sinais vitais do engenheiro: ausentes. Vou parar de contar, se a senhora permitir.\", \"Juno foi na frente, testando o chão com a ponta da bota, e se abaixou para pegar um punhado de terra.\"]}]}",
+ "output_tokens": 2294,
+ "input_tokens": 3592,
+ "cli_cost_usd": 0.0013071699999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 15.18,
+ "date": "2026-12-17T02:26:15+00:00",
+ "cost_usd": 0.0015062
+}

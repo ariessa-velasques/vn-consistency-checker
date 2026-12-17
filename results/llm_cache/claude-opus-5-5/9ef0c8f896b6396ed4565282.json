@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_ponte\", \"subject\": \"final_ponte\", \"message\": \"Nenhum jump em todo o script leva ao label final_ponte, então esse final nunca é alcançado a partir de start.\", \"evidence\": [\"label final_ponte:\", \"L80: \\\"No meio da ponte, o trem parou por conta própria.\\\"\"]}, {\"category\": \"E6\", \"node\": \"estacao\", \"subject\": \"Coronel Prado\", \"message\": \"O coronel morre no corredor (Agnes fecha-lhe os olhos), mas na estação aparece vivo, fumando e olhando o relógio, em todos os caminhos e sem explicação.\", \"evidence\": [\"L31: \\\"Prado estava recostado no leito, com a xícara ainda morna no pires. Agnes fechou-lhe os olhos e puxou o lençol até em cima.\\\"\", \"L64: \\\"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\\\"\"]}, {\"category\": \"E10\", \"node\": \"vagao_leito\", \"subject\": \"gotas para o coração\", \"message\": \"Agnes administra as gotas, mas só as obtém no caminho da cabine; quem passa pelo restaurante nunca as recebeu.\", \"evidence\": [\"L24: \\\"No banco ficou um vidrinho de gotas para o coração. Agnes o guardou na bolsa\\\"\", \"L53: \\\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\\\"\"]}]}",
+ "output_tokens": 655,
+ "input_tokens": 3909,
+ "cli_cost_usd": 0.018779999999999998,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 9.73,
+ "date": "2026-12-17T02:25:38+00:00",
+ "cost_usd": 0.028736
+}

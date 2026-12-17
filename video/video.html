@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:#113c43;color:#fff;font:30px/1.35 Figtree}
+.s{position:absolute;inset:0;padding:60px 80px;display:none}.s.on{display:block}
+h1{font-size:54px;line-height:1.1;margin:0 0 30px;font-weight:800}
+.light{background:#fff;color:#12292d}
+#s1 svg{position:absolute;left:140px;top:0;width:1000px}
+.node{position:absolute;width:150px;height:46px;border-radius:8px;background:#fff;color:#12292d;font-size:20px;font-weight:600;display:grid;place-items:center}
+.col{position:absolute;top:210px;width:330px}.col h2{font-size:32px;margin:0 0 14px;border-top:8px solid #00b894;padding-top:14px}
+.col div{background:#0b2a2f;border-radius:8px;padding:16px;font:26px/1.5 'JetBrains Mono'}
+#s4{padding:0}#s4 .w{position:absolute;inset:0;overflow:hidden}#s4 img{position:absolute;width:1280px;transform-origin:0 0}
+.bar{display:grid;grid-template-columns:420px 1fr;align-items:center;margin-bottom:30px;font-size:34px}.bar span{display:flex;align-items:center;gap:20px;font-size:52px;font-weight:800}.bar i{height:76px;background:#9db3b4;border-radius:0 8px 8px 0}.bar.k i{background:#e8503f}
+li{margin-bottom:26px;font-size:36px}ul{padding-left:40px}
+</style></head><body>
+<div class="s" id="s1" style="background:#0b2a2f">{{scene}}</div>
+<div class="s" id="s2"><h1>Cada escolha abre novos caminhos</h1><svg width="1120" height="520" id="tree"></svg></div>
+<div class="s" id="s3"><h1>O modelo anota; o grafo confere</h1>
+<div class="col" style="left:80px"><h2>Roteiro</h2><div>“Nádia tirou o casaco e cobriu o rosto dele.”</div></div>
+<div class="col" style="left:475px"><h2>Fato anotado</h2><div>Valter: morto<br>cena: mirante<br>trecho: “cobriu o rosto dele”</div></div>
+<div class="col" style="left:870px"><h2>Outra cena</h2><div>Valter: presente<br>cena: capela<br>trecho: “arrastou o banco”</div></div></div>
+<div class="s" id="s4"><div class="w"><img src="{{demo}}" alt=""></div></div>
+<div class="s light" id="s5"><h1>Erros encontrados, de 32</h1>
+<div class="bar"><div>Só estrutura</div><span><i></i><b></b></span></div><div class="bar"><div>Grafo + LLM few-shot</div><span><i></i><b></b></span></div><div class="bar k"><div>LLM lendo tudo</div><span><i></i><b></b></span></div><p>18 roteiros curtos, claude-opus-5-5, uma execução</p></div>
+<div class="s" id="s6"><h1>Próximos passos</h1><ul><li>Levar o verificador ao editor do TCC</li><li>Testar um modelo local, sem internet</li><li>Avaliar com roteiros escritos por pessoas</li></ul><p style="position:absolute;bottom:50px">ariessa-velasques.github.io/vn-consistency-checker</p><p style="position:absolute;bottom:10px;font-size:20px">Narração com voz sintética. O corpus de teste foi escrito por IA e ainda não teve revisão humana.</p></div>
+<script>
+const NS='http://www.w3.org/2000/svg',T=document.getElementById('tree'),V=[{{tp}}];
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-(1-x)**3};
+const parts=[];(function grow(x,y,d,w){if(d>4)return;const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',15-d*1.5);c.setAttribute('fill',d===4&&x>560&&x<640?'#e8503f':'#fff');
+ if(d<4)for(const k of [-1,1]){const nx=x+k*w,ny=y+115,l=document.createElementNS(NS,'path');l.setAttribute('d',`M${x} ${y}C${x} ${y+60} ${nx} ${ny-60} ${nx} ${ny}`);l.setAttribute('stroke','#7fb0b3');l.setAttribute('stroke-width',4);l.setAttribute('fill','none');T.prepend(l);parts.push([l,d+.5]);grow(nx,ny,d+1,w/2)}
+ T.append(c);parts.push([c,d])})(560,30,0,270);
+function seek(n,t,dur){ // n: cena, t: segundos na cena
+  document.querySelectorAll('.s').forEach(s=>s.classList.toggle('on',s.id==='s'+n));const s=document.getElementById('s'+n),p=t/dur;
+  if(n===1){s.querySelector('svg').style.transform=`scale(${1+.06*p})`;const g=s.querySelector('g[opacity]'),o=ease((t-dur*.38)/1.2);g.style.opacity=o*.7;g.nextElementSibling.nextElementSibling;s.querySelector('path[stroke-dasharray]').style.opacity=o}
+  if(n===2)for(const [e,d] of parts)e.style.opacity=ease((t-.3-d*.8)/.6);
+  if(n===3)s.querySelectorAll('.col').forEach((c,i)=>{const o=ease((t-dur*(.12+i*.24))/.7);c.style.opacity=o;c.style.transform=`translateY(${(1-o)*30}px)`});
+  if(n===4){const k=ease((p-.22)/.25),b=ease((p-.62)/.15),z=1+.75*k,im=s.querySelector('img');
+    im.style.transform=`scale(${z}) translate(${-k*(70+b*475)}px,${-k*(205+b*385)}px)`}
+  if(n===5)s.querySelectorAll('.bar').forEach((r,i)=>{const o=ease((t-dur*[.2,.34,.58][i])/1);r.style.opacity=o;r.querySelector('i').style.width=V[i]*17*o+'px';r.querySelector('b').textContent=Math.round(V[i]*o)});
+  if(n===6)s.querySelectorAll('li').forEach((l,i)=>l.style.opacity=ease((t-dur*(.38+i*.17))/.6));
+}
+</script></body></html>

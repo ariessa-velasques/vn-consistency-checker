@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"c02_sala\", \"subject\": \"Mirela\", \"message\": \"Mirela diz ter nojo do pai depois de descobrir as cartas e, na passagem seguinte, beija o retrato dele e brinda a ele sem nenhuma causa narrada.\", \"evidence\": [\"Quarenta anos de mentira. Eu tenho nojo dele, Otávio. Nojo.\", \"Deu um beijo no retrato do pai e o endireitou na parede.\", \"Ao melhor pai que alguém já teve!\"]}, {\"category\": \"E7\", \"node\": \"c02_final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife, mas depois aparece servindo café na casa de praia sem que nenhum retorno seja narrado.\", \"evidence\": [\"Recife é quente demais para amarelo\", \"O ônibus das seis parou na estrada. Ela beijou a testa de cada um e subiu sem olhar para o mar.\", \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas\"]}, {\"category\": \"E5\", \"node\": \"c03_votacao\", \"subject\": \"c03_naomi_aliada\", \"message\": \"A condição do menu lê a variável c03_naomi_aliada, que não é atribuída em nenhum ponto do script nem tem default.\", \"evidence\": [\"\\\"Pedir que Naomi defenda a estufa\\\" if c03_naomi_aliada:\"]}, {\"category\": \"E9\", \"node\": \"c03_assembleia\", \"subject\": \"Ravi\", \"message\": \"A assembleia trata Ravi como morto, embora ele tenha sobrevivido no ramo em que a comporta foi aberta.\", \"evidence\": [\"Antes da pauta, um minuto pelo nosso colega Ravi, que o deserto levou.\", \"Abri. Entraram duas toneladas de poeira e, no meio delas, o Ravi, de joelhos.\"]}]}",
+ "output_tokens": 942,
+ "input_tokens": 6905,
+ "cli_cost_usd": 0.06362000000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.58,
+ "date": "2026-12-17T02:27:32+00:00",
+ "cost_usd": 0.04646
+}

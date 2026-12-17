@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E10\", \"node\": \"c01_escada\", \"subject\": \"medalha de São Bento\", \"message\": \"A medalha só é obtida em c01_sotao, mas pelo caminho da cozinha Lia a ergue na escada sem nunca tê-la pegado.\", \"evidence\": [\"Ergui a prata benta na altura do rosto e rezei o pedaço da oração que eu lembrava.\", \"Em cima das mantas estava a medalha de São Bento da vó, de prata, ainda com o cordão.\"]}, {\"category\": \"E9\", \"node\": \"c02_lanternas\", \"subject\": \"Henrique\", \"message\": \"No ramo da rodoviária Henrique se mudou para Curitiba, mas a cena das lanternas o coloca fisicamente presente na beira do rio.\", \"evidence\": [\"Henrique segurou a armação enquanto eu acendia o pavio, e o papel se encheu de luz.\", \"O ônibus saiu com onze minutos de atraso.\"]}, {\"category\": \"E8\", \"node\": \"c02_fogueira\", \"subject\": \"Júlio\", \"message\": \"Júlio expulsa Sofia chorando de raiva e, logo na passagem seguinte, a abraça e a elogia sem qualquer reconciliação narrada.\", \"evidence\": [\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\", \"Júlio abriu espaço no banco, passou o braço pelos meus ombros e encheu minha mão de amendoim.\"]}, {\"category\": \"E10\", \"node\": \"c03_marina\", \"subject\": \"recibo da marina\", \"message\": \"O recibo só é encontrado em c03_escritorio, mas pelo caminho do cemitério Norma o mostra ao vigia sem tê-lo obtido.\", \"evidence\": [\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\", \"Ela dobrou o recibo e o guardou na carteira.\"]}, {\"category\": \"E1\", \"node\": \"c03_final_irene\", \"subject\": \"Irene\", \"message\": \"Nenhum jump leva ao label c03_final_irene, que termina em return e por isso é um final inalcançável.\", \"evidence\": [\"Irene esperava na plataforma com duas passagens e um vestido amarelo.\"]}]}",
+ "output_tokens": 1096,
+ "input_tokens": 6808,
+ "cli_cost_usd": 0.0281486,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 13.51,
+ "date": "2026-12-17T02:28:07+00:00",
+ "cost_usd": 0.049152
+}

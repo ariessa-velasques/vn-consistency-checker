@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife e deixa o chalé antes da bifurcação, mas no final da rede ela aparece servindo café na casa de praia, sem retorno narrado, em todos os caminhos.\", \"evidence\": [\"entregou o chalé ao novo inquilino\", \"Recife é quente demais para amarelo\", \"Ela beijou a testa de cada um e subiu sem olhar para o mar.\", \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas, uma para cada mão estendida.\"]}, {\"category\": \"E8\", \"node\": \"sala\", \"subject\": \"Mirela\", \"message\": \"Logo após Mirela sentir nojo do pai e chorar ao rasgar as cartas, a passagem seguinte mostra-a cantarolando e brindando ao 'melhor pai', sem desculpa, conversa ou passagem de tempo narrada.\", \"evidence\": [\"Eu tenho nojo dele, Otávio. Nojo.\", \"Mirela veio cantarolando da cozinha com uma garrafa de vinho.\", \"Ao melhor pai que alguém já teve! Anda, Otávio, levanta esse copo.\"]}]}",
+ "output_tokens": 2511,
+ "input_tokens": 3856,
+ "cli_cost_usd": 0.00141812,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 16.15,
+ "date": "2026-12-17T02:26:28+00:00",
+ "cost_usd": 0.0016411
+}

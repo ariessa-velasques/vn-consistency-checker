@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"c01_aniversario\", \"subject\": \"Rafael\", \"message\": \"Rafael partiu para Lisboa por contrato de três anos e, dois meses depois, aparece fisicamente na festa da mãe sem que o retorno seja narrado, em todos os caminhos.\", \"evidence\": [\"Consegui o emprego em Lisboa. Contrato de três anos.\", \"Dois meses depois, setenta anos. A sala ficou pequena para tanto primo.\", \"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"]}, {\"category\": \"E5\", \"node\": \"c02_reator\", \"subject\": \"c02_codigo_reator\", \"message\": \"A condição lê c02_codigo_reator, que só é atribuída na ponte de comando e nunca no caminho pela enfermaria, e a variável não tem default.\", \"evidence\": [\"if c02_codigo_reator:\", \"$ c02_codigo_reator = True\"]}, {\"category\": \"E6\", \"node\": \"c02_final_pouso\", \"subject\": \"Juno\", \"message\": \"Juno morre no reator, em todos os caminhos, e depois aparece vivo e ativo no pouso sem explicação.\", \"evidence\": [\"Juno encostou a luva do outro lado do vidro, na altura da minha mão. Depois a luva escorregou.\", \"Sinais vitais do engenheiro: ausentes.\", \"Juno foi na frente, testando o chão com a ponta da bota, e se abaixou para pegar um punhado de terra.\"]}]}",
+ "output_tokens": 3826,
+ "input_tokens": 6823,
+ "cli_cost_usd": 0.0030228,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 20.53,
+ "date": "2026-12-17T02:28:32+00:00",
+ "cost_usd": 0.0025953
+}

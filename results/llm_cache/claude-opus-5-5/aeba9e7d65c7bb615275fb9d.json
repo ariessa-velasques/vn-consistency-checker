@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E2\", \"node\": \"silencio\", \"subject\": \"silencio\", \"message\": \"O label silencio termina sem jump, menu ou return.\", \"evidence\": [\"ta \\\"Já, mãe. Já jantou.\\\"\"]}, {\"category\": \"E7\", \"node\": \"aniversario\", \"subject\": \"Rafael\", \"message\": \"Rafael foi morar em Lisboa com contrato de três anos e, dois meses depois, está fisicamente na festa sem que seu retorno seja narrado em nenhum caminho.\", \"evidence\": [\"Consegui o emprego em Lisboa. Contrato de três anos.\", \"Dois meses depois, setenta anos.\", \"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"]}]}",
+ "output_tokens": 418,
+ "input_tokens": 3811,
+ "cli_cost_usd": 0.0139892,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 8.73,
+ "date": "2026-12-17T02:25:47+00:00",
+ "cost_usd": 0.023604
+}

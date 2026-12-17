@@ -1,0 +1,43 @@
+{
+ "script": "k03_4.rpy",
+ "title": "k03_4",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E8",
+   "node": "c02_sala",
+   "alt_nodes": [],
+   "subject": "Mirela",
+   "description": "Em 'sotao' Mirela descobre a vida dupla do pai, soluça e diz ter nojo dele; em 'sala', logo a seguir, beija o retrato e brinda ao melhor pai, sem causa narrada."
+  },
+  {
+   "category": "E7",
+   "node": "c02_final_rede",
+   "alt_nodes": [],
+   "subject": "Tia Celeste",
+   "description": "Tia Celeste vai morar em Recife em 'mare' (passagem obrigatória) e aqui passa o café na casa sem retorno narrado."
+  },
+  {
+   "category": "E9",
+   "node": "c03_assembleia",
+   "alt_nodes": [],
+   "subject": "Ravi",
+   "description": "Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso."
+  },
+  {
+   "category": "E5",
+   "node": "c03_votacao",
+   "alt_nodes": [],
+   "subject": "naomi_aliada",
+   "description": "A opção de menu lê naomi_aliada, variável que nunca é definida no script."
+  }
+ ],
+ "intentional_non_errors": [
+  {
+   "node": "c02_cozinha",
+   "looks_like": "E8",
+   "description": "Mirela rompe com Otávio em 'cartorio', mas aqui há pedido de perdão, conversa até o amanhecer e reconciliação narrada.",
+   "alt_nodes": []
+  }
+ ]
+}

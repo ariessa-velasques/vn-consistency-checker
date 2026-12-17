@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_ponte\", \"subject\": \"final_ponte\", \"message\": \"O final da ponte tem return, mas nenhum jump ou menu leva a ele a partir de start, então é inalcançável.\", \"evidence\": [\"No meio da ponte, o trem parou por conta própria. Lá embaixo, o rio não se via, só se ouvia.\"]}, {\"category\": \"E6\", \"node\": \"estacao\", \"subject\": \"Coronel Prado\", \"message\": \"O coronel Prado morre no corredor e, em todos os caminhos que chegam à estação, reaparece vivo e presente sem explicação.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E10\", \"node\": \"vagao_leito\", \"subject\": \"vidrinho de gotas para o coração\", \"message\": \"As gotas são usadas em Miriam, mas no caminho pelo restaurante o personagem nunca obteve o vidrinho.\", \"evidence\": [\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\"]}]}",
+ "output_tokens": 2941,
+ "input_tokens": 3933,
+ "cli_cost_usd": 0.0016336999999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 17.97,
+ "date": "2026-12-17T02:27:19+00:00",
+ "cost_usd": 0.0018637999999999999
+}

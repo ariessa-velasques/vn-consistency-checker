@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E2\", \"node\": \"c01_porta_fundos\", \"subject\": \"c01_quintal_de_tras\", \"message\": \"O menu salta para o label c01_quintal_de_tras, que não existe no roteiro.\", \"evidence\": [\"jump c01_quintal_de_tras\"]}, {\"category\": \"E1\", \"node\": \"c03_final_irene\", \"subject\": \"Irene\", \"message\": \"O final c03_final_irene termina em return, mas nenhum caminho a partir de start chega a ele, pois nenhum label faz jump para ele.\", \"evidence\": [\"c03_final_irene:\", \"return\"]}, {\"category\": \"E8\", \"node\": \"c02_fogueira\", \"subject\": \"Júlio\", \"message\": \"Júlio expulsa Sofia com raiva e, na passagem seguinte, a abraça e faz piada sem pedido de desculpas ou outra causa narrada.\", \"evidence\": [\"c02_jl \\\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\\\"\", \"c02_jl \\\"Melhor dupla desta escola. Quem discordar paga a próxima rodada!\\\"\"]}, {\"category\": \"E9\", \"node\": \"c02_lanternas\", \"subject\": \"Henrique\", \"message\": \"No ramo em que Henrique despachou as malas e partiu de ônibus, ele não volta, mas na passagem de convergência c02_lanternas ele aparece presente e ativo, assumindo um só dos estados.\", \"evidence\": [\"\\\"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\\\"\", \"\\\"Henrique segurou a armação enquanto eu acendia o pavio\\\"\"]}, {\"category\": \"E10\", \"node\": \"c03_marina\", \"subject\": \"recibo da marina do Tamarindo\", \"message\": \"A passagem usa o papel carimbado do recibo, que só é obtido no ramo do escritório e não no ramo do cemitério.\", \"evidence\": [\"\\\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\\\"\"]}]}",
+ "output_tokens": 3479,
+ "input_tokens": 6837,
+ "cli_cost_usd": 0.0028520999999999998,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 19.73,
+ "date": "2026-12-17T02:28:31+00:00",
+ "cost_usd": 0.0024232
+}

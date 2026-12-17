@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"c03_final_ponte\", \"subject\": \"c03_final_ponte\", \"message\": \"O final da ponte tem return, mas nenhum jump ou menu leva até ele a partir de start.\", \"evidence\": [\"label c03_final_ponte:\", \"\\\"No meio da ponte, o trem parou por conta própria. Lá embaixo, o rio não se via, só se ouvia.\\\"\"]}, {\"category\": \"E3\", \"node\": \"c01_calmaria\", \"subject\": \"calmaria/sargaço\", \"message\": \"Os labels c01_calmaria e c01_sargaco se encadeiam em um ciclo fechado, sem opção de saída que leve a algum final.\", \"evidence\": [\"menu:\\n    \\\"Mandar remar\\\":\\n        jump c01_sargaco\\n    \\\"Esperar o vento\\\":\\n        jump c01_calmaria\", \"jump c01_calmaria\"]}, {\"category\": \"E7\", \"node\": \"c01_ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão parte para a universidade de Montalvo e nunca há retorno narrado, mas aparece na ilha de Orun em todos os caminhos que chegam ali.\", \"evidence\": [\"\\\"Ele apertou a mão dela, entregou a Pipo o compasso velho e subiu ao lado do carroceiro. A Garça zarpou na maré da tarde.\\\"\", \"\\\"Enquanto Pipo amarrava o bote, Salomão já tinha aberto o pergaminho sobre uma pedra e riscava o contorno da praia, com a língua entre os dentes.\\\"\"]}, {\"category\": \"E10\", \"node\": \"c01_rochedos\", \"subject\": \"bússola de osso\", \"message\": \"A tampa de osso da bússola só é obtida no caminho do mercado, mas é usada em rochedos, que também é alcançado pelo caminho da taverna, onde ela não foi comprada.\", \"evidence\": [\"\\\"Inês abriu na palma a tampa de osso. A agulha tremeu, girou e foi acompanhando a passagem, que andava entre as pedras.\\\"\"]}, {\"category\": \"E8\", \"node\": \"c02_camarim\", \"subject\": \"Paula\", \"message\": \"Paula chora desesperada no bastidor por ter perdido o uso da mão e, na passagem seguinte, aparece rodopiando de alegria sem causa narrada.\", \"evidence\": [\"\\\"Acabou. Eu nunca mais quero pisar num palco.\\\"\", \"\\\"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\\\"\"]}, {\"category\": \"E10\", \"node\": \"c03_vagao_leito\", \"subject\": \"gotas para o coração\", \"message\": \"As gotas só são obtidas no caminho da cabine, mas são usadas no vagão-leito, que também é alcançado pelo caminho do restaurante, onde elas não foram pegas.\", \"evidence\": [\"\\\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua. Esperou. A cor foi voltando, devagar.\\\"\"]}, {\"category\": \"E6\", \"node\": \"c03_estacao\", \"subject\": \"Coronel Prado\", \"message\": \"Prado morre no corredor, com o chá no pires e os olhos fechados, e em todos os caminhos reaparece vivo na estação, batendo cinza de charuto, sem explicação.\", \"evidence\": [\"\\\"Prado estava recostado no leito, com a xícara ainda morna no pires. Agnes fechou-lhe os olhos e puxou o lençol até em cima.\\\"\", \"\\\"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\\\"\"]}]}",
+ "output_tokens": 7193,
+ "input_tokens": 7506,
+ "cli_cost_usd": 0.00379505,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 34.9,
+ "date": "2026-12-17T02:29:22+00:00",
+ "cost_usd": 0.0043471000000000004
+}

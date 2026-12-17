@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"calmaria\", \"subject\": \"grupo calmaria/sargaco\", \"message\": \"Os labels calmaria e sargaco se ligam entre si (calmaria → sargaco → calmaria, e calmaria → calmaria) sem nenhuma saída para um final.\", \"evidence\": [\"jump sargaco\", \"jump calmaria\", \"Esperar o vento\"]}, {\"category\": \"E7\", \"node\": \"ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão parte para Montalvo no cais, sem retorno narrado, mas aparece fisicamente na ilha em todos os caminhos que chegam ali.\", \"evidence\": [\"Fica do outro lado da serra\", \"subiu ao lado do carroceiro\", \"Salomão já tinha aberto o pergaminho sobre uma pedra\"]}, {\"category\": \"E10\", \"node\": \"rochedos\", \"subject\": \"bússola de osso\", \"message\": \"A bússola só é comprada no mercado; no caminho pela taverna o jogador nunca a obtém, mas ela é usada em rochedos.\", \"evidence\": [\"Inês abriu na palma a tampa de osso\", \"Custou o anel do primeiro marido\"]}]}",
+ "output_tokens": 2118,
+ "input_tokens": 3829,
+ "cli_cost_usd": 0.0012207799999999999,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 13.8,
+ "date": "2026-12-17T02:27:11+00:00",
+ "cost_usd": 0.0014419
+}

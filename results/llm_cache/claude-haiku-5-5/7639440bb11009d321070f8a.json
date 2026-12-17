@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"c03_votacao\", \"subject\": \"c03_naomi_aliada\", \"message\": \"A condição do menu lê a flag c03_naomi_aliada, que nunca é definida com default nem atribuída com $ em nenhum caminho.\", \"evidence\": [\"if c03_naomi_aliada:\"]}, {\"category\": \"E7\", \"node\": \"c02_final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife, entrega o chalé e vai embora sem retorno narrado, mas aparece no cenário principal no final da rede, em todos os caminhos.\", \"evidence\": [\"entregou o chalé ao novo inquilino\", \"O ônibus das seis parou na estrada. Ela beijou a testa de cada um e subiu sem olhar para o mar.\", \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas\"]}, {\"category\": \"E8\", \"node\": \"c02_sala\", \"subject\": \"Mirela\", \"message\": \"Após sentir nojo do pai na passagem do sótão, Mirela na passagem seguinte brinda ao pai com alegria, sem causa narrada.\", \"evidence\": [\"Eu tenho nojo dele, Otávio. Nojo.\", \"Ao melhor pai que alguém já teve!\"]}, {\"category\": \"E9\", \"node\": \"c03_assembleia\", \"subject\": \"Ravi\", \"message\": \"No ramo da comporta, Ravi está vivo e presente, mas a assembleia o trata como morto, convergindo com o ramo em que ele morreu no deserto.\", \"evidence\": [\"no meio delas, o Ravi, de joelhos.\", \"Um minuto pelo nosso colega Ravi, que o deserto levou.\"]}]}",
+ "output_tokens": 6189,
+ "input_tokens": 6931,
+ "cli_cost_usd": 0.00328749,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 30.97,
+ "date": "2026-12-17T02:29:53+00:00",
+ "cost_usd": 0.0037876
+}

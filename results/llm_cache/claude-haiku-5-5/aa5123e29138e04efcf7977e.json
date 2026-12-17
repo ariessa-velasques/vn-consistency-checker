@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"votacao\", \"subject\": \"naomi_aliada\", \"message\": \"A opção de menu só é exibida se `naomi_aliada` for verdadeira, mas essa variável nunca é definida com `default` nem atribuída com `$` em nenhum caminho desde `start`.\", \"evidence\": [\"\\\"Pedir que Naomi defenda a estufa\\\" if naomi_aliada:\"]}]}",
+ "output_tokens": 1524,
+ "input_tokens": 3690,
+ "cli_cost_usd": 0.00092239,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 11.06,
+ "date": "2026-12-17T02:26:26+00:00",
+ "cost_usd": 0.001131
+}

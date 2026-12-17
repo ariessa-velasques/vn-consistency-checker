@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_irene\", \"subject\": \"final_irene\", \"message\": \"O label final_irene tem return, mas nenhum caminho a partir de start chega a ele, pois nenhum jump ou menu o referencia.\", \"evidence\": [\"label final_irene:\", \"\\\"Irene esperava na plataforma com duas passagens e um vestido amarelo.\\\"\"]}, {\"category\": \"E10\", \"node\": \"marina\", \"subject\": \"recibo\", \"message\": \"O recibo da vaga doze só é obtido no label escritorio; no caminho start -> cemiterio -> marina, o jogador usa o papel sem nunca tê-lo encontrado.\", \"evidence\": [\"\\\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\\\"\", \"\\\"No fundo da terceira, um recibo da marina do Tamarindo.\\\"\"]}]}",
+ "output_tokens": 1444,
+ "input_tokens": 3676,
+ "cli_cost_usd": 0.0008832,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 11.04,
+ "date": "2026-12-17T02:26:21+00:00",
+ "cost_usd": 0.0010895999999999998
+}

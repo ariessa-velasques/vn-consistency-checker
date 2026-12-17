@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E9\", \"node\": \"lanternas\", \"subject\": \"Henrique\", \"message\": \"No ramo 'rodoviaria' Henrique já partiu para Curitiba de forma duradoura, mas no ramo 'terraco' ele fica; a passagem 'lanternas' o trata como presente sem explicação, apenas em parte dos caminhos.\", \"evidence\": [\"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\", \"he \\\"Então eu fico. Já tinha meio que decidido, na verdade.\\\"\", \"Henrique segurou a armação enquanto eu acendia o pavio\"]}, {\"category\": \"E8\", \"node\": \"fogueira\", \"subject\": \"Júlio\", \"message\": \"Após Júlio gritar e expulsar Sofia com raiva, a passagem seguinte mostra afeto dele sem pedido de desculpas nem passagem de tempo narrados.\", \"evidence\": [\"jl \\\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\\\"\", \"Júlio abriu espaço no banco, passou o braço pelos meus ombros e encheu minha mão de amendoim.\", \"jl \\\"Melhor dupla desta escola. Quem discordar paga a próxima rodada!\\\"\"]}]}",
+ "output_tokens": 2347,
+ "input_tokens": 3627,
+ "cli_cost_usd": 0.0013338299999999998,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 15.79,
+ "date": "2026-12-17T02:26:16+00:00",
+ "cost_usd": 0.0015362000000000002
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slides do verificador</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:#000;font:34px/1.35 Figtree,Arial,sans-serif}
+section{width:1280px;height:720px;padding:56px 72px;position:relative;overflow:hidden;break-after:page;background:#fff;display:flex;flex-direction:column}
+h1{font-size:60px;line-height:1.08;margin:0 0 24px;font-weight:800;text-wrap:balance}
+h2{font-size:48px;line-height:1.1;margin:0 0 28px;font-weight:800;text-wrap:balance}
+p{margin:0 0 18px}
+.n{position:absolute;right:36px;bottom:22px;font-size:32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;flex:1;min-height:0}
+svg,img{max-width:100%;display:block}
+.path{display:flex;align-items:center;justify-content:space-between;flex:1}
+.box{width:500px;border:4px solid #113c43;border-radius:10px;padding:24px}
+.box b{display:block;margin-bottom:10px}.box.bad{border-color:#e8503f;background:#ffe9e5}
+.arr{font-size:70px}
+dl{display:grid;grid-template-columns:430px 1fr;gap:26px 36px;margin:0}dt{font-weight:800}dd{margin:0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:16px}.flow div{border-top:10px solid #00b894;padding-top:16px;font-size:32px}.flow b{font-size:36px;display:block;margin-bottom:8px}
+.bar{display:grid;grid-template-columns:440px 1fr;gap:24px;align-items:center;margin-bottom:24px}
+.bar i{display:flex;align-items:center;height:64px;border-radius:0 8px 8px 0;background:#9db3b4}.bar.k i{background:#e8503f}
+.bar span{display:flex;align-items:center;gap:18px;font-weight:800;font-size:44px}
+ul{margin:0;padding-left:36px}li{margin-bottom:20px}
+@media screen{body{background:#d5dddd}section{margin:0 auto 20px}.one section{display:none}.one section.on{display:flex;margin:0;transform-origin:0 0}.one{overflow:hidden;background:#fff}}
+</style></head><body>
+<section><div class="two"><div><h1>O personagem morreu na ponte. Por que ele está no jantar?</h1><p>Verificador de consistência narrativa para visual novels</p><p><b>Ariessa</b><br>LIAA 2026/2, Unipampa</p></div><svg class="scene" viewBox="0 0 640 460" role="img" aria-label="Cena de jantar em uma visual novel; Marco, que morreu antes, aparece à mesa">
+    <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b7a80"/><stop offset="1" stop-color="#1d5c63"/></linearGradient>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2c3b"/><stop offset="1" stop-color="#2a6f86"/></linearGradient></defs>
+    <rect width="640" height="460" fill="url(#w)"/>
+    <rect x="58" y="36" width="176" height="150" rx="4" fill="#f3d9c2"/><rect x="68" y="46" width="156" height="130" fill="url(#n)"/>
+    <circle cx="192" cy="76" r="14" fill="#fdf1dc"/><path d="M68 142q78-46 156 0v8q-78-46-156 0z" fill="#081c26"/><path d="M96 130v46M146 119v57M196 130v46" stroke="#081c26" stroke-width="5"/><rect x="68" y="162" width="156" height="14" fill="#17485c"/>
+    <path d="M146 46v130" stroke="#f3d9c2" stroke-width="6"/>
+    <path d="M400 0v58" stroke="#0b2a2f" stroke-width="4"/><path d="M350 92q50-74 100 0z" fill="#e8503f"/><ellipse cx="400" cy="93" rx="50" ry="7" fill="#ffe7bd"/><path d="M352 96 240 330h320L448 96z" fill="#ffe7bd" opacity=".16"/>
+    <g><path d="M84 330q0-104 62-104t62 104z" fill="#f2a600"/><path d="M146 226q50 0 60 104h-34q0-70-26-104z" fill="#c78300"/><circle cx="146" cy="188" r="36" fill="#b9754f"/><path d="M106 214q-12-72 42-70 50 2 40 70-8-40-34-44-30 8-48 44z" fill="#2c1a18"/><path d="M134 190h1M160 190h1" stroke="#2c1a18" stroke-width="6" stroke-linecap="round"/><path d="M138 206q9 7 18 0" stroke="#2c1a18" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <g><path d="M470 330q0-100 60-100t60 100z" fill="#e9f3f1"/><path d="M530 230q48 0 58 100h-32q0-66-26-100z" fill="#b8d0cd"/><circle cx="530" cy="194" r="35" fill="#e8b48f"/><path d="M494 190q0-46 40-44 36 2 32 46-14-24-34-26-22 2-38 24z" fill="#8a3b22"/><circle cx="530" cy="144" r="14" fill="#8a3b22"/><path d="M518 196h1M544 196h1" stroke="#2c1a18" stroke-width="6" stroke-linecap="round"/><path d="M522 212q8 5 16 0" stroke="#2c1a18" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <g opacity=".62"><path d="M276 330q0-116 64-116t64 116z" fill="#a9e0e6"/><circle cx="340" cy="174" r="38" fill="#cdeef0"/><path d="M300 172q-2-52 44-48 40 2 36 50-20-26-40-26-22 2-40 24z" fill="#5fa9b4"/><path d="M326 176h1M354 176h1" stroke="#12474f" stroke-width="6" stroke-linecap="round"/><path d="M328 192q12 10 24 0" stroke="#12474f" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <path d="M272 334q-4-124 46-128-28-100 24-98 60 2 24 98 46 8 42 128" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <path d="M20 322h600l20 40H0z" fill="#7a3d2a"/><rect y="360" width="640" height="100" fill="#5b2b1e"/>
+    <g fill="#fdf6ec"><ellipse cx="146" cy="338" rx="38" ry="8"/><ellipse cx="340" cy="338" rx="38" ry="8"/><ellipse cx="530" cy="338" rx="38" ry="8"/></g>
+    <rect x="24" y="372" width="592" height="72" rx="8" fill="#fff"/><rect x="40" y="356" width="92" height="30" rx="5" fill="#113c43"/><text x="86" y="377" fill="#fff" font-family="Figtree,sans-serif" font-weight="800" font-size="17" text-anchor="middle">Marco</text>
+    <text x="44" y="417" fill="#12292d" font-family="Figtree,sans-serif" font-size="21">Alguém me passa o sal?</text>
+  </svg></div></section>
+<section><h2>Quem escreve não consegue reler todos os caminhos</h2><div class="path"><div class="box"><b>mirante</b>“Nádia tirou o casaco e cobriu o rosto dele.”</div><div class="arr">→</div><div class="box bad"><b>capela</b>“Valter arrastou o banco mais pesado contra a porta.”</div></div><p>Um programa que só vê a estrutura não percebe que Valter morreu.</p></section>
+<section><h2>Nos trabalhos que levantei, falta ler a prosa e só avisar</h2><dl><dt>Veloso e Prada, 2021</dt><dd>Métricas de caminho em Twine</dd><dt>Puchalski e Woźna-Szcześniak, 2026</dt><dd>Estado no nome das passagens; o LLM reescreve</dd><dt>Li et al., 2026</dt><dd>Contradições em histórias lineares</dd><dt>Este projeto</dt><dd>Estado da prosa livre, história ramificada, sem reescrever</dd></dl></section>
+<section><h2>A proposta: o LLM lê cada cena e o grafo confere os caminhos</h2><div class="flow"><div><b>Parser</b>Script vira grafo</div><div><b>Extrator</b>LLM anota vida, lugar, emoção e objetos</div><div><b>Verificador</b>Percorre os caminhos</div><div><b>Cartão</b>Trecho, caminho e “foi proposital”</div></div><p style="margin-top:56px">Todo fato precisa citar um trecho literal do roteiro.</p></section>
+<section><h2>O teste: 18 roteiros, 32 erros, 10 categorias</h2><dl><dt>Baseline estrutural</dt><dd>Só o grafo, sem LLM</dd><dt>LLM direto</dt><dd>Lê o roteiro inteiro, sem grafo</dd><dt>Grafo + LLM</dt><dd>Cena por cena, zero-shot e few-shot</dd><dt>Modelos</dt><dd>claude-opus-5-5 e claude-haiku-5-5, esforço low, plano pago</dd></dl><p style="margin-top:36px">Ajustes só em 3 roteiros separados.</p></section>
+<section><h2>Ler a história inteira venceu o grafo</h2><div style="flex:1"><div class="bar"><div>Só estrutura</div><span><i style="width:187px"></i>11</span></div><div class="bar"><div>Grafo + LLM few-shot</div><span><i style="width:476px"></i>28</span></div><div class="bar k"><div>LLM direto</div><span><i style="width:544px"></i>32</span></div><p>Erros encontrados, de 32. claude-opus-5-5.</p><p>O LLM direto custou US$ 0,021 por roteiro; o grafo + LLM, US$ 0,182.</p></div></section>
+<section><h2>Separar em cenas tirou o contexto do modelo</h2><div class="path"><div class="box"><b>Na mesa</b>“Consegui o emprego em Lisboa.”</div><div class="arr">→</div><div class="box"><b>O extrator anotou</b>Rafael já partiu</div></div><p>As duas cenas seguintes viraram alarmes falsos.</p></section>
+<section><h2>Demonstração</h2><img src="demo.png" alt="Interface de revisão" style="height:450px;width:auto;align-self:flex-start;border:2px solid #9db3b4"><p style="margin-top:20px">https://ariessa-velasques.github.io/vn-consistency-checker/demo.html</p></section>
+<section><h2>O 100% pede cautela</h2><ul><li>O corpus foi escrito pelo mesmo modelo avaliado.</li><li>Um segundo modelo validou o gabarito às cegas. Falta a revisão humana.</li><li>São roteiros curtos. Reunidos em um arquivo de 173 passagens, o F1 médio foi 0,99.</li></ul></section>
+<section><h2>O que fica e o que vem</h2><ul><li><b>Contribuição:</b> corpus anotado, quatro sistemas comparados, ferramenta que só avisa.</li><li><b>Achado:</b> dar a história inteira ao modelo vale mais que cruzar fatos isolados.</li><li><b>Próximo:</b> botão no editor do TCC, modelo local e roteiros de pessoas.</li></ul><p style="margin-top:auto">https://ariessa-velasques.github.io/vn-consistency-checker/</p></section>
+<script>
+{
+const S=[...document.querySelectorAll('section')];S.forEach((s,i)=>{if(i){const n=document.createElement('div');n.className='n';n.textContent=i+1;s.append(n)}});
+let i=-1;const go=k=>{i=Math.max(0,Math.min(S.length-1,k));document.body.className='one';const z=Math.min(innerWidth/1280,innerHeight/720);S.forEach((s,j)=>{s.classList.toggle('on',j===i);s.style.transform=`translate(${(innerWidth-1280*z)/2}px,${(innerHeight-720*z)/2}px) scale(${z})`})};
+// setas, espaço ou clique apresentam; Esc volta à lista
+addEventListener('keydown',e=>{if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();go(i+1)}else if(['ArrowLeft','PageUp'].includes(e.key))go(Math.max(i,1)-1);else if(e.key==='Escape'){i=-1;document.body.className='';S.forEach(s=>s.style.transform='')}});
+addEventListener('click',()=>go(i+1));addEventListener('resize',()=>{if(i>=0)go(i)});
+}
+</script></body></html>

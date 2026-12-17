@@ -1,6 +1,7 @@
 """Gera docs/index.html e docs/data.js a partir de results/ e corpus/.
 
-Todos os números do site saem daqui; nenhum é digitado à mão.
+Tabelas e gráficos saem dos resultados; os três números de destaque, escritos em
+textos.json, são conferidos contra eles antes de gerar a página.
 """
 from __future__ import annotations
 
@@ -65,6 +66,20 @@ def example(runs: dict, stem: str, category: str) -> str:
             f'<p>Caminho: {esc(" → ".join(alert["path"]))}</p></div></div></div>')
 
 
+def scale_table() -> str:
+    df = pd.DataFrame(json.loads((ROOT / "results" / "scale.json").read_text(encoding="utf-8")))
+    models = list(dict.fromkeys(df.model))
+    head = "".join(f"<th class=num>{m}</th>" for m in models)
+    rows = ""
+    for (k, size), g in df.groupby(["stories", "passages"]):
+        cells = ""
+        for m in models:
+            f = g[g.model == m].f1
+            cells += f"<td class=num><b>{br(f.mean())}</b><br><small>{br(f.min())} a {br(f.max())}</small></td>"
+        rows += f"<tr><td>{k} ({size:.0f} passagens)</td>{cells}</tr>"
+    return f"<table><thead><tr><th>Histórias por arquivo</th>{head}</tr></thead><tbody>{rows}</tbody></table>"
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="claude-opus-5-5")
@@ -94,6 +109,10 @@ def main() -> None:
              "<th class=num>F1 em E6–E10</th><th class=num>Alarmes falsos por roteiro</th><th class=num>Alarmes em casos propositais</th>"
              "<th class=num>US$ por roteiro</th><th class=num>Segundos por roteiro</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>")
 
+    for (shown, _), mode in zip(texts["bignums"], ["structural", "few_shot", "direct"]):
+        o = summary[names[mode]]["overall"]["Todas"]
+        assert shown == f"{o['tp']} de {o['tp'] + o['fn']}", f"destaque desatualizado: {shown}"
+
     groups = []
     for key, name in [("Estruturais (E1–E5)", "Estruturais (E1 a E5)")] + [(c, CATEGORIES[c]) for c in STATE]:
         cells = [metrics[(metrics.system == names[m]) & (metrics.group == key)].iloc[0] for m in ORDER]
@@ -114,6 +133,8 @@ def main() -> None:
         "headline": texts["headline"], "headline_text": texts["headline_text"],
         "bignums": "".join(f"<div><b>{n}</b>{t}</div>" for n, t in texts["bignums"]),
         "table": table, "table_note": texts["table_note"],
+        "scale": scale_table(), "scale_text": texts["scale_text"],
+        "why": "".join(f"<div><h3>{t}</h3><p>{p}</p></div>" for t, p in texts["why"]),
         "limits": "".join(f"<div><h3>{t}</h3><p>{p}</p></div>" for t, p in texts["limits"]),
         "review_status": texts["review_status"],
         "chart": json.dumps({"systems": [MODES[m] for m in ORDER], "groups": groups}, ensure_ascii=False).replace("</", "<\\/"),

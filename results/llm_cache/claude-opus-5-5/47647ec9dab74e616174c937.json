@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"c01_aniversario\", \"subject\": \"Rafael\", \"message\": \"Rafael parte para Lisboa com contrato de três anos e, dois meses depois, está fisicamente na festa acendendo as velas, sem retorno narrado, em todos os caminhos.\", \"evidence\": [\"Consegui o emprego em Lisboa. Contrato de três anos.\", \"O avião subiu às dez e quarenta.\", \"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"]}, {\"category\": \"E2\", \"node\": \"c01_silencio\", \"subject\": \"c01_silencio\", \"message\": \"O label termina sem jump, menu ou return.\", \"evidence\": [\"c01_ta \\\"Já, mãe. Já jantou.\\\"\"]}, {\"category\": \"E5\", \"node\": \"c02_reator\", \"subject\": \"c02_codigo_reator\", \"message\": \"A flag só é atribuída na ponte de comando e não tem default; pelo caminho da enfermaria, ela é lida sem ter sido definida.\", \"evidence\": [\"$ c02_codigo_reator = True\", \"if c02_codigo_reator:\"]}, {\"category\": \"E6\", \"node\": \"c02_final_pouso\", \"subject\": \"Juno\", \"message\": \"Juno morre no reator e, em todos os caminhos, reaparece vivo descendo a rampa no pouso, sem explicação.\", \"evidence\": [\"Sinais vitais do engenheiro: ausentes.\", \"Juno foi na frente, testando o chão com a ponta da bota\"]}]}",
+ "output_tokens": 896,
+ "input_tokens": 6800,
+ "cli_cost_usd": 0.06186,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 12.5,
+ "date": "2026-12-17T02:27:32+00:00",
+ "cost_usd": 0.04512
+}

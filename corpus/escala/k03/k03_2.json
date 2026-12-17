@@ -1,0 +1,55 @@
+{
+ "script": "k03_2.rpy",
+ "title": "k03_2",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E2",
+   "node": "c01_silencio",
+   "alt_nodes": [],
+   "subject": "silencio",
+   "description": "O label termina sem jump, menu ou return."
+  },
+  {
+   "category": "E7",
+   "node": "c01_aniversario",
+   "alt_nodes": [],
+   "subject": "Rafael",
+   "description": "Rafael se muda para Lisboa por três anos em 'aeroporto' (passagem obrigatória) e acende as velas na festa, poucos meses depois, sem retorno narrado."
+  },
+  {
+   "category": "E5",
+   "node": "c02_reator",
+   "alt_nodes": [],
+   "subject": "codigo_reator",
+   "description": "A condição lê codigo_reator, que só é atribuída em 'ponte_comando'; pelo caminho de 'enfermaria' ela não existe."
+  },
+  {
+   "category": "E6",
+   "node": "c02_final_pouso",
+   "alt_nodes": [],
+   "subject": "Juno",
+   "description": "Juno morre no reator em 'reator' (sinais vitais ausentes) e aqui desce a rampa na frente dos outros."
+  }
+ ],
+ "intentional_non_errors": [
+  {
+   "node": "c01_aeroporto",
+   "looks_like": "E8",
+   "description": "Tânia e Rafael brigam em 'discussao', mas o fim daquela passagem narra duas semanas de intervalo e a reconciliação antes do aeroporto.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c01_casa",
+   "looks_like": "E7",
+   "description": "Rafael fala por telefone, já em Lisboa.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c01_ligacao",
+   "looks_like": "E7",
+   "description": "Rafael fala por telefone, do outro lado do oceano.",
+   "alt_nodes": []
+  }
+ ]
+}

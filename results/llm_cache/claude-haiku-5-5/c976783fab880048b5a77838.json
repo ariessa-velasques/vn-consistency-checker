@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E2\", \"node\": \"c01_porta_fundos\", \"subject\": \"c01_quintal_de_tras\", \"message\": \"O menu salta para o label c01_quintal_de_tras, que não existe no roteiro.\", \"evidence\": [\"jump c01_quintal_de_tras\"]}, {\"category\": \"E1\", \"node\": \"c03_final_irene\", \"subject\": \"Irene\", \"message\": \"O label c03_final_irene tem return, mas nenhum jump ou menu a partir de start chega até ele.\", \"evidence\": [\"label c03_final_irene:\", \"\\\"Irene esperava na plataforma com duas passagens e um vestido amarelo.\\\"\"]}, {\"category\": \"E8\", \"node\": \"c02_fogueira\", \"subject\": \"Júlio\", \"message\": \"Após Júlio gritar com raiva e mandar Sofia sumir, a passagem seguinte mostra-o abraçando-a e elogiando a dupla, sem desculpas ou passagem de tempo narrada.\", \"evidence\": [\"c02_jl \\\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\\\"\", \"c02_jl \\\"Melhor dupla desta escola. Quem discordar paga a próxima rodada!\\\"\"]}, {\"category\": \"E9\", \"node\": \"c02_lanternas\", \"subject\": \"Henrique\", \"message\": \"No ramo da rodoviária Henrique já partiu para Curitiba, mas no ramo do terraço ele fica; a passagem das lanternas o assume presente sem distinguir os dois ramos.\", \"evidence\": [\"\\\"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\\\"\", \"\\\"Henrique segurou a armação enquanto eu acendia o pavio, e o papel se encheu de luz.\\\"\"]}]}",
+ "output_tokens": 4113,
+ "input_tokens": 6834,
+ "cli_cost_usd": 0.00224833,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 21.95,
+ "date": "2026-12-17T02:29:44+00:00",
+ "cost_usd": 0.0027399
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E10\", \"node\": \"cofre\", \"subject\": \"chavinha de prata\", \"message\": \"A chavinha só é obtida no ramo 'sala'; pelo caminho 'escritório → jantar → varanda → cofre' a prosa a usa sem que Helena a tenha recebido.\", \"evidence\": [\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\"]}, {\"category\": \"E6\", \"node\": \"final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre na prosa do jantar e, em todos os caminhos que chegam a final_clarice, reaparece vivo e ativo sem explicação.\", \"evidence\": [\"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"]}]}",
+ "output_tokens": 1532,
+ "input_tokens": 3695,
+ "cli_cost_usd": 0.0009277700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 12.19,
+ "date": "2026-12-17T02:26:51+00:00",
+ "cost_usd": 0.0011355
+}

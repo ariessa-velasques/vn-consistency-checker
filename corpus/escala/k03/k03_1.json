@@ -1,0 +1,60 @@
+{
+ "script": "k03_1.rpy",
+ "title": "k03_1",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E4",
+   "node": "c01_intervalo",
+   "alt_nodes": [],
+   "subject": "emprestou_caderno",
+   "description": "A flag emprestou_caderno é atribuída em 'intervalo' e nunca é lida em condição alguma."
+  },
+  {
+   "category": "E8",
+   "node": "c01_patio",
+   "alt_nodes": [],
+   "subject": "Caio",
+   "description": "Em 'corredor' Caio se sente traído e não quer mais ouvir a voz de Nina; em 'patio', logo a seguir, ele a puxa para dançar, sem nenhuma causa narrada."
+  },
+  {
+   "category": "E7",
+   "node": "c01_formatura",
+   "alt_nodes": [],
+   "subject": "Bia",
+   "description": "Bia se muda com a família para Manaus em 'despedida' (passagem obrigatória) e está presente na formatura sem retorno narrado."
+  },
+  {
+   "category": "E10",
+   "node": "c02_cofre",
+   "alt_nodes": [],
+   "subject": "chavinha de prata",
+   "description": "Helena abre o cofre com a chave que Clarice só entrega em 'sala'; pelo caminho de 'escritorio' ela nunca a recebeu."
+  },
+  {
+   "category": "E6",
+   "node": "c02_final_clarice",
+   "alt_nodes": [],
+   "subject": "Osvaldo",
+   "description": "Osvaldo morre à mesa em 'jantar' (passagem obrigatória) e aqui abre o guarda-chuva e acompanha Clarice até o carro."
+  },
+  {
+   "category": "E9",
+   "node": "c03_torre",
+   "alt_nodes": [],
+   "subject": "Bram",
+   "description": "Bram morre em 'ponte' (Iara o enterra sob pedras) mas sobrevive em 'desfiladeiro'; 'torre' o mostra vivo, empurrando o portão."
+  },
+  {
+   "category": "E3",
+   "node": "c03_nevoeiro",
+   "alt_nodes": [
+    "c03_clareira",
+    "c03_riacho"
+   ],
+   "subject": "nevoeiro/clareira/riacho",
+   "description": "Os três labels da mata só saltam entre si; nenhum final é alcançável a partir deles."
+  }
+ ],
+ "intentional_non_errors": []
+}

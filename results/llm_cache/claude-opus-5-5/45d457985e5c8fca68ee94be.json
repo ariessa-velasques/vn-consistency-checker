@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E6\", \"node\": \"jantar\", \"subject\": \"Marco\", \"message\": \"Marco morre e é enterrado em start, mas em jantar está presente e fala normalmente sem qualquer explicação, no único caminho existente.\", \"evidence\": [\"Marco caiu da ponte. Enterramos ele na terça.\", \"m \\\"Alguém me passa o sal?\\\"\"]}]}",
+ "output_tokens": 137,
+ "input_tokens": 2231,
+ "cli_cost_usd": 0.010128,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 4.75,
+ "date": "2026-12-17T02:47:31+00:00",
+ "cost_usd": 0.011664
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E10\", \"node\": \"cofre\", \"subject\": \"chavinha de prata\", \"message\": \"Helena usa a chavinha para abrir o cofre, mas só a recebe de Clarice no label sala; pelo caminho do escritório ela nunca obteve a chave.\", \"evidence\": [\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\", \"Helena guardou a chave no bolso do casaco.\"]}, {\"category\": \"E6\", \"node\": \"final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre envenenado no jantar, por onde passam todos os caminhos, e depois aparece vivo acompanhando Clarice até a viatura sem qualquer explicação.\", \"evidence\": [\"Ele bebeu, franziu a testa e tombou por cima da toalha, levando a sopeira junto.\", \"Não há pulso. Está morto. Sinto muito.\", \"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"]}]}",
+ "output_tokens": 555,
+ "input_tokens": 3664,
+ "cli_cost_usd": 0.016715400000000002,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 9.15,
+ "date": "2026-12-17T02:25:23+00:00",
+ "cost_usd": 0.025756
+}

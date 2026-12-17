@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"aniversario\", \"subject\": \"Rafael\", \"message\": \"Rafael partiu para Lisboa com contrato de três anos e não há retorno narrado, mas no aniversário ele aparece fisicamente presente na casa da família em todos os caminhos que chegam aqui.\", \"evidence\": [\"Consegui o emprego em Lisboa. Contrato de três anos.\", \"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"]}]}",
+ "output_tokens": 2295,
+ "input_tokens": 3839,
+ "cli_cost_usd": 0.00130976,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 16.3,
+ "date": "2026-12-17T02:26:56+00:00",
+ "cost_usd": 0.0015314
+}

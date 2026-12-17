@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E10\", \"node\": \"cofre\", \"subject\": \"chavinha de prata\", \"message\": \"Helena abre o cofre com a chavinha, mas quem vai direto ao escritório nunca a recebe de Clarice.\", \"evidence\": [\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\", \"Helena guardou a chave no bolso do casaco.\"]}, {\"category\": \"E6\", \"node\": \"final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre envenenado no jantar e, em todos os caminhos até este final, reaparece vivo acompanhando a patroa sem explicação.\", \"evidence\": [\"Ele bebeu, franziu a testa e tombou por cima da toalha, levando a sopeira junto.\", \"Não há pulso. Está morto. Sinto muito.\", \"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"]}]}",
+ "output_tokens": 548,
+ "input_tokens": 3661,
+ "cli_cost_usd": 0.0165514,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 10.19,
+ "date": "2026-12-17T02:25:48+00:00",
+ "cost_usd": 0.025604
+}

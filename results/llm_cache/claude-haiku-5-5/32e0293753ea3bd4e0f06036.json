@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"c03_nevoeiro\", \"subject\": \"c03_nevoeiro, c03_clareira, c03_riacho\", \"message\": \"Os labels da névoa, da clareira e do riacho saltam entre si, e nenhum caminho deles chega à torre de Moira ou a qualquer final.\", \"evidence\": [\"jump c03_nevoeiro\", \"jump c03_clareira\", \"jump c03_riacho\"]}, {\"category\": \"E4\", \"node\": \"c01_intervalo\", \"subject\": \"c01_emprestou_caderno\", \"message\": \"A flag é atribuída com $ e nunca aparece em nenhuma condição.\", \"evidence\": [\"$ c01_emprestou_caderno = True\"]}, {\"category\": \"E6\", \"node\": \"c02_final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre no jantar, mas no final aparece vivo acompanhando Clarice até o carro, sem explicação, em todos os caminhos que chegam ali.\", \"evidence\": [\"Não há pulso. Está morto. Sinto muito.\", \"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"]}, {\"category\": \"E7\", \"node\": \"c01_formatura\", \"subject\": \"Bia\", \"message\": \"Bia se muda para Manaus na despedida e, em todos os caminhos, aparece na formatura sem retorno narrado.\", \"evidence\": [\"O pai tinha sido transferido e a família inteira ia morar em Manaus.\", \"Bia prendeu tudo com dois grampos e me virou para o espelho.\"]}, {\"category\": \"E8\", \"node\": \"c01_patio\", \"subject\": \"Caio\", \"message\": \"Após pedir que Nina não o procure e não queira ouvir sua voz, Caio na passagem seguinte a abraça alegremente como se nada tivesse ocorrido, sem explicação narrada.\", \"evidence\": [\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\", \"me pegou pelas mãos e me girou até eu ficar tonta.\"]}, {\"category\": \"E9\", \"node\": \"c03_torre\", \"subject\": \"Bram\", \"message\": \"No caminho da ponte Bram cai no rio e some, mas na torre ele aparece vivo; no caminho do desfiladeiro ele nunca morre, então o estado de vida é inconsistente entre ramos que convergem aqui.\", \"evidence\": [\"A ponte foi embora com os cavaleiros e com ele.\", \"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"]}, {\"category\": \"E10\", \"node\": \"c02_cofre\", \"subject\": \"chavinha de prata\", \"message\": \"A chave é usada para abrir o cofre, mas no caminho pelo escritório Helena nunca a recebe de Clarice.\", \"evidence\": [\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\"]}]}",
+ "output_tokens": 7436,
+ "input_tokens": 7282,
+ "cli_cost_usd": 0.0049196,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 35.66,
+ "date": "2026-12-17T02:28:47+00:00",
+ "cost_usd": 0.0044462
+}

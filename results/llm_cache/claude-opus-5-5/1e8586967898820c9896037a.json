@@ -1,0 +1,16 @@
+{
+ "text": "{\"characters_present\":[{\"character\":\"protagonista\",\"mode\":\"physical\",\"line\":3,\"evidence\":\"Enterramos ele na terça\"}],\"life_status\":[{\"character\":\"Marco\",\"status\":\"dead\",\"kind\":\"event\",\"line\":3,\"evidence\":\"Marco caiu da ponte. Enterramos ele na terça.\"}],\"locations\":[],\"emotions\":[],\"resolutions\":[],\"objects\":[]}",
+ "output_tokens": 212,
+ "input_tokens": 3410,
+ "cli_cost_usd": 0.0118872,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 6.0,
+ "date": "2026-12-17T02:47:21+00:00",
+ "cost_usd": 0.01788
+}

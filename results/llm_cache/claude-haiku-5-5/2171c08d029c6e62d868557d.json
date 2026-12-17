@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E9\", \"node\": \"c02_trilha\", \"subject\": \"Tomé\", \"message\": \"No ramo do lago, Tomé morre afogado e é deixado no barracão, mas na trilha, que os dois ramos alcançam, ele aparece vivo e no comando do grupo, sem explicação.\", \"evidence\": [\"\\\"Ele não respira. Gael, ele não respira faz tempo.\\\"\", \"\\\"Tomé ia na frente, chutando pedrinhas e conferindo a tela a cada curva.\\\"\"]}, {\"category\": \"E6\", \"node\": \"c02_capela\", \"subject\": \"Valter\", \"message\": \"Valter cai no mirante e Nádia cobre seu rosto, mas na capela, alcançada por todos os caminhos desde o mirante, ele aparece vivo e ofegante, sem explicação.\", \"evidence\": [\"\\\"Descemos pela encosta até onde ele estava. Nádia tirou o próprio casaco, cobriu o rosto dele\\\"\", \"\\\"Valter arrastou o banco mais pesado contra a porta e encostou as costas nele, ofegante.\\\"\"]}, {\"category\": \"E4\", \"node\": \"c02_cabana\", \"subject\": \"c02_ouviu_assobio\", \"message\": \"A flag c02_ouviu_assobio é atribuída em c02_cabana e em c02_mirante, mas nunca é lida em nenhuma condição.\", \"evidence\": [\"\\\"$ c02_ouviu_assobio = True\\\"\"]}]}",
+ "output_tokens": 3989,
+ "input_tokens": 6545,
+ "cli_cost_usd": 0.0021842000000000003,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 22.41,
+ "date": "2026-12-17T02:29:10+00:00",
+ "cost_usd": 0.002649
+}

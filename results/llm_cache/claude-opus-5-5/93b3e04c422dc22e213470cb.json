@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E10\", \"node\": \"c01_escada\", \"subject\": \"medalha de São Bento\", \"message\": \"Lia ergue a medalha benta, mas no caminho pela cozinha ela nunca a pegou no sótão.\", \"evidence\": [\"Ergui a prata benta na altura do rosto e rezei o pedaço da oração que eu lembrava.\"]}, {\"category\": \"E2\", \"node\": \"c01_porta_fundos\", \"subject\": \"c01_quintal_de_tras\", \"message\": \"A opção 'Pular a janela' salta para um label que não existe.\", \"evidence\": [\"jump c01_quintal_de_tras\"]}, {\"category\": \"E9\", \"node\": \"c02_lanternas\", \"subject\": \"Henrique\", \"message\": \"Henrique aparece fisicamente no rio, mas no ramo da rodoviária ele se mudou para Curitiba.\", \"evidence\": [\"Henrique segurou a armação enquanto eu acendia o pavio\"]}, {\"category\": \"E8\", \"node\": \"c02_fogueira\", \"subject\": \"Júlio\", \"message\": \"Júlio expulsa Sofia chorando de raiva e, na passagem seguinte, a abraça alegre sem nenhuma reconciliação narrada.\", \"evidence\": [\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\", \"Júlio abriu espaço no banco, passou o braço pelos meus ombros e encheu minha mão de amendoim.\"]}, {\"category\": \"E10\", \"node\": \"c03_marina\", \"subject\": \"recibo da marina\", \"message\": \"Norma mostra o recibo carimbado, mas pelo caminho do cemitério ela nunca o encontrou.\", \"evidence\": [\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\"]}, {\"category\": \"E1\", \"node\": \"c03_final_irene\", \"subject\": \"c03_final_irene\", \"message\": \"Nenhum caminho a partir de start chega a este final.\", \"evidence\": [\"label c03_final_irene:\"]}]}",
+ "output_tokens": 1045,
+ "input_tokens": 6810,
+ "cli_cost_usd": 0.06492,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 13.19,
+ "date": "2026-12-17T02:27:33+00:00",
+ "cost_usd": 0.04814
+}

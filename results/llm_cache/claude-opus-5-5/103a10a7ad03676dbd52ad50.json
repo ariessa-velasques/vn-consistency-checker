@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"c01_calmaria\", \"subject\": \"c01_calmaria\", \"message\": \"Os labels c01_calmaria e c01_sargaco só saltam entre si, sem caminho para nenhum final.\", \"evidence\": [\"jump c01_calmaria\", \"jump c01_sargaco\"]}, {\"category\": \"E7\", \"node\": \"c01_ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão partiu para Montalvo para assumir a cadeira na universidade e reaparece na ilha sem que seu retorno seja narrado.\", \"evidence\": [\"A universidade de Montalvo me deu a cadeira de geografia, capitã.\", \"Salomão já tinha aberto o pergaminho sobre uma pedra\"]}, {\"category\": \"E10\", \"node\": \"c01_rochedos\", \"subject\": \"bússola de osso\", \"message\": \"Inês usa a bússola de osso, mas no caminho pela taverna ela nunca a comprou.\", \"evidence\": [\"Inês abriu na palma a tampa de osso. A agulha tremeu\"]}, {\"category\": \"E8\", \"node\": \"c02_camarim\", \"subject\": \"Paula\", \"message\": \"Paula estava desesperada e jurava nunca mais pisar num palco, e na passagem seguinte rodopia feliz, ansiosa pelas luzes, sem nenhuma causa narrada.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Mal posso esperar para as luzes acenderem.\"]}, {\"category\": \"E2\", \"node\": \"c02_ensaio_geral\", \"subject\": \"c02_ensaio_geral\", \"message\": \"Quando c02_achou_partitura é falsa, o fluxo do label termina sem jump, menu ou return.\", \"evidence\": [\"if c02_achou_partitura:\"]}, {\"category\": \"E6\", \"node\": \"c03_estacao\", \"subject\": \"Coronel Prado\", \"message\": \"O coronel Prado foi encontrado morto e depois aparece vivo na plataforma, sem explicação, em todos os caminhos.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E10\", \"node\": \"c03_vagao_leito\", \"subject\": \"vidrinho de gotas para o coração\", \"message\": \"Agnes aplica as gotas em Miriam, mas no caminho pelo restaurante ela nunca pegou o vidrinho.\", \"evidence\": [\"contou doze gotas debaixo da língua\"]}, {\"category\": \"E1\", \"node\": \"c03_final_ponte\", \"subject\": \"c03_final_ponte\", \"message\": \"Nenhum caminho a partir de start salta para c03_final_ponte.\", \"evidence\": [\"label c03_final_ponte:\"]}]}",
+ "output_tokens": 981,
+ "input_tokens": 7479,
+ "cli_cost_usd": 0.025975000000000005,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 12.71,
+ "date": "2026-12-17T02:27:49+00:00",
+ "cost_usd": 0.049536
+}

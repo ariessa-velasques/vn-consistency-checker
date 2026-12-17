@@ -1,0 +1,27 @@
+{
+ "example": ["s14_pedra_funda", "E6"],
+ "cli_note": "2.1.323",
+ "headline": "O LLM achou o que a estrutura não vê, mas o grafo não ajudou",
+ "headline_text": "A hipótese era que extrair o estado cena por cena e cruzar tudo em um grafo seria melhor. Não foi. O mesmo modelo, lendo o roteiro inteiro de uma vez, encontrou todos os erros do corpus, sem alarme falso e por cerca de um oitavo do custo.",
+ "bignums": [
+  ["11 de 32", "erros achados só pela estrutura, nenhum deles na prosa"],
+  ["28 de 32", "pelo pipeline grafo + LLM few-shot, com 3 alarmes falsos"],
+  ["32 de 32", "pelo LLM lendo o roteiro inteiro, sem alarme falso"]
+ ],
+ "table_note": "Uma execução por sistema no conjunto de teste. O intervalo vem de reamostragem dos 18 roteiros. Custo estimado pela tabela de preços da API; as chamadas usaram um plano de assinatura. Os segundos somam chamadas feitas em sequência. Os exemplos few-shot quase não mudaram o resultado (F1 0,89 nos dois casos). As linhas “LLM direto” também procuram os erros estruturais.",
+ "scale_text": "Teste exploratório, feito depois do principal. As mesmas histórias foram reunidas em arquivos cada vez maiores e lidas pelo LLM direto, três vezes em cada tamanho. A vantagem se manteve com o Opus; o Haiku oscilou mais. São histórias independentes no mesmo arquivo, então isto mede volume de texto, não enredos longos e entrelaçados.",
+ "why": [
+  ["Falta de contexto", "Em “Domingo em casa”, Rafael anuncia um emprego em Lisboa. Lendo só aquela cena, o extrator registrou a partida ali, e as duas cenas seguintes viraram alarmes falsos."],
+  ["Erro que se propaga", "Na festa, meses depois, Rafael acende as velas. O extrator entendeu isso como retorno, e o verificador, que confia nos fatos, deixou o erro passar."],
+  ["O que o grafo ainda oferece", "Os erros estruturais são achados de graça, sem LLM e sempre do mesmo jeito. E cada cartão traz o caminho que leva ao problema, que o LLM direto não devolve."]
+ ],
+ "limits": [
+  ["O corpus pode favorecer o modelo", "Os roteiros e o gabarito foram escritos por IA, com o mesmo modelo Opus que depois foi avaliado. Um modelo pode reconhecer com facilidade erros que ele mesmo escreveria. O 100% deve ser lido com essa ressalva."],
+  ["Gabarito sem revisão humana", "Um segundo modelo (Claude Sonnet) anotou tudo às cegas e encontrou os 32 erros, mais 2 que estavam errados (F1 de 0,97 entre as anotações). São modelos da mesma família, então isso não substitui uma pessoa."],
+  ["Corpus pequeno e sintético", "São 18 roteiros de até 11 passagens, com 4 ou 5 exemplos por tipo de erro de estado. Uma visual novel comercial tem centenas de cenas e prosa menos previsível."],
+  ["Regra ambígua em E8", "Em três roteiros, a quebra emocional só ocorre em um dos ramos. As diretrizes não tratam desse caso; as duas anotações o contaram como erro."],
+  ["Um só fornecedor", "Os dois modelos testados são da Anthropic e rodam na nuvem. Não dá para concluir nada sobre modelos abertos ou locais."],
+  ["Comparação desigual", "O LLM direto recebeu as definições das categorias. O extrator não, porque seu papel é registrar fatos. Parte da diferença pode vir daí."]
+ ],
+ "review_status": "Tabelas e gráficos são gerados a partir dos arquivos de resultados. A revisão humana do corpus pela autora ainda não foi feita."
+}

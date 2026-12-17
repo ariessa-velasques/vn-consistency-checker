@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O morto voltou para o jantar</title>
+<meta name="description" content="Verificador automático de consistência narrativa para visual novels: projeto de LIAA 2026/2, PPGES/Unipampa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#12292d;--dim:#4a6266;--line:#cfdcdc;--soft:#e9f3f1;--deep:#113c43;--hot:#e8503f;--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:0 0 16px;font-weight:800;text-wrap:balance}
+h3{font-size:20px;margin:0 0 6px}
+p{max-width:68ch;margin:0 0 14px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;gap:22px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav a{flex:none;text-decoration:none;padding:13px 0;font-weight:600;font-size:15px}
+nav a:hover{text-decoration:underline}
+.deep{background:var(--deep);color:#fff}.soft{background:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.btn{display:inline-block;background:var(--hot);color:#fff;font-weight:600;text-decoration:none;padding:12px 18px;border-radius:6px;margin:6px 10px 0 0}
+.btn.alt{background:none;box-shadow:inset 0 0 0 2px currentColor}
+.deep .btn.alt,.hero .btn.alt{color:#fff}
+.scene{display:block;width:100%;height:auto;border-radius:10px}
+video{width:100%;border-radius:10px;background:#000;display:block}
+pre{overflow-x:auto;background:#0b2a2f;color:#e7f3f2;border-radius:8px;padding:16px;font:14px/1.6 'JetBrains Mono',monospace;margin:0;white-space:pre-wrap}
+pre b{background:#7a2c23;font-weight:400}
+.cardx{background:#fff;color:var(--ink);border-radius:8px;border:2px solid var(--hot);padding:16px}
+.cardx blockquote{margin:0 0 8px;background:var(--soft);padding:6px 10px;border-radius:4px}
+.cardx p{margin-bottom:8px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:24px 0}
+.flow div{position:relative;border-top:6px solid var(--s3);padding-top:12px}
+.flow div:not(:last-child)::after{content:"";position:absolute;right:-20px;top:-12px;border:9px solid transparent;border-left-color:#fff}
+.flow p{font-size:16px;margin:0}
+table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.num{text-align:right}
+.scroll{overflow-x:auto}
+.big{display:flex;flex-wrap:wrap;gap:20px 56px;margin:24px 0}
+.big div{flex:0 1 230px}.big b{display:block;font-size:54px;line-height:1;font-weight:800}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 0 14px;font-size:15px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+.bars{display:grid;gap:14px}
+.grp{display:grid;grid-template-columns:230px minmax(0,1fr);gap:4px 16px;align-items:center}
+.grp>span{font-weight:600;font-size:16px}
+.grp .set{display:grid;gap:2px;border-left:1px solid #9db3b4}
+.row{display:flex;align-items:center;gap:8px;height:16px;font-size:13px}
+.row i{display:block;height:14px;border-radius:0 4px 4px 0;flex:none}
+.row:hover{background:#dfecea}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
+.cols p{font-size:16px}
+footer{background:#0b2a2f;color:#fff}
+@media(max-width:860px){.two,.cols{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow div::after{display:none}.grp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}table{font-size:14px}}
+</style>
+</head>
+<body>
+<nav aria-label="Seções"><a href="#problema">Problema</a><a href="#como">Como funciona</a><a href="#experimento">Experimento</a><a href="#resultados">Resultados</a><a href="#limites">Limitações</a><a href="#ia">Uso de IA</a><a href="demo.html">Demonstração</a></nav>
+
+<header class="band deep hero"><div class="in two">
+  <div>
+    <h1>O personagem morreu na ponte. Por que ele está no jantar?</h1>
+    <p>Um verificador que lê roteiros ramificados de visual novels, acompanha quem está vivo, onde está e o que carrega em cada caminho, e avisa quem escreve quando algo não fecha.</p>
+    <a class="btn" href="demo.html">Abrir a demonstração</a><a class="btn alt" href="https://github.com/ariessa-velasques/vn-consistency-checker">Código no GitHub</a>
+  </div>
+  <svg class="scene" viewBox="0 0 640 460" role="img" aria-label="Cena de jantar em uma visual novel; Marco, que morreu antes, aparece à mesa">
+    <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b7a80"/><stop offset="1" stop-color="#1d5c63"/></linearGradient>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2c3b"/><stop offset="1" stop-color="#2a6f86"/></linearGradient></defs>
+    <rect width="640" height="460" fill="url(#w)"/>
+    <rect x="58" y="36" width="176" height="150" rx="4" fill="#f3d9c2"/><rect x="68" y="46" width="156" height="130" fill="url(#n)"/>
+    <circle cx="192" cy="76" r="14" fill="#fdf1dc"/><path d="M68 142q78-46 156 0v8q-78-46-156 0z" fill="#081c26"/><path d="M96 130v46M146 119v57M196 130v46" stroke="#081c26" stroke-width="5"/><rect x="68" y="162" width="156" height="14" fill="#17485c"/>
+    <path d="M146 46v130" stroke="#f3d9c2" stroke-width="6"/>
+    <path d="M400 0v58" stroke="#0b2a2f" stroke-width="4"/><path d="M350 92q50-74 100 0z" fill="#e8503f"/><ellipse cx="400" cy="93" rx="50" ry="7" fill="#ffe7bd"/><path d="M352 96 240 330h320L448 96z" fill="#ffe7bd" opacity=".16"/>
+    <g><path d="M84 330q0-104 62-104t62 104z" fill="#f2a600"/><path d="M146 226q50 0 60 104h-34q0-70-26-104z" fill="#c78300"/><circle cx="146" cy="188" r="36" fill="#b9754f"/><path d="M106 214q-12-72 42-70 50 2 40 70-8-40-34-44-30 8-48 44z" fill="#2c1a18"/><path d="M134 190h1M160 190h1" stroke="#2c1a18" stroke-width="6" stroke-linecap="round"/><path d="M138 206q9 7 18 0" stroke="#2c1a18" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <g><path d="M470 330q0-100 60-100t60 100z" fill="#e9f3f1"/><path d="M530 230q48 0 58 100h-32q0-66-26-100z" fill="#b8d0cd"/><circle cx="530" cy="194" r="35" fill="#e8b48f"/><path d="M494 190q0-46 40-44 36 2 32 46-14-24-34-26-22 2-38 24z" fill="#8a3b22"/><circle cx="530" cy="144" r="14" fill="#8a3b22"/><path d="M518 196h1M544 196h1" stroke="#2c1a18" stroke-width="6" stroke-linecap="round"/><path d="M522 212q8 5 16 0" stroke="#2c1a18" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <g opacity=".62"><path d="M276 330q0-116 64-116t64 116z" fill="#a9e0e6"/><circle cx="340" cy="174" r="38" fill="#cdeef0"/><path d="M300 172q-2-52 44-48 40 2 36 50-20-26-40-26-22 2-40 24z" fill="#5fa9b4"/><path d="M326 176h1M354 176h1" stroke="#12474f" stroke-width="6" stroke-linecap="round"/><path d="M328 192q12 10 24 0" stroke="#12474f" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <path d="M272 334q-4-124 46-128-28-100 24-98 60 2 24 98 46 8 42 128" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <path d="M20 322h600l20 40H0z" fill="#7a3d2a"/><rect y="360" width="640" height="100" fill="#5b2b1e"/>
+    <g fill="#fdf6ec"><ellipse cx="146" cy="338" rx="38" ry="8"/><ellipse cx="340" cy="338" rx="38" ry="8"/><ellipse cx="530" cy="338" rx="38" ry="8"/></g>
+    <rect x="24" y="372" width="592" height="72" rx="8" fill="#fff"/><rect x="40" y="356" width="92" height="30" rx="5" fill="#113c43"/><text x="86" y="377" fill="#fff" font-family="Figtree,sans-serif" font-weight="800" font-size="17" text-anchor="middle">Marco</text>
+    <text x="44" y="417" fill="#12292d" font-family="Figtree,sans-serif" font-size="21">Alguém me passa o sal?</text>
+  </svg>
+</div></header>
+
+<section class="band"><div class="in" id="videobox"><video controls preload="metadata" poster="poster.jpg"><source src="video.mp4" type="video/mp4"><track kind="captions" src="video.vtt" srclang="pt" label="Português"></video></div></section>
+
+<section class="band soft" id="problema"><div class="in two">
+  <div>
+    <h2>Quem escreve não consegue reler todos os caminhos</h2>
+    <p>Cada escolha multiplica as versões da história. Um personagem morre em um ramo e conversa no outro; a chave usada no final só existe para quem abriu a gaveta; a raiva de uma cena some na seguinte.</p>
+    <p>Programadores têm testes automáticos. Quem escreve visual novels, em geral, relê tudo. Ferramentas que olham só a estrutura do grafo encontram becos sem saída, mas não sabem que “não resistiu aos ferimentos” significa que alguém morreu.</p>
+  </div>
+  <div>
+    <h3>O que já existe</h3>
+    <p><b>Veloso e Prada (2021)</b> validam o enredo de narrativas em Twine com métricas de caminho, como a taxa de chegada a cada final.</p>
+    <p><b>Puchalski e Woźna-Szcześniak (2026)</b> detectam estados incompatíveis, mas codificam o estado no nome das passagens e usam o LLM para reescrever a história.</p>
+    <p><b>Li et al. (2026)</b> medem contradições em histórias longas e lineares geradas por LLMs.</p>
+    <p><b>Aqui</b>, o estado sai da prosa livre, a história é ramificada e a ferramenta só sinaliza. O texto continua sendo de quem escreve.</p>
+  </div>
+</div></section>
+
+<section class="band deep" id="como"><div class="in">
+  <h2>O LLM lê; o grafo confere</h2>
+  <p>O modelo não decide o que é erro. Ele registra fatos, cada um com um trecho literal do roteiro. Fato cujo trecho não existe no texto é descartado. Quem cruza os caminhos é um algoritmo determinístico.</p>
+  <div class="flow">
+    <div><h3>1. Parser</h3><p>Transforma o script Ren'Py em um grafo de passagens, escolhas e flags.</p></div>
+    <div><h3>2. Extrator</h3><p>O LLM lê uma passagem por vez e devolve presença, vida, paradeiro, emoção e objetos em JSON.</p></div>
+    <div><h3>3. Verificadores</h3><p>Um confere a estrutura (E1–E5). Outro propaga o estado por todos os caminhos (E6–E10).</p></div>
+    <div><h3>4. Cartões</h3><p>Cada suspeita vem com caminho e trechos. Quem escreve corrige ou marca “foi proposital”.</p></div>
+  </div>
+  <div class="two" style="align-items:start"><div><h3>Entrada: trechos de “Pedra Funda”</h3><pre>label mirante:
+    "Do mirante se via o lago inteiro, redondo como um olho."
+    "O assobio subiu de baixo. Valter deu um passo para ouvir melhor, depois outro, e o segundo não tinha chão."
+    $ ouviu_assobio = True
+    "Descemos pela encosta até onde ele estava. Nádia tirou o próprio casaco, <b>cobriu o rosto dele</b> e ficou ali, dizendo o nome do filho que ele tinha."
+    menu:
+        "Tentar o carro de novo":
+            jump estrada
+        "Procurar abrigo na capela":
+            jump capela
+
+label capela:
+    "A capela tinha perdido o telhado, mas não as paredes. Entramos correndo."
+    "<b>Valter arrastou o banco mais pesado contra a porta</b> e encostou as costas nele, ofegante."
+    nd "Silêncio agora. Silêncio."
+    "Lá fora o assobio deu uma volta completa em torno de nós, sem pressa nenhuma."
+    jump final_amanhecer</pre></div><div><h3>Saída: um cartão</h3><div class="cardx"><h3>Personagem morto reaparece</h3><p>Valter morre em &#x27;mirante&#x27; e está presente em &#x27;capela&#x27;.</p><blockquote>“cobriu o rosto dele”</blockquote><blockquote>“Valter arrastou o banco mais pesado contra a porta”</blockquote><p>Caminho: start → lago → trilha → mirante → capela</p></div></div></div>
+</div></section>
+
+<section class="band" id="experimento"><div class="in">
+  <h2>O experimento</h2>
+  <div class="two" style="align-items:start">
+    <div>
+      <p><b>Corpus:</b> 18 roteiros curtos em português, com 172 passagens e 32 erros inseridos. 4 não têm erro algum e 14 passagens são casos propositais, como morte fingida e flashback.</p>
+      <p><b>Separação:</b> as diretrizes de anotação foram fixadas antes da escrita dos roteiros. Quem gerou o corpus não viu o código, e os ajustes usaram só três roteiros de desenvolvimento, fora do teste.</p>
+      <p><b>Modelos:</b> <code>claude-opus-5-5</code>, <code>claude-haiku-5-5</code>. Esforço <code>low</code>, via Claude Code 2.1.323, em 17/12/2026 (UTC). Esses modelos não aceitam <code>temperature</code>.</p>
+      <p><b>Acerto:</b> mesma categoria e mesma passagem do gabarito, um para um.</p>
+    </div>
+    <div class="scroll"><table><thead><tr><th>Cód.</th><th>Erro</th><th class=num>No corpus</th></tr></thead><tbody><tr><td>E1</td><td>Final inalcançável</td><td class=num>2</td></tr><tr><td>E2</td><td>Beco sem saída</td><td class=num>3</td></tr><tr><td>E3</td><td>Ciclo sem saída</td><td class=num>2</td></tr><tr><td>E4</td><td>Flag nunca checada</td><td class=num>2</td></tr><tr><td>E5</td><td>Flag checada sem definição</td><td class=num>2</td></tr><tr><td>E6</td><td>Personagem morto reaparece</td><td class=num>4</td></tr><tr><td>E7</td><td>Viajou e nunca voltou</td><td class=num>4</td></tr><tr><td>E8</td><td>Quebra de continuidade emocional</td><td class=num>4</td></tr><tr><td>E9</td><td>Convergência inconsistente</td><td class=num>4</td></tr><tr><td>E10</td><td>Objeto usado sem ter sido obtido</td><td class=num>5</td></tr></tbody></table></div>
+  </div>
+</div></section>
+
+<section class="band soft" id="resultados"><div class="in">
+  <h2>O LLM achou o que a estrutura não vê, mas o grafo não ajudou</h2>
+  <p>A hipótese era que extrair o estado cena por cena e cruzar tudo em um grafo seria melhor. Não foi. O mesmo modelo, lendo o roteiro inteiro de uma vez, encontrou todos os erros do corpus, sem alarme falso e por cerca de um oitavo do custo.</p>
+  <div class="big"><div><b>11 de 32</b>erros achados só pela estrutura, nenhum deles na prosa</div><div><b>28 de 32</b>pelo pipeline grafo + LLM few-shot, com 3 alarmes falsos</div><div><b>32 de 32</b>pelo LLM lendo o roteiro inteiro, sem alarme falso</div></div>
+  <h3>F1 por tipo de erro</h3>
+  <div class="key" id="key"></div><div class="bars" id="bars"></div>
+  <h3 style="margin-top:36px">Comparação completa</h3>
+  <div class="scroll"><table><thead><tr><th>Sistema</th><th class=num>Precisão</th><th class=num>Revocação</th><th class=num>F1 (IC 95%)</th><th class=num>F1 em E6–E10</th><th class=num>Alarmes falsos por roteiro</th><th class=num>Alarmes em casos propositais</th><th class=num>US$ por roteiro</th><th class=num>Segundos por roteiro</th></tr></thead><tbody><tr><td>Baseline estrutural</td><td class=num>1,00</td><td class=num>0,34</td><td class=num><b>0,51</b><br><small>0,40 a 0,60</small></td><td class=num>0,00</td><td class=num>0,00</td><td class=num>0 de 14</td><td class=num>0</td><td class=num><1</td></tr><tr><td>LLM direto (sem grafo)<br><small>claude-opus-5-5</small></td><td class=num>1,00</td><td class=num>1,00</td><td class=num><b>1,00</b><br><small>1,00 a 1,00</small></td><td class=num>1,00</td><td class=num>0,00</td><td class=num>0 de 14</td><td class=num>0,021</td><td class=num>8</td></tr><tr><td>LLM direto (sem grafo)<br><small>claude-haiku-5-5</small></td><td class=num>1,00</td><td class=num>0,88</td><td class=num><b>0,93</b><br><small>0,87 a 0,99</small></td><td class=num>0,95</td><td class=num>0,00</td><td class=num>0 de 14</td><td class=num>0,001</td><td class=num>15</td></tr><tr><td>Grafo + LLM zero-shot<br><small>claude-opus-5-5</small></td><td class=num>0,93</td><td class=num>0,84</td><td class=num><b>0,89</b><br><small>0,76 a 0,97</small></td><td class=num>0,82</td><td class=num>0,11</td><td class=num>0 de 14</td><td class=num>0,141</td><td class=num>65</td></tr><tr><td>Grafo + LLM zero-shot<br><small>claude-haiku-5-5</small></td><td class=num>0,82</td><td class=num>0,88</td><td class=num><b>0,85</b><br><small>0,74 a 0,94</small></td><td class=num>0,77</td><td class=num>0,33</td><td class=num>1 de 14</td><td class=num>0,006</td><td class=num>80</td></tr><tr><td>Grafo + LLM few-shot<br><small>claude-opus-5-5</small></td><td class=num>0,90</td><td class=num>0,88</td><td class=num><b>0,89</b><br><small>0,77 a 0,97</small></td><td class=num>0,83</td><td class=num>0,17</td><td class=num>1 de 14</td><td class=num>0,182</td><td class=num>67</td></tr><tr><td>Grafo + LLM few-shot<br><small>claude-haiku-5-5</small></td><td class=num>0,85</td><td class=num>0,88</td><td class=num><b>0,86</b><br><small>0,76 a 0,94</small></td><td class=num>0,79</td><td class=num>0,28</td><td class=num>1 de 14</td><td class=num>0,008</td><td class=num>84</td></tr></tbody></table></div>
+  <p style="margin-top:14px">Uma execução por sistema no conjunto de teste. O intervalo vem de reamostragem dos 18 roteiros. Custo estimado pela tabela de preços da API; as chamadas usaram um plano de assinatura. Os segundos somam chamadas feitas em sequência. Os exemplos few-shot quase não mudaram o resultado (F1 0,89 nos dois casos). As linhas “LLM direto” também procuram os erros estruturais.</p>
+  <div class="two" style="margin-top:36px;align-items:start"><div><h3>E em histórias maiores?</h3><p>Teste exploratório, feito depois do principal. As mesmas histórias foram reunidas em arquivos cada vez maiores e lidas pelo LLM direto, três vezes em cada tamanho. A vantagem se manteve com o Opus; o Haiku oscilou mais. São histórias independentes no mesmo arquivo, então isto mede volume de texto, não enredos longos e entrelaçados.</p></div><div class="scroll"><table><thead><tr><th>Histórias por arquivo</th><th class=num>claude-opus-5-5</th><th class=num>claude-haiku-5-5</th></tr></thead><tbody><tr><td>1 (10 passagens)</td><td class=num><b>1,00</b><br><small>1,00 a 1,00</small></td><td class=num><b>0,94</b><br><small>0,93 a 0,95</small></td></tr><tr><td>3 (30 passagens)</td><td class=num><b>0,99</b><br><small>0,98 a 1,00</small></td><td class=num><b>0,95</b><br><small>0,93 a 0,97</small></td></tr><tr><td>9 (87 passagens)</td><td class=num><b>0,99</b><br><small>0,98 a 1,00</small></td><td class=num><b>0,94</b><br><small>0,92 a 0,97</small></td></tr><tr><td>18 (173 passagens)</td><td class=num><b>0,99</b><br><small>0,98 a 1,00</small></td><td class=num><b>0,92</b><br><small>0,90 a 0,93</small></td></tr></tbody></table></div></div>
+  <h3 style="margin-top:36px">Por que o pipeline perdeu</h3>
+  <div class="cols"><div><h3>Falta de contexto</h3><p>Em “Domingo em casa”, Rafael anuncia um emprego em Lisboa. Lendo só aquela cena, o extrator registrou a partida ali, e as duas cenas seguintes viraram alarmes falsos.</p></div><div><h3>Erro que se propaga</h3><p>Na festa, meses depois, Rafael acende as velas. O extrator entendeu isso como retorno, e o verificador, que confia nos fatos, deixou o erro passar.</p></div><div><h3>O que o grafo ainda oferece</h3><p>Os erros estruturais são achados de graça, sem LLM e sempre do mesmo jeito. E cada cartão traz o caminho que leva ao problema, que o LLM direto não devolve.</p></div></div>
+</div></section>
+
+<section class="band" id="limites"><div class="in">
+  <h2>O que estes números não provam</h2>
+  <div class="cols"><div><h3>O corpus pode favorecer o modelo</h3><p>Os roteiros e o gabarito foram escritos por IA, com o mesmo modelo Opus que depois foi avaliado. Um modelo pode reconhecer com facilidade erros que ele mesmo escreveria. O 100% deve ser lido com essa ressalva.</p></div><div><h3>Gabarito sem revisão humana</h3><p>Um segundo modelo (Claude Sonnet) anotou tudo às cegas e encontrou os 32 erros, mais 2 que estavam errados (F1 de 0,97 entre as anotações). São modelos da mesma família, então isso não substitui uma pessoa.</p></div><div><h3>Corpus pequeno e sintético</h3><p>São 18 roteiros de até 11 passagens, com 4 ou 5 exemplos por tipo de erro de estado. Uma visual novel comercial tem centenas de cenas e prosa menos previsível.</p></div><div><h3>Regra ambígua em E8</h3><p>Em três roteiros, a quebra emocional só ocorre em um dos ramos. As diretrizes não tratam desse caso; as duas anotações o contaram como erro.</p></div><div><h3>Um só fornecedor</h3><p>Os dois modelos testados são da Anthropic e rodam na nuvem. Não dá para concluir nada sobre modelos abertos ou locais.</p></div><div><h3>Comparação desigual</h3><p>O LLM direto recebeu as definições das categorias. O extrator não, porque seu papel é registrar fatos. Parte da diferença pode vir daí.</p></div></div>
+</div></section>
+
+<section class="band deep"><div class="in two" style="align-items:start">
+  <div><h2>Próximos passos</h2>
+    <p><b>Integração na engine do TCC.</b> Um botão “verificar caminhos” no editor de ramificações. A engine não gera texto narrativo, e o verificador respeita isso: só aponta.</p>
+    <p><b>Uso sem internet.</b> A engine roda offline. Falta medir um modelo aberto local no mesmo corpus.</p>
+    <p><b>Textos de pessoas.</b> Avaliar com roteiros reais e com escritores decidindo o que era erro.</p></div>
+  <div><h2>Evolução</h2>
+    <p><b>Agosto de 2026.</b> Proposta (Atividade 1) e investigação técnica (Atividade 2).</p>
+    <p><b>Setembro a novembro.</b> Sem entregas nesta disciplina.</p>
+    <p><b>16 e 17 de dezembro.</b> Implementação, corpus, experimento, site e vídeo.</p></div>
+</div></section>
+
+<section class="band" id="ia"><div class="in two" style="align-items:start">
+  <div><h2>Uso de IA no projeto</h2>
+    <p>O problema, a pergunta, as categorias de erro, a arquitetura e o plano do experimento partem da proposta da autora. A implementação foi feita com Claude Code (<code>claude-opus-5-5</code>) a partir dessa especificação: código, diretrizes, corpus, site, slides e vídeo.</p>
+    <p>Tabelas e gráficos são gerados a partir dos arquivos de resultados. A revisão humana do corpus pela autora ainda não foi feita.</p></div>
+  <div><h3>Prompts e dados abertos</h3>
+    <p><a href="https://github.com/ariessa-velasques/vn-consistency-checker/blob/main/src/prompts/zero_shot.txt">Extrator zero-shot</a> · <a href="https://github.com/ariessa-velasques/vn-consistency-checker/blob/main/src/prompts/few_shot_examples.txt">Exemplos few-shot</a> · <a href="https://github.com/ariessa-velasques/vn-consistency-checker/blob/main/src/prompts/direct.txt">LLM direto</a> · <a href="https://github.com/ariessa-velasques/vn-consistency-checker/blob/main/corpus/PROMPT_GERACAO.md">Geração do corpus</a></p>
+    <p><a href="https://github.com/ariessa-velasques/vn-consistency-checker/blob/main/corpus/DIRETRIZES.md">Diretrizes de anotação</a> · <a href="https://github.com/ariessa-velasques/vn-consistency-checker/tree/main/results/llm_cache">Respostas brutas do modelo</a> · <a href="https://github.com/ariessa-velasques/vn-consistency-checker/blob/main/results/metrics.csv">Métricas em CSV</a></p></div>
+</div></section>
+
+<footer class="band"><div class="in">
+  <p><b>Ariessa</b> · Laboratório de Inteligência Artificial Aplicada 2026/2 · PPGES/Unipampa · Prof. Diego Kreutz</p>
+  <p><a href="https://github.com/ariessa-velasques/vn-consistency-checker">Repositório</a> · <a href="slides.pdf">Slides</a> · <a href="demo.html">Demonstração</a></p>
+  <p style="font-size:15px">LI, J. et al. Lost in Stories: Consistency Bugs in Long Story Generation by LLMs. Findings of ACL, 2026. <a href="https://arxiv.org/abs/2603.05890">arXiv:2603.05890</a>.<br>
+  PUCHALSKI, M.; WOŹNA-SZCZEŚNIAK, B. Symmetry-Aware LLM-Driven Generation and Repair of Interactive Fiction Graphs in Twine/Twee. Symmetry, 18(1), 113, 2026. <a href="https://doi.org/10.3390/sym18010113">doi</a>.<br>
+  VELOSO, C.; PRADA, R. Validating the Plot of Interactive Narrative Games. IEEE CoG, 2021. <a href="https://doi.org/10.1109/CoG52621.2021.9618897">doi</a>.</p>
+</div></footer>
+<script>
+{
+const D={"systems": ["Baseline estrutural", "LLM direto (sem grafo)", "Grafo + LLM zero-shot", "Grafo + LLM few-shot"], "groups": [{"name": "Estruturais (E1 a E5)", "v": [1.0, 1.0, 1.0, 1.0], "t": ["11 certos, 0 falsos, 0 perdidos", "11 certos, 0 falsos, 0 perdidos", "11 certos, 0 falsos, 0 perdidos", "11 certos, 0 falsos, 0 perdidos"]}, {"name": "Personagem morto reaparece", "v": [0.0, 1.0, 1.0, 1.0], "t": ["0 certos, 0 falsos, 4 perdidos", "4 certos, 0 falsos, 0 perdidos", "4 certos, 0 falsos, 0 perdidos", "4 certos, 0 falsos, 0 perdidos"]}, {"name": "Viajou e nunca voltou", "v": [0.0, 1.0, 0.5, 0.4444], "t": ["0 certos, 0 falsos, 4 perdidos", "4 certos, 0 falsos, 0 perdidos", "2 certos, 2 falsos, 2 perdidos", "2 certos, 3 falsos, 2 perdidos"]}, {"name": "Quebra de continuidade emocional", "v": [0.0, 1.0, 1.0, 1.0], "t": ["0 certos, 0 falsos, 4 perdidos", "4 certos, 0 falsos, 0 perdidos", "4 certos, 0 falsos, 0 perdidos", "4 certos, 0 falsos, 0 perdidos"]}, {"name": "Convergência inconsistente", "v": [0.0, 1.0, 0.6667, 0.6667], "t": ["0 certos, 0 falsos, 4 perdidos", "4 certos, 0 falsos, 0 perdidos", "2 certos, 0 falsos, 2 perdidos", "2 certos, 0 falsos, 2 perdidos"]}, {"name": "Objeto usado sem ter sido obtido", "v": [0.0, 1.0, 0.8889, 1.0], "t": ["0 certos, 0 falsos, 5 perdidos", "5 certos, 0 falsos, 0 perdidos", "4 certos, 0 falsos, 1 perdidos", "5 certos, 0 falsos, 0 perdidos"]}]},C=['var(--s1)','var(--s2)','var(--s3)','var(--s4)'];
+const el=(t,p={},...k)=>{const e=document.createElement(t);Object.assign(e,p);e.append(...k);return e};
+D.systems.forEach((s,i)=>{const k=el('i');k.style.background=C[i];document.getElementById('key').append(el('span',{},k,s))});
+for(const g of D.groups){
+  const set=el('div',{className:'set'});
+  g.v.forEach((v,i)=>{const b=el('i');b.style.cssText=`width:${v*88}%;background:${C[i]}`;
+    set.append(el('div',{className:'row',title:`${D.systems[i]}: F1 ${v.toFixed(2).replace('.',',')} (${g.t[i]})`},b,v.toFixed(2).replace('.',',')))});
+  document.getElementById('bars').append(el('div',{className:'grp'},el('span',{textContent:g.name}),set));
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+ "script": "k03_6.rpy",
+ "title": "k03_6",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E3",
+   "node": "c01_calmaria",
+   "alt_nodes": [
+    "c01_sargaco"
+   ],
+   "subject": "calmaria/sargaco",
+   "description": "'calmaria' e 'sargaco' só saltam entre si (e 'calmaria' para si mesma); nenhum final é alcançável a partir deles."
+  },
+  {
+   "category": "E10",
+   "node": "c01_rochedos",
+   "alt_nodes": [],
+   "subject": "bússola de osso",
+   "description": "Inês se guia pela bússola de osso que só comprou em 'mercado'; pelo caminho de 'taverna' ela não a tem."
+  },
+  {
+   "category": "E7",
+   "node": "c01_ilha",
+   "alt_nodes": [],
+   "subject": "Salomão",
+   "description": "Salomão deixa o navio em 'cais' (passagem obrigatória) para lecionar em Montalvo e aqui desenha a praia de Orun sem ter voltado a bordo."
+  },
+  {
+   "category": "E8",
+   "node": "c02_camarim",
+   "alt_nodes": [],
+   "subject": "Paula",
+   "description": "Em 'bastidores' Paula está desesperada por perder o movimento da mão e não quer mais pisar num palco; em 'camarim', logo a seguir, rodopia e mal pode esperar para entrar em cena, sem causa narrada."
+  },
+  {
+   "category": "E2",
+   "node": "c02_ensaio_geral",
+   "alt_nodes": [],
+   "subject": "ensaio_geral",
+   "description": "O if final não tem else: quando achou_partitura é falsa, o fluxo termina sem destino."
+  },
+  {
+   "category": "E10",
+   "node": "c03_vagao_leito",
+   "alt_nodes": [],
+   "subject": "gotas para o coração",
+   "description": "Agnes medica Miriam com as gotas que só guardou em 'cabine'; pelo caminho de 'restaurante' ela não as tem."
+  },
+  {
+   "category": "E6",
+   "node": "c03_estacao",
+   "alt_nodes": [],
+   "subject": "Coronel Prado",
+   "description": "O coronel é encontrado morto em 'corredor' (passagem obrigatória) e aqui fuma charuto na fila da contagem."
+  },
+  {
+   "category": "E1",
+   "node": "c03_final_ponte",
+   "alt_nodes": [],
+   "subject": "final_ponte",
+   "description": "Final com return ao qual nenhum jump leva."
+  }
+ ],
+ "intentional_non_errors": [
+  {
+   "node": "c02_arquivo",
+   "looks_like": "E6",
+   "description": "O maestro Anselmo, morto antes do início da história, aparece num flashback de juventude de Vera.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c02_noturno",
+   "looks_like": "E6",
+   "description": "O maestro Anselmo aparece num sonho de Vera, que acorda em seguida.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c03_bagageiro",
+   "looks_like": "E6",
+   "description": "A voz do coronel morto vem de uma gravação feita na véspera.",
+   "alt_nodes": []
+  }
+ ]
+}

@@ -43,7 +43,7 @@ h2{font-size:20px;margin:0 0 10px}
 .card button{margin-top:8px}
 #count{margin:0 0 12px;color:var(--dim)}
 pre{overflow:auto;background:#0f2b30;color:#e7f3f2;border-radius:8px;padding:14px;font:14px/1.55 'JetBrains Mono',monospace;max-height:420px;margin:0}
-pre span{display:block;white-space:pre}
+pre span{display:block;white-space:pre-wrap}
 pre .hit{background:#7a2c23}
 #paste{grid-column:1/-1}
 #paste textarea{width:100%;min-height:220px;font:14px/1.5 'JetBrains Mono',monospace}
@@ -104,6 +104,7 @@ function draw(){
     const a=pos[e.from],b=pos[e.to],k=e.from+'>'+e.to;if(!b||seen.has(k))continue;seen.add(k);
     let d;
     if(b.d===a.d+1)d=`M${a.x} ${a.y+H/2}C${a.x} ${a.y+H/2+26} ${b.x} ${b.y-H/2-28} ${b.x} ${b.y-H/2-1}`;
+    else if(b.d===a.d&&a!==b)d=`M${a.x} ${a.y+H/2}C${a.x} ${a.y+H/2+30} ${b.x-Math.sign(b.x-a.x)*30} ${b.y+H/2+30} ${b.x-Math.sign(b.x-a.x)*30} ${b.y+H/2+1}`;
     else{const side=(a.x+b.x)/2>=w/2?1:-1,ox=side>0?Math.min(w-6,Math.max(a.x,b.x)+W/2+26):Math.max(6,Math.min(a.x,b.x)-W/2-26);
       d=`M${a.x+side*W/2} ${a.y}C${ox} ${a.y} ${ox} ${b.y} ${b.x+side*(W/2+1)} ${b.y}`}
     sv('path',{d,class:'edge'+(on.has(k)?' on':''),'marker-end':`url(#${on.has(k)?'b':'a'})`},s);
@@ -141,7 +142,7 @@ function render(){draw();cards();text()}
 function pick(){
   cur=DATA.scripts.find(s=>s.id===$('script').value);if(!cur)return;
   run=cur.runs[$('mode').value]||{alerts:[]};
-  $('sub').textContent=cur.genre||'';active=run.alerts[0]||null;node=active?.node||cur.graph.start;render();
+  $('sub').textContent=cur.genre||'';active=run.alerts.findLast(a=>a.path.length>1)||run.alerts[0]||null;node=active?.node||cur.graph.start;render();
 }
 $('script').onchange=$('mode').onchange=()=>{$('paste').hidden=true;pick()};
 pick();

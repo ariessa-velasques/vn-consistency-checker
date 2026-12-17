@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E10\", \"node\": \"cofre\", \"subject\": \"chavinha de prata\", \"message\": \"O cofre é aberto com a chavinha, que só é obtida em 'sala'; pelo caminho 'escritorio' o jogador chega ao cofre sem tê-la.\", \"evidence\": [\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\", \"Helena guardou a chave no bolso do casaco.\"]}, {\"category\": \"E6\", \"node\": \"final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre no jantar, mas em final_clarice aparece vivo acompanhando a patroa, sem explicação, em todos os caminhos que chegam ali.\", \"evidence\": [\"Não há pulso. Está morto. Sinto muito.\", \"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"]}]}",
+ "output_tokens": 1470,
+ "input_tokens": 3692,
+ "cli_cost_usd": 0.0008961700000000001,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 11.62,
+ "date": "2026-12-17T02:26:11+00:00",
+ "cost_usd": 0.0011042
+}

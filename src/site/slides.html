@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slides do verificador</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:#000;font:34px/1.35 Figtree,Arial,sans-serif}
+section{width:1280px;height:720px;padding:56px 72px;position:relative;overflow:hidden;break-after:page;background:#fff;display:flex;flex-direction:column}
+h1{font-size:60px;line-height:1.08;margin:0 0 24px;font-weight:800;text-wrap:balance}
+h2{font-size:48px;line-height:1.1;margin:0 0 28px;font-weight:800;text-wrap:balance}
+p{margin:0 0 18px}
+.n{position:absolute;right:36px;bottom:22px;font-size:32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;flex:1;min-height:0}
+svg,img{max-width:100%;display:block}
+.path{display:flex;align-items:center;justify-content:space-between;flex:1}
+.box{width:500px;border:4px solid #113c43;border-radius:10px;padding:24px}
+.box b{display:block;margin-bottom:10px}.box.bad{border-color:#e8503f;background:#ffe9e5}
+.arr{font-size:70px}
+dl{display:grid;grid-template-columns:430px 1fr;gap:26px 36px;margin:0}dt{font-weight:800}dd{margin:0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:16px}.flow div{border-top:10px solid #00b894;padding-top:16px;font-size:32px}.flow b{font-size:36px;display:block;margin-bottom:8px}
+.bar{display:grid;grid-template-columns:440px 1fr;gap:24px;align-items:center;margin-bottom:24px}
+.bar i{display:flex;align-items:center;height:64px;border-radius:0 8px 8px 0;background:#9db3b4}.bar.k i{background:#e8503f}
+.bar span{display:flex;align-items:center;gap:18px;font-weight:800;font-size:44px}
+ul{margin:0;padding-left:36px}li{margin-bottom:20px}
+@media screen{body{background:#d5dddd}section{margin:0 auto 20px}.one section{display:none}.one section.on{display:flex;margin:0;transform-origin:0 0}.one{overflow:hidden;background:#fff}}
+</style></head><body>
+<section><div class="two"><div><h1>O personagem morreu na ponte. Por que ele está no jantar?</h1><p>Verificador de consistência narrativa para visual novels</p><p><b>Ariessa</b><br>LIAA 2026/2, Unipampa</p></div>{{scene}}</div></section>
+<section><h2>Quem escreve não consegue reler todos os caminhos</h2><div class="path"><div class="box"><b>mirante</b>“Nádia tirou o casaco e cobriu o rosto dele.”</div><div class="arr">→</div><div class="box bad"><b>capela</b>“Valter arrastou o banco mais pesado contra a porta.”</div></div><p>Um programa que só vê a estrutura não percebe que Valter morreu.</p></section>
+<section><h2>Nos trabalhos que levantei, falta ler a prosa e só avisar</h2><dl><dt>Veloso e Prada, 2021</dt><dd>Métricas de caminho em Twine</dd><dt>Puchalski e Woźna-Szcześniak, 2026</dt><dd>Estado no nome das passagens; o LLM reescreve</dd><dt>Li et al., 2026</dt><dd>Contradições em histórias lineares</dd><dt>Este projeto</dt><dd>Estado da prosa livre, história ramificada, sem reescrever</dd></dl></section>
+<section><h2>A proposta: o LLM lê cada cena e o grafo confere os caminhos</h2><div class="flow"><div><b>Parser</b>Script vira grafo</div><div><b>Extrator</b>LLM anota vida, lugar, emoção e objetos</div><div><b>Verificador</b>Percorre os caminhos</div><div><b>Cartão</b>Trecho, caminho e “foi proposital”</div></div><p style="margin-top:56px">Todo fato precisa citar um trecho literal do roteiro.</p></section>
+<section><h2>O teste: 18 roteiros, 32 erros, 10 categorias</h2><dl><dt>Baseline estrutural</dt><dd>Só o grafo, sem LLM</dd><dt>LLM direto</dt><dd>Lê o roteiro inteiro, sem grafo</dd><dt>Grafo + LLM</dt><dd>Cena por cena, zero-shot e few-shot</dd><dt>Modelos</dt><dd>claude-opus-5-5 e claude-haiku-5-5, esforço low, plano pago</dd></dl><p style="margin-top:36px">Ajustes só em 3 roteiros separados.</p></section>
+<section><h2>Ler a história inteira venceu o grafo</h2><div style="flex:1"><div class="bar"><div>Só estrutura</div><span><i style="width:{{w0}}px"></i>{{v0}}</span></div><div class="bar"><div>Grafo + LLM few-shot</div><span><i style="width:{{w1}}px"></i>{{v1}}</span></div><div class="bar k"><div>LLM direto</div><span><i style="width:{{w2}}px"></i>{{v2}}</span></div><p>Erros encontrados, de 32. claude-opus-5-5.</p><p>O LLM direto custou US$ {{c2}} por roteiro; o grafo + LLM, US$ {{c1}}.</p></div></section>
+<section><h2>Separar em cenas tirou o contexto do modelo</h2><div class="path"><div class="box"><b>Na mesa</b>“Consegui o emprego em Lisboa.”</div><div class="arr">→</div><div class="box"><b>O extrator anotou</b>Rafael já partiu</div></div><p>As duas cenas seguintes viraram alarmes falsos.</p></section>
+<section><h2>Demonstração</h2><img src="demo.png" alt="Interface de revisão" style="height:450px;width:auto;align-self:flex-start;border:2px solid #9db3b4"><p style="margin-top:20px">{{demo_url}}</p></section>
+<section><h2>O 100% pede cautela</h2><ul><li>O corpus foi escrito pelo mesmo modelo avaliado.</li><li>Um segundo modelo validou o gabarito às cegas. Falta a revisão humana.</li><li>São roteiros curtos. Reunidos em um arquivo de 173 passagens, o F1 médio foi {{scale}}.</li></ul></section>
+<section><h2>O que fica e o que vem</h2><ul><li><b>Contribuição:</b> corpus anotado, quatro sistemas comparados, ferramenta que só avisa.</li><li><b>Achado:</b> dar a história inteira ao modelo vale mais que cruzar fatos isolados.</li><li><b>Próximo:</b> botão no editor do TCC, modelo local e roteiros de pessoas.</li></ul><p style="margin-top:auto">{{site_url}}</p></section>
+<script>
+{
+const S=[...document.querySelectorAll('section')];S.forEach((s,i)=>{if(i){const n=document.createElement('div');n.className='n';n.textContent=i+1;s.append(n)}});
+let i=-1;const go=k=>{i=Math.max(0,Math.min(S.length-1,k));document.body.className='one';const z=Math.min(innerWidth/1280,innerHeight/720);S.forEach((s,j)=>{s.classList.toggle('on',j===i);s.style.transform=`translate(${(innerWidth-1280*z)/2}px,${(innerHeight-720*z)/2}px) scale(${z})`})};
+// setas, espaço ou clique apresentam; Esc volta à lista
+addEventListener('keydown',e=>{if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();go(i+1)}else if(['ArrowLeft','PageUp'].includes(e.key))go(Math.max(i,1)-1);else if(e.key==='Escape'){i=-1;document.body.className='';S.forEach(s=>s.style.transform='')}});
+addEventListener('click',()=>go(i+1));addEventListener('resize',()=>{if(i>=0)go(i)});
+}
+</script></body></html>

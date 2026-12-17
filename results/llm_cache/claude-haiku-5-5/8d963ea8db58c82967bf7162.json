@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"c02_reator\", \"subject\": \"c02_codigo_reator\", \"message\": \"A condição lê c02_codigo_reator, que só é atribuída em c02_ponte_comando e não tem default; pelo caminho enfermaria → corredor → reator ela nunca é definida.\", \"evidence\": [\"if c02_codigo_reator:\"]}, {\"category\": \"E6\", \"node\": \"c02_final_pouso\", \"subject\": \"Juno\", \"message\": \"Juno morre em c02_reator ('Sinais vitais do engenheiro: ausentes') e, em todos os caminhos até este final, reaparece vivo e ativo sem explicação.\", \"evidence\": [\"Sinais vitais do engenheiro: ausentes. Vou parar de contar, se a senhora permitir.\", \"Juno foi na frente, testando o chão com a ponta da bota\"]}, {\"category\": \"E7\", \"node\": \"c01_aniversario\", \"subject\": \"Rafael\", \"message\": \"Rafael parte para Lisboa por contrato de três anos e, em todos os caminhos, aparece fisicamente na festa de aniversário sem retorno narrado.\", \"evidence\": [\"Contrato de três anos.\", \"Rafael acendeu as velas, queimou a ponta do dedo no fósforo e foi o primeiro a puxar o parabéns.\"]}]}",
+ "output_tokens": 4575,
+ "input_tokens": 6822,
+ "cli_cost_usd": 0.0024794,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 24.54,
+ "date": "2026-12-17T02:29:12+00:00",
+ "cost_usd": 0.0029697
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife (entrega o chalé e sobe no ônibus sem olhar para o mar) e, em todos os caminhos que chegam ao final_rede, reaparece na casa sem retorno narrado.\", \"evidence\": [\"entregou o chalé ao novo inquilino\", \"subiu sem olhar para o mar\", \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas, uma para cada mão estendida.\"]}, {\"category\": \"E8\", \"node\": \"sala\", \"subject\": \"Mirela\", \"message\": \"Mirela diz sentir nojo do pai na passagem sotao e, na passagem seguinte sala, brinda ao pai como 'o melhor pai que alguém já teve', sem causa narrada.\", \"evidence\": [\"Eu tenho nojo dele, Otávio. Nojo.\", \"Mirela veio cantarolando da cozinha com uma garrafa de vinho.\", \"Ao melhor pai que alguém já teve!\"]}]}",
+ "output_tokens": 3948,
+ "input_tokens": 3855,
+ "cli_cost_usd": 0.00213642,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 22.4,
+ "date": "2026-12-17T02:27:14+00:00",
+ "cost_usd": 0.0023595
+}

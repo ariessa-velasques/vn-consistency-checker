@@ -1,0 +1,69 @@
+{
+ "script": "k03_3.rpy",
+ "title": "k03_3",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E2",
+   "node": "c01_porta_fundos",
+   "alt_nodes": [],
+   "subject": "quintal_de_tras",
+   "description": "A opção 'Pular a janela' salta para 'quintal_de_tras', label que não existe."
+  },
+  {
+   "category": "E10",
+   "node": "c01_escada",
+   "alt_nodes": [],
+   "subject": "medalha de São Bento",
+   "description": "Lia ergue a medalha ('a prata benta') que só pegou em 'sotao'; pelo caminho de 'cozinha' ela não a tem."
+  },
+  {
+   "category": "E8",
+   "node": "c02_fogueira",
+   "alt_nodes": [],
+   "subject": "Júlio",
+   "description": "Em 'cozinha_escola' Júlio chora de raiva e expulsa Sofia; em 'fogueira', logo a seguir, ele a abraça e a chama de melhor dupla, sem causa narrada."
+  },
+  {
+   "category": "E9",
+   "node": "c02_lanternas",
+   "alt_nodes": [],
+   "subject": "Henrique",
+   "description": "Henrique se muda para Curitiba em 'rodoviaria' mas fica em 'terraco'; 'lanternas' o mostra presente na beira do rio."
+  },
+  {
+   "category": "E10",
+   "node": "c03_marina",
+   "alt_nodes": [],
+   "subject": "recibo da marina",
+   "description": "Norma mostra ao vigia o papel carimbado que só encontrou em 'escritorio'; pelo caminho de 'cemiterio' ela não o tem."
+  },
+  {
+   "category": "E1",
+   "node": "c03_final_irene",
+   "alt_nodes": [],
+   "subject": "final_irene",
+   "description": "Final com return ao qual nenhum jump leva."
+  }
+ ],
+ "intentional_non_errors": [
+  {
+   "node": "c01_corredor",
+   "looks_like": "E6",
+   "description": "Vó Zulmira morreu antes do início da história e aparece como fantasma, assumido pelo texto.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c01_conversa",
+   "looks_like": "E6",
+   "description": "O fantasma da avó conversa e confirma que morreu.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c03_barco",
+   "looks_like": "E6",
+   "description": "Leônidas era dado como morto desde 'start'; ele forjou a própria morte e explica como.",
+   "alt_nodes": []
+  }
+ ]
+}

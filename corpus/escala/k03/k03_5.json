@@ -1,0 +1,56 @@
+{
+ "script": "k03_5.rpy",
+ "title": "k03_5",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E4",
+   "node": "c02_cabana",
+   "alt_nodes": [
+    "c02_mirante"
+   ],
+   "subject": "ouviu_assobio",
+   "description": "A flag ouviu_assobio é atribuída em 'cabana' e em 'mirante' e nunca é lida em condição alguma."
+  },
+  {
+   "category": "E9",
+   "node": "c02_trilha",
+   "alt_nodes": [],
+   "subject": "Tomé",
+   "description": "Tomé se afoga em 'lago' mas continua vivo em 'cabana'; 'trilha' o mostra andando à frente do grupo."
+  },
+  {
+   "category": "E6",
+   "node": "c02_capela",
+   "alt_nodes": [],
+   "subject": "Valter",
+   "description": "Valter cai do mirante e morre em 'mirante' (passagem obrigatória) e aqui arrasta o banco contra a porta."
+  }
+ ],
+ "intentional_non_errors": [
+  {
+   "node": "c01_conserto",
+   "looks_like": "E8",
+   "description": "Bel e Murilo brigam feio em 'despensa'; aqui passam dois dias, há explicação e pedido de desculpas dos dois lados.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c01_carta",
+   "looks_like": "E7",
+   "description": "Jô, que se mudou para Florianópolis em 'start', fala por carta.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c01_cochilo",
+   "looks_like": "E7",
+   "description": "Jô aparece sentada no sofá, mas é um sonho de Bel.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c01_final_portao",
+   "looks_like": "E7",
+   "description": "Jô está presente, mas o texto narra a viagem de volta e a semana de folga.",
+   "alt_nodes": []
+  }
+ ]
+}

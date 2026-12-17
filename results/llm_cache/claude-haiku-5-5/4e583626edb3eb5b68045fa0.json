@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"c03_votacao\", \"subject\": \"c03_naomi_aliada\", \"message\": \"A condição do menu lê c03_naomi_aliada, que nunca é atribuída nem declarada com default em nenhum caminho.\", \"evidence\": [\"\\\"Pedir que Naomi defenda a estufa\\\" if c03_naomi_aliada:\"]}, {\"category\": \"E7\", \"node\": \"c02_final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife e parte no ônibus, mas reaparece no fim como presente na casa, sem retorno narrado, em todos os caminhos que chegam ali.\", \"evidence\": [\"\\\"O ônibus das seis parou na estrada. Ela beijou a testa de cada um e subiu sem olhar para o mar.\\\"\", \"\\\"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas, uma para cada mão estendida.\\\"\"]}, {\"category\": \"E8\", \"node\": \"c02_sala\", \"subject\": \"Mirela\", \"message\": \"Após o ramo do sótão, em que Mirela sente nojo do pai, a passagem seguinte mostra-a cantarolando e exaltando o pai, sem causa narrada.\", \"evidence\": [\"\\\"Leu todas em pé. Depois rasgou uma por uma, soluçando, com as mãos cheias de papel picado.\\\"\", \"\\\"Mirela veio cantarolando da cozinha com uma garrafa de vinho.\\\"\", \"\\\"Ao melhor pai que alguém já teve!\\\"\"]}, {\"category\": \"E9\", \"node\": \"c03_assembleia\", \"subject\": \"Ravi\", \"message\": \"No ramo da comporta, Ravi está vivo e presente, mas a assembleia o trata como morto, ou seja, a passagem assume só o estado de um dos ramos.\", \"evidence\": [\"\\\"Eu estava no controle da comporta leste quando o rádio chiou.\\\"\", \"\\\"Eu contei errado. Eram trezentos.\\\"\", \"\\\"Antes da pauta, um minuto pelo nosso colega Ravi, que o deserto levou.\\\"\"]}]}",
+ "output_tokens": 4739,
+ "input_tokens": 6930,
+ "cli_cost_usd": 0.0035007,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 24.85,
+ "date": "2026-12-17T02:28:36+00:00",
+ "cost_usd": 0.0030625
+}

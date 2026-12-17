@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_irene\", \"subject\": \"final_irene\", \"message\": \"Nenhum jump ou menu a partir de start leva ao label final_irene.\", \"evidence\": [\"Irene esperava na plataforma com duas passagens e um vestido amarelo.\"]}, {\"category\": \"E10\", \"node\": \"marina\", \"subject\": \"recibo da marina\", \"message\": \"Norma mostra ao vigia o recibo carimbado, mas quem vem pelo cemitério nunca o encontrou: ele só é obtido no escritório.\", \"evidence\": [\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\", \"Ela dobrou o recibo e o guardou na carteira.\"]}]}",
+ "output_tokens": 360,
+ "input_tokens": 3643,
+ "cli_cost_usd": 0.012780000000000001,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 7.32,
+ "date": "2026-12-17T02:25:51+00:00",
+ "cost_usd": 0.021772
+}

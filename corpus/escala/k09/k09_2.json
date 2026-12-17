@@ -1,0 +1,166 @@
+{
+ "script": "k09_2.rpy",
+ "title": "k09_2",
+ "genre": "",
+ "errors": [
+  {
+   "category": "E8",
+   "node": "c02_sala",
+   "alt_nodes": [],
+   "subject": "Mirela",
+   "description": "Em 'sotao' Mirela descobre a vida dupla do pai, soluça e diz ter nojo dele; em 'sala', logo a seguir, beija o retrato e brinda ao melhor pai, sem causa narrada."
+  },
+  {
+   "category": "E7",
+   "node": "c02_final_rede",
+   "alt_nodes": [],
+   "subject": "Tia Celeste",
+   "description": "Tia Celeste vai morar em Recife em 'mare' (passagem obrigatória) e aqui passa o café na casa sem retorno narrado."
+  },
+  {
+   "category": "E9",
+   "node": "c03_assembleia",
+   "alt_nodes": [],
+   "subject": "Ravi",
+   "description": "Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso."
+  },
+  {
+   "category": "E5",
+   "node": "c03_votacao",
+   "alt_nodes": [],
+   "subject": "naomi_aliada",
+   "description": "A opção de menu lê naomi_aliada, variável que nunca é definida no script."
+  },
+  {
+   "category": "E4",
+   "node": "c05_cabana",
+   "alt_nodes": [
+    "c05_mirante"
+   ],
+   "subject": "ouviu_assobio",
+   "description": "A flag ouviu_assobio é atribuída em 'cabana' e em 'mirante' e nunca é lida em condição alguma."
+  },
+  {
+   "category": "E9",
+   "node": "c05_trilha",
+   "alt_nodes": [],
+   "subject": "Tomé",
+   "description": "Tomé se afoga em 'lago' mas continua vivo em 'cabana'; 'trilha' o mostra andando à frente do grupo."
+  },
+  {
+   "category": "E6",
+   "node": "c05_capela",
+   "alt_nodes": [],
+   "subject": "Valter",
+   "description": "Valter cai do mirante e morre em 'mirante' (passagem obrigatória) e aqui arrasta o banco contra a porta."
+  },
+  {
+   "category": "E3",
+   "node": "c07_calmaria",
+   "alt_nodes": [
+    "c07_sargaco"
+   ],
+   "subject": "calmaria/sargaco",
+   "description": "'calmaria' e 'sargaco' só saltam entre si (e 'calmaria' para si mesma); nenhum final é alcançável a partir deles."
+  },
+  {
+   "category": "E10",
+   "node": "c07_rochedos",
+   "alt_nodes": [],
+   "subject": "bússola de osso",
+   "description": "Inês se guia pela bússola de osso que só comprou em 'mercado'; pelo caminho de 'taverna' ela não a tem."
+  },
+  {
+   "category": "E7",
+   "node": "c07_ilha",
+   "alt_nodes": [],
+   "subject": "Salomão",
+   "description": "Salomão deixa o navio em 'cais' (passagem obrigatória) para lecionar em Montalvo e aqui desenha a praia de Orun sem ter voltado a bordo."
+  },
+  {
+   "category": "E8",
+   "node": "c08_camarim",
+   "alt_nodes": [],
+   "subject": "Paula",
+   "description": "Em 'bastidores' Paula está desesperada por perder o movimento da mão e não quer mais pisar num palco; em 'camarim', logo a seguir, rodopia e mal pode esperar para entrar em cena, sem causa narrada."
+  },
+  {
+   "category": "E2",
+   "node": "c08_ensaio_geral",
+   "alt_nodes": [],
+   "subject": "ensaio_geral",
+   "description": "O if final não tem else: quando achou_partitura é falsa, o fluxo termina sem destino."
+  },
+  {
+   "category": "E10",
+   "node": "c09_vagao_leito",
+   "alt_nodes": [],
+   "subject": "gotas para o coração",
+   "description": "Agnes medica Miriam com as gotas que só guardou em 'cabine'; pelo caminho de 'restaurante' ela não as tem."
+  },
+  {
+   "category": "E6",
+   "node": "c09_estacao",
+   "alt_nodes": [],
+   "subject": "Coronel Prado",
+   "description": "O coronel é encontrado morto em 'corredor' (passagem obrigatória) e aqui fuma charuto na fila da contagem."
+  },
+  {
+   "category": "E1",
+   "node": "c09_final_ponte",
+   "alt_nodes": [],
+   "subject": "final_ponte",
+   "description": "Final com return ao qual nenhum jump leva."
+  }
+ ],
+ "intentional_non_errors": [
+  {
+   "node": "c02_cozinha",
+   "looks_like": "E8",
+   "description": "Mirela rompe com Otávio em 'cartorio', mas aqui há pedido de perdão, conversa até o amanhecer e reconciliação narrada.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c04_conserto",
+   "looks_like": "E8",
+   "description": "Bel e Murilo brigam feio em 'despensa'; aqui passam dois dias, há explicação e pedido de desculpas dos dois lados.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c04_carta",
+   "looks_like": "E7",
+   "description": "Jô, que se mudou para Florianópolis em 'start', fala por carta.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c04_cochilo",
+   "looks_like": "E7",
+   "description": "Jô aparece sentada no sofá, mas é um sonho de Bel.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c04_final_portao",
+   "looks_like": "E7",
+   "description": "Jô está presente, mas o texto narra a viagem de volta e a semana de folga.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c08_arquivo",
+   "looks_like": "E6",
+   "description": "O maestro Anselmo, morto antes do início da história, aparece num flashback de juventude de Vera.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c08_noturno",
+   "looks_like": "E6",
+   "description": "O maestro Anselmo aparece num sonho de Vera, que acorda em seguida.",
+   "alt_nodes": []
+  },
+  {
+   "node": "c09_bagageiro",
+   "looks_like": "E6",
+   "description": "A voz do coronel morto vem de uma gravação feita na véspera.",
+   "alt_nodes": []
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"camarim\", \"subject\": \"Paula\", \"message\": \"Após Paula chorar sem som e declarar que nunca mais quer pisar num palco, na passagem seguinte ela rodopia rindo e mal pode esperar pelas luzes, sem nenhuma explicação narrada para a mudança.\", \"evidence\": [\"Ela chorava sem som, com a boca aberta, como se faltasse ar.\", \"Acabou. Eu nunca mais quero pisar num palco.\", \"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\", \"Nasci para usar isto! Mal posso esperar para as luzes acenderem.\"]}]}",
+ "output_tokens": 1999,
+ "input_tokens": 3681,
+ "cli_cost_usd": 0.0011607499999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 14.04,
+ "date": "2026-12-17T02:27:15+00:00",
+ "cost_usd": 0.0013675999999999998
+}

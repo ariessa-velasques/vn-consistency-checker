@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_ponte\", \"subject\": \"final_ponte\", \"message\": \"Nenhum caminho a partir de start salta para o label final_ponte.\", \"evidence\": [\"label final_ponte:\"]}, {\"category\": \"E6\", \"node\": \"estacao\", \"subject\": \"Coronel Prado\", \"message\": \"O coronel morreu no corredor (caminho obrigatório) e reaparece vivo na contagem da estação sem explicação.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E10\", \"node\": \"vagao_leito\", \"subject\": \"vidrinho de gotas para o coração\", \"message\": \"Agnes ministra as gotas de Miriam, mas só pegou o vidrinho no caminho da cabine, não no do restaurante.\", \"evidence\": [\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\"]}]}",
+ "output_tokens": 360,
+ "input_tokens": 3909,
+ "cli_cost_usd": 0.01288,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 7.39,
+ "date": "2026-12-17T02:25:59+00:00",
+ "cost_usd": 0.022836
+}

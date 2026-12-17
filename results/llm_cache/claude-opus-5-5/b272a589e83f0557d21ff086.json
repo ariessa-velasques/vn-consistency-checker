@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"c01_ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão parte de carroça para assumir a cadeira em Montalvo e depois aparece em Orun sem nenhum retorno narrado, em todos os caminhos.\", \"evidence\": [\"A universidade de Montalvo me deu a cadeira de geografia, capitã. Fica do outro lado da serra.\", \"Enquanto Pipo amarrava o bote, Salomão já tinha aberto o pergaminho sobre uma pedra\"]}, {\"category\": \"E3\", \"node\": \"c01_calmaria\", \"subject\": \"c01_calmaria\", \"message\": \"c01_calmaria e c01_sargaco só saltam um para o outro, e nenhum final é alcançável a partir deles.\", \"evidence\": [\"jump c01_sargaco\", \"jump c01_calmaria\"], \"alt_nodes\": [\"c01_sargaco\"]}, {\"category\": \"E10\", \"node\": \"c01_rochedos\", \"subject\": \"bússola de osso\", \"message\": \"Inês usa a bússola de osso, mas pelo caminho da taverna nunca a comprou.\", \"evidence\": [\"Inês abriu na palma a tampa de osso. A agulha tremeu\"]}, {\"category\": \"E8\", \"node\": \"c02_camarim\", \"subject\": \"Paula\", \"message\": \"Paula passa do desespero por não poder mais tocar à euforia de subir ao palco, sem nenhuma causa narrada entre as duas passagens.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Mal posso esperar para as luzes acenderem.\"]}, {\"category\": \"E2\", \"node\": \"c02_ensaio_geral\", \"subject\": \"c02_ensaio_geral\", \"message\": \"Quando c02_achou_partitura é falsa, o label termina sem jump, menu ou return.\", \"evidence\": [\"if c02_achou_partitura:\", \"    jump c02_noturno\"]}, {\"category\": \"E6\", \"node\": \"c03_estacao\", \"subject\": \"Coronel Prado\", \"message\": \"O coronel morreu e teve os olhos fechados por Agnes, mas reaparece vivo na plataforma sem explicação, em todos os caminhos.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E10\", \"node\": \"c03_vagao_leito\", \"subject\": \"gotas para o coração\", \"message\": \"Agnes usa as gotas de Miriam, mas só as obtém no caminho da cabine; pelo restaurante ela nunca as pegou.\", \"evidence\": [\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\"]}, {\"category\": \"E1\", \"node\": \"c03_final_ponte\", \"subject\": \"c03_final_ponte\", \"message\": \"Nenhum jump leva a c03_final_ponte, então esse final é inalcançável.\", \"evidence\": [\"label c03_final_ponte:\"]}]}",
+ "output_tokens": 1484,
+ "input_tokens": 7485,
+ "cli_cost_usd": 0.036083000000000004,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 18.1,
+ "date": "2026-12-17T02:28:11+00:00",
+ "cost_usd": 0.05962
+}

@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E5\", \"node\": \"votacao\", \"subject\": \"naomi_aliada\", \"message\": \"A opção do menu depende de naomi_aliada, mas essa variável nunca é atribuída nem declarada com default em nenhum caminho.\", \"evidence\": [\"\\\"Pedir que Naomi defenda a estufa\\\" if naomi_aliada:\"]}, {\"category\": \"E9\", \"node\": \"assembleia\", \"subject\": \"Ravi\", \"message\": \"A assembleia homenageia Ravi como morto, mas no ramo 'comporta' ele entra vivo pela comporta e chega à mesma passagem.\", \"evidence\": [\"go \\\"Antes da pauta, um minuto pelo nosso colega Ravi, que o deserto levou.\\\"\", \"\\\"Abri. Entraram duas toneladas de poeira e, no meio delas, o Ravi, de joelhos.\\\"\"]}]}",
+ "output_tokens": 414,
+ "input_tokens": 3667,
+ "cli_cost_usd": 0.0139038,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 9.02,
+ "date": "2026-12-17T02:25:55+00:00",
+ "cost_usd": 0.022948
+}

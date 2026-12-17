@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E9\", \"node\": \"c02_trilha\", \"subject\": \"Tomé\", \"message\": \"Tomé morre afogado no ramo do lago, mas a trilha, alcançada tanto pelo lago quanto pela cabana, o mostra vivo e andando à frente do grupo.\", \"evidence\": [\"Valter o trouxe para a margem quando já escurecia. A pele estava fria, e os olhos, cheios de areia.\", \"Nós o deixamos no barracão dos barcos, enrolado num cobertor.\", \"Tomé ia na frente, chutando pedrinhas e conferindo a tela a cada curva.\"]}, {\"category\": \"E6\", \"node\": \"c02_capela\", \"subject\": \"Valter\", \"message\": \"Valter cai do mirante e morre em todos os caminhos, mas depois reaparece na capela arrastando um banco, sem nenhuma explicação.\", \"evidence\": [\"o segundo não tinha chão.\", \"Nádia tirou o próprio casaco, cobriu o rosto dele\", \"Valter arrastou o banco mais pesado contra a porta e encostou as costas nele, ofegante.\"]}, {\"category\": \"E4\", \"node\": \"c02_cabana\", \"alt_nodes\": [\"c02_mirante\"], \"subject\": \"c02_ouviu_assobio\", \"message\": \"A flag c02_ouviu_assobio é atribuída, mas nenhuma condição a lê.\", \"evidence\": [\"$ c02_ouviu_assobio = True\"]}]}",
+ "output_tokens": 767,
+ "input_tokens": 6520,
+ "cli_cost_usd": 0.02155,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 10.96,
+ "date": "2026-12-17T02:27:47+00:00",
+ "cost_usd": 0.04142
+}

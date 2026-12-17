@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E9\", \"node\": \"lanternas\", \"subject\": \"Henrique\", \"message\": \"Henrique viaja para Curitiba no ramo da rodoviária e nunca retorna, mas aparece vivo e presente na beira do rio no ramo do terraço, onde ficou; o ramo da rodoviária chega a esta passagem assumindo que ele está presente.\", \"evidence\": [\"No domingo ele despachou duas malas e a caixa de ferramentas do avô.\", \"Henrique segurou a armação enquanto eu acendia o pavio, e o papel se encheu de luz.\"]}, {\"category\": \"E8\", \"node\": \"fogueira\", \"subject\": \"Júlio\", \"message\": \"Júlio expulsa Sofia com raiva e, na passagem imediatamente seguinte, a abraça e a trata com afeto sem desculpas ou conversa narrada.\", \"evidence\": [\"Sai daqui, Sofia. Some. Estou falando sério, não quero te ver na minha frente.\", \"Melhor dupla desta escola. Quem discordar paga a próxima rodada!\"]}]}",
+ "output_tokens": 2198,
+ "input_tokens": 3626,
+ "cli_cost_usd": 0.0012591299999999998,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 14.79,
+ "date": "2026-12-17T02:26:54+00:00",
+ "cost_usd": 0.0014616
+}

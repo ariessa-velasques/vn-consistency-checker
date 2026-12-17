@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"calmaria\", \"subject\": \"labels calmaria e sargaco\", \"message\": \"Os labels calmaria e sargaco só saltam entre si (a opção \\\"Esperar o vento\\\" repete calmaria e sargaco volta para calmaria), e nenhum final é alcançável a partir deles.\", \"evidence\": [\"\\\"Esperar o vento\\\":\\n        jump calmaria\", \"jump calmaria\"]}, {\"category\": \"E7\", \"node\": \"ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão deixa a Garça no cais para ir à universidade de Montalvo, do outro lado da serra, e depois aparece na ilha sem retorno narrado, em todos os caminhos que chegam ali.\", \"evidence\": [\"ele apertou a mão dela, entregou a Pipo o compasso velho e subiu ao lado do carroceiro\", \"Enquanto Pipo amarrava o bote, Salomão já tinha aberto o pergaminho sobre uma pedra e riscava o contorno da praia\"]}, {\"category\": \"E10\", \"node\": \"rochedos\", \"subject\": \"bússola de osso\", \"message\": \"A bússola de osso só é obtida no mercado, mas a prosa a usa em rochedos, caminho que também passa pela taverna, onde ela não foi comprada.\", \"evidence\": [\"Inês abriu na palma a tampa de osso. A agulha tremeu, girou e foi acompanhando a passagem, que andava entre as pedras.\"]}]}",
+ "output_tokens": 2690,
+ "input_tokens": 3830,
+ "cli_cost_usd": 0.0015069799999999998,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 16.44,
+ "date": "2026-12-17T02:26:34+00:00",
+ "cost_usd": 0.001728
+}

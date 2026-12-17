@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"c01_intervalo\", \"subject\": \"c01_emprestou_caderno\", \"message\": \"A flag é atribuída com $ e nunca lida em nenhuma condição do roteiro.\", \"evidence\": [\"$ c01_emprestou_caderno = True\"]}, {\"category\": \"E8\", \"node\": \"c01_patio\", \"subject\": \"Caio\", \"message\": \"Caio rompe com Nina de forma dura em c01_corredor e, na passagem seguinte, c01_patio, está afetuoso e animado sem desculpas ou tempo narrado.\", \"evidence\": [\"c01_c \\\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\\\"\", \"c01_c \\\"Nina! Estava te procurando. Essa música é a nossa cara, vem!\\\"\"]}, {\"category\": \"E7\", \"node\": \"c01_formatura\", \"subject\": \"Bia\", \"message\": \"Bia se muda para Manaus em c01_despedida, em todos os caminhos que chegam à formatura, e reaparece na formatura sem retorno narrado.\", \"evidence\": [\"c01_b \\\"O caminhão já levou tudo. Só falta a gente.\\\"\", \"\\\"Bia prendeu tudo com dois grampos e me virou para o espelho.\\\"\"]}, {\"category\": \"E6\", \"node\": \"c02_final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre no jantar, em todos os caminhos, e depois aparece vivo e acompanhando Clarice sem explicação.\", \"evidence\": [\"\\\"Ele bebeu, franziu a testa e tombou por cima da toalha, levando a sopeira junto.\\\"\", \"c02_t \\\"Não há pulso. Está morto. Sinto muito.\\\"\", \"\\\"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\\\"\"]}, {\"category\": \"E10\", \"node\": \"c02_cofre\", \"subject\": \"chavinha de prata\", \"message\": \"A chave só é obtida em c02_sala; no caminho pelo escritório, Helena abre o cofre com uma chave que nunca recebeu.\", \"evidence\": [\"\\\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\\\"\"]}, {\"category\": \"E3\", \"node\": \"c03_nevoeiro\", \"subject\": \"c03_nevoeiro, c03_clareira, c03_riacho\", \"message\": \"Os três labels da mata se ligam em ciclo e nenhum deles leva a um final.\", \"evidence\": [\"jump c03_nevoeiro\", \"jump c03_clareira\", \"jump c03_riacho\"]}, {\"category\": \"E9\", \"node\": \"c03_torre\", \"subject\": \"Bram\", \"message\": \"No ramo da ponte, Bram é levado pelas águas e sepultado, mas no ramo do desfiladeiro está vivo; a torre o trata como presente e vivo em ambos.\", \"evidence\": [\"\\\"A ponte foi embora com os cavaleiros e com ele.\\\"\", \"\\\"Iara empilhou as pedras sozinha, até não se ver mais o manto azul.\\\"\", \"\\\"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\\\"\"]}]}",
+ "output_tokens": 6983,
+ "input_tokens": 7280,
+ "cli_cost_usd": 0.0036881699999999997,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 32.83,
+ "date": "2026-12-17T02:29:20+00:00",
+ "cost_usd": 0.0042195
+}

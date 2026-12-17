@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"c01_calmaria\", \"subject\": \"c01_calmaria/c01_sargaco\", \"message\": \"Os labels c01_calmaria e c01_sargaco só saltam um para o outro (ou para si mesmos), e nenhum final é alcançável a partir deles.\", \"evidence\": [\"\\\"Esperar o vento\\\":\\n        jump c01_calmaria\", \"A gaivota continuava no mesmo lugar.\\\"\\njump c01_calmaria\"], \"alt_nodes\": [\"c01_sargaco\"]}, {\"category\": \"E10\", \"node\": \"c01_rochedos\", \"subject\": \"bússola de osso\", \"message\": \"Inês usa a bússola de osso, mas ela só é comprada no caminho do mercado, não no da taverna.\", \"evidence\": [\"Inês abriu na palma a tampa de osso. A agulha tremeu\"]}, {\"category\": \"E7\", \"node\": \"c01_ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão parte para a universidade de Montalvo antes de a Garça zarpar e depois aparece na ilha sem que seu retorno seja narrado.\", \"evidence\": [\"A universidade de Montalvo me deu a cadeira de geografia\", \"Salomão já tinha aberto o pergaminho sobre uma pedra\"]}, {\"category\": \"E8\", \"node\": \"c02_camarim\", \"subject\": \"Paula\", \"message\": \"Paula está desesperada e diz que nunca mais quer pisar num palco, mas na passagem seguinte rodopia feliz e anseia pelas luzes, sem nenhuma causa narrada.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Mal posso esperar para as luzes acenderem.\"]}, {\"category\": \"E2\", \"node\": \"c02_ensaio_geral\", \"subject\": \"c02_achou_partitura\", \"message\": \"Se a flag for falsa, o if não tem alternativa e o fluxo do label termina sem jump, menu ou return.\", \"evidence\": [\"if c02_achou_partitura:\\n    jump c02_noturno\"]}, {\"category\": \"E10\", \"node\": \"c03_vagao_leito\", \"subject\": \"vidrinho de gotas\", \"message\": \"Agnes aplica as gotas para o coração, mas só as obteve no caminho da cabine, não no do restaurante.\", \"evidence\": [\"contou doze gotas debaixo da língua\"]}, {\"category\": \"E6\", \"node\": \"c03_estacao\", \"subject\": \"Coronel Prado\", \"message\": \"O coronel morre no leito e depois aparece vivo na plataforma, fumando, sem nenhuma explicação.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E1\", \"node\": \"c03_final_ponte\", \"subject\": \"c03_final_ponte\", \"message\": \"Nenhum jump leva a este final.\", \"evidence\": [\"label c03_final_ponte:\"]}]}",
+ "output_tokens": 1438,
+ "input_tokens": 7483,
+ "cli_cost_usd": 0.078164,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 1,
+ "latency_s": 16.81,
+ "date": "2026-12-17T02:27:36+00:00",
+ "cost_usd": 0.058692
+}

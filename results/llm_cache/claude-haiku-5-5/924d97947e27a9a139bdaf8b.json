@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E2\", \"node\": \"porta_fundos\", \"subject\": \"quintal_de_tras\", \"message\": \"A opção 'Pular a janela' faz jump para o label quintal_de_tras, que não existe no roteiro.\", \"evidence\": [\"jump quintal_de_tras\"]}, {\"category\": \"E10\", \"node\": \"escada\", \"subject\": \"medalha de São Bento\", \"message\": \"A prata benta é usada na escada, mas nos caminhos que passam por 'cozinha' (com ou sem 'porta_fundos') a medalha nunca foi obtida, pois só é encontrada no sótão.\", \"evidence\": [\"Ergui a prata benta na altura do rosto e rezei o pedaço da oração que eu lembrava.\"]}]}",
+ "output_tokens": 1479,
+ "input_tokens": 3483,
+ "cli_cost_usd": 0.0008982,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 11.48,
+ "date": "2026-12-17T02:26:11+00:00",
+ "cost_usd": 0.0010877999999999999
+}

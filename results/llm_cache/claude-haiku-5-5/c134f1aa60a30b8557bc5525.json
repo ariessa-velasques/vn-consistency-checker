@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"nevoeiro\", \"subject\": \"nevoeiro, clareira, riacho\", \"message\": \"Os labels nevoeiro, clareira e riacho formam um ciclo fechado (nevoeiro→clareira→nevoeiro, nevoeiro→riacho→clareira) sem nenhuma saída para os finais; o menu de nevoeiro só oferece opções dentro do ciclo.\", \"evidence\": [\"jump nevoeiro\", \"jump clareira\", \"jump riacho\", \"\\\"Ir até a luz\\\":\", \"\\\"Procurar a água\\\":\"]}, {\"category\": \"E9\", \"node\": \"torre\", \"subject\": \"Bram\", \"message\": \"Pelo caminho da ponte, Bram morre (cai com a ponte e é enterrado pelas pedras de Iara), mas a torre o trata como vivo e presente; pelo caminho do desfiladeiro ele está vivo, e a torre assume só esse estado.\", \"evidence\": [\"A espada desceu uma vez só. A ponte foi embora com os cavaleiros e com ele.\", \"Iara empilhou as pedras sozinha, até não se ver mais o manto azul.\", \"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"]}]}",
+ "output_tokens": 2462,
+ "input_tokens": 3654,
+ "cli_cost_usd": 0.00139179,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 16.62,
+ "date": "2026-12-17T02:26:16+00:00",
+ "cost_usd": 0.0015964
+}

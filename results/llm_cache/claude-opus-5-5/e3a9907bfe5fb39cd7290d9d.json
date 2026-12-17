@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"c02_sala\", \"subject\": \"Mirela\", \"message\": \"Em c02_sotao Mirela diz ter nojo do pai, e logo na passagem seguinte beija o retrato dele e brinda ao melhor pai, sem nenhuma causa narrada.\", \"evidence\": [\"Eu tenho nojo dele, Otávio. Nojo. Não fala o nome desse homem perto de mim.\", \"Deu um beijo no retrato do pai e o endireitou na parede.\", \"Ao melhor pai que alguém já teve!\"]}, {\"category\": \"E7\", \"node\": \"c02_final_rede\", \"subject\": \"Tia Celeste\", \"message\": \"Tia Celeste se muda para Recife em c02_mare, por onde passam todos os caminhos, e depois aparece passando café na casa de praia sem retorno narrado.\", \"evidence\": [\"entregou o chalé ao novo inquilino\", \"O ônibus das seis parou na estrada. Ela beijou a testa de cada um e subiu\", \"Tia Celeste passou o café, reclamou do pó e distribuiu as canecas\"]}, {\"category\": \"E9\", \"node\": \"c03_assembleia\", \"subject\": \"Ravi\", \"message\": \"Ravi só morre no ramo c03_espera e sobrevive em c03_comporta, mas a assembleia o trata como morto nos dois ramos.\", \"evidence\": [\"Abri. Entraram duas toneladas de poeira e, no meio delas, o Ravi, de joelhos.\", \"um minuto pelo nosso colega Ravi, que o deserto levou.\"]}, {\"category\": \"E5\", \"node\": \"c03_votacao\", \"subject\": \"c03_naomi_aliada\", \"message\": \"A condição do menu lê c03_naomi_aliada, que não tem default nem é atribuída em caminho algum.\", \"evidence\": [\"\\\"Pedir que Naomi defenda a estufa\\\" if c03_naomi_aliada:\"]}]}",
+ "output_tokens": 924,
+ "input_tokens": 6907,
+ "cli_cost_usd": 0.024751800000000004,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 12.29,
+ "date": "2026-12-17T02:27:49+00:00",
+ "cost_usd": 0.046108
+}

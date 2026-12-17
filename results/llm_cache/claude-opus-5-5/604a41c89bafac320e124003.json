@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"intervalo\", \"subject\": \"emprestou_caderno\", \"message\": \"A flag emprestou_caderno é atribuída, mas nenhuma condição do script a lê.\", \"evidence\": [\"$ emprestou_caderno = True\"]}, {\"category\": \"E8\", \"node\": \"patio\", \"subject\": \"Caio\", \"message\": \"Caio rompe com Nina furioso em 'corredor' e, na passagem seguinte, corre alegre para dançar com ela, sem reconciliação nem passagem de tempo narrada.\", \"evidence\": [\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\", \"Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.\"]}, {\"category\": \"E7\", \"node\": \"formatura\", \"subject\": \"Bia\", \"message\": \"Bia se muda com a família para Manaus em 'despedida', que fica em todos os caminhos, e depois está presente na formatura sem nenhum retorno narrado.\", \"evidence\": [\"O pai tinha sido transferido e a família inteira ia morar em Manaus.\", \"Bia prendeu tudo com dois grampos e me virou para o espelho.\"]}]}",
+ "output_tokens": 563,
+ "input_tokens": 3837,
+ "cli_cost_usd": 0.01691,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 9.64,
+ "date": "2026-12-17T02:25:47+00:00",
+ "cost_usd": 0.026608
+}

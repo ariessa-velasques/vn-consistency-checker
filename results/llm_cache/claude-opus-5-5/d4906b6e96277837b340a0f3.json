@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E2\", \"node\": \"c01_porta_fundos\", \"subject\": \"c01_quintal_de_tras\", \"message\": \"A opção 'Pular a janela' salta para um label que não existe no script.\", \"evidence\": [\"jump c01_quintal_de_tras\"]}, {\"category\": \"E10\", \"node\": \"c01_escada\", \"subject\": \"medalha de São Bento\", \"message\": \"Lia ergue a medalha benta, mas no caminho pela cozinha ela nunca a pegou no sótão.\", \"evidence\": [\"Ergui a prata benta na altura do rosto\", \"Encostou a testa do outro lado da medalha\"]}, {\"category\": \"E9\", \"node\": \"c02_lanternas\", \"subject\": \"Henrique\", \"message\": \"Henrique aparece no rio segurando a lanterna, embora no ramo da rodoviária ele tenha se mudado para Curitiba sem retorno narrado.\", \"evidence\": [\"Henrique segurou a armação enquanto eu acendia o pavio\"]}, {\"category\": \"E8\", \"node\": \"c02_fogueira\", \"subject\": \"Júlio\", \"message\": \"Júlio expulsa Sofia chorando de raiva e, logo em seguida, a abraça e a elogia, sem nenhuma reconciliação narrada.\", \"evidence\": [\"Sai daqui, Sofia. Some.\", \"passou o braço pelos meus ombros e encheu minha mão de amendoim\"]}, {\"category\": \"E10\", \"node\": \"c03_marina\", \"subject\": \"recibo da marina\", \"message\": \"Norma mostra o recibo carimbado ao vigia, mas no caminho pelo cemitério ela nunca o encontrou.\", \"evidence\": [\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\"]}, {\"category\": \"E1\", \"node\": \"c03_final_irene\", \"subject\": \"Irene\", \"message\": \"Nenhum jump leva ao final de Irene.\", \"evidence\": [\"label c03_final_irene:\"]}]}",
+ "output_tokens": 1005,
+ "input_tokens": 6817,
+ "cli_cost_usd": 0.026400600000000003,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 13.88,
+ "date": "2026-12-17T02:27:50+00:00",
+ "cost_usd": 0.047368
+}

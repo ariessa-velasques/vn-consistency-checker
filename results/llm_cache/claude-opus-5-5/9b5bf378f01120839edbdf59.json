@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"c01_intervalo\", \"subject\": \"c01_emprestou_caderno\", \"message\": \"A flag c01_emprestou_caderno é atribuída, mas nenhuma condição do script a lê.\", \"evidence\": [\"$ c01_emprestou_caderno = True\"]}, {\"category\": \"E8\", \"node\": \"c01_patio\", \"subject\": \"Caio\", \"message\": \"Caio rompe com Nina furioso e, na passagem seguinte, a procura com alegria e afeto, sem reconciliação nem passagem de tempo narrada.\", \"evidence\": [\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\", \"Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.\"]}, {\"category\": \"E7\", \"node\": \"c01_formatura\", \"subject\": \"Bia\", \"message\": \"Bia se muda com a família para Manaus em todos os caminhos e depois aparece fisicamente na formatura, sem retorno narrado.\", \"evidence\": [\"O pai tinha sido transferido e a família inteira ia morar em Manaus.\", \"Bia prendeu tudo com dois grampos e me virou para o espelho.\"]}, {\"category\": \"E10\", \"node\": \"c02_cofre\", \"subject\": \"chavinha de prata\", \"message\": \"Helena usa a chave do cofre, mas só a recebe no caminho pela sala; quem vai pelo escritório nunca a obtém.\", \"evidence\": [\"Helena guardou a chave no bolso do casaco.\", \"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\"]}, {\"category\": \"E6\", \"node\": \"c02_final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre envenenado no jantar em todos os caminhos e depois aparece vivo, acompanhando Clarice até o carro.\", \"evidence\": [\"Não há pulso. Está morto. Sinto muito.\", \"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\"]}, {\"category\": \"E9\", \"node\": \"c03_torre\", \"subject\": \"Bram\", \"message\": \"Bram morre no caminho da ponte, mas a cena da torre, alcançada pelos dois ramos, o mostra vivo forçando o portão.\", \"evidence\": [\"A ponte foi embora com os cavaleiros e com ele.\", \"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"]}, {\"category\": \"E3\", \"node\": \"c03_nevoeiro\", \"alt_nodes\": [\"c03_clareira\", \"c03_riacho\"], \"subject\": \"nevoeiro\", \"message\": \"Os labels do nevoeiro, da clareira e do riacho só saltam entre si e não levam a nenhum final.\", \"evidence\": [\"jump c03_nevoeiro\", \"jump c03_clareira\"]}]}",
+ "output_tokens": 1396,
+ "input_tokens": 7255,
+ "cli_cost_usd": 0.034261400000000004,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 16.97,
+ "date": "2026-12-17T02:27:53+00:00",
+ "cost_usd": 0.05694
+}

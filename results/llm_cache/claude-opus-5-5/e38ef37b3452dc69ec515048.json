@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E7\", \"node\": \"ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão partiu para assumir a cadeira na universidade de Montalvo, do outro lado da serra, e reaparece fisicamente em Orun sem nenhum retorno narrado em todos os caminhos.\", \"evidence\": [\"A universidade de Montalvo me deu a cadeira de geografia, capitã. Fica do outro lado da serra.\", \"Salomão já tinha aberto o pergaminho sobre uma pedra e riscava o contorno da praia\"]}, {\"category\": \"E3\", \"node\": \"calmaria\", \"alt_nodes\": [\"sargaco\"], \"subject\": \"calmaria/sargaco\", \"message\": \"As opções de calmaria levam a calmaria ou a sargaco, e sargaco volta para calmaria, então nenhum final é alcançável a partir desse grupo.\", \"evidence\": [\"jump calmaria\", \"jump sargaco\"]}, {\"category\": \"E10\", \"node\": \"rochedos\", \"subject\": \"bússola de osso\", \"message\": \"Inês usa a bússola de osso para atravessar os rochedos, mas no caminho pela taverna ela nunca a comprou.\", \"evidence\": [\"Inês abriu na palma a tampa de osso. A agulha tremeu, girou e foi acompanhando a passagem\"]}]}",
+ "output_tokens": 638,
+ "input_tokens": 3807,
+ "cli_cost_usd": 0.0184196,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 10.18,
+ "date": "2026-12-17T02:25:58+00:00",
+ "cost_usd": 0.027988
+}

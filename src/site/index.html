@@ -30,7 +30,7 @@ nav a:hover{text-decoration:underline}
 .deep .btn.alt,.hero .btn.alt{color:#fff}
 .scene{display:block;width:100%;height:auto;border-radius:10px}
 video{width:100%;border-radius:10px;background:#000;display:block}
-pre{overflow-x:auto;background:#0b2a2f;color:#e7f3f2;border-radius:8px;padding:16px;font:14px/1.6 'JetBrains Mono',monospace;margin:0}
+pre{overflow-x:auto;background:#0b2a2f;color:#e7f3f2;border-radius:8px;padding:16px;font:14px/1.6 'JetBrains Mono',monospace;margin:0;white-space:pre-wrap}
 pre b{background:#7a2c23;font-weight:400}
 .cardx{background:#fff;color:var(--ink);border-radius:8px;border:2px solid var(--hot);padding:16px}
 .cardx blockquote{margin:0 0 8px;background:var(--soft);padding:6px 10px;border-radius:4px}
@@ -124,7 +124,7 @@ footer{background:#0b2a2f;color:#fff}
     <div>
       <p><b>Corpus:</b> {{n_scripts}} roteiros curtos em português, com {{n_labels}} passagens e {{n_errors}} erros inseridos. {{n_clean}} não têm erro algum e {{n_traps}} passagens são casos propositais, como morte fingida e flashback.</p>
       <p><b>Separação:</b> as diretrizes de anotação foram fixadas antes da escrita dos roteiros. Quem gerou o corpus não viu o código, e os ajustes usaram só três roteiros de desenvolvimento, fora do teste.</p>
-      <p><b>Modelo:</b> {{models}}. Esforço <code>{{effort}}</code>, via Claude Code {{cli_note}}, em {{dates}}. Esse modelo não aceita <code>temperature</code>.</p>
+      <p><b>Modelos:</b> {{models}}. Esforço <code>{{effort}}</code>, via Claude Code {{cli_note}}, em {{dates}} (UTC). Esses modelos não aceitam <code>temperature</code>.</p>
       <p><b>Acerto:</b> mesma categoria e mesma passagem do gabarito, um para um.</p>
     </div>
     <div class="scroll">{{categories}}</div>
@@ -140,6 +140,9 @@ footer{background:#0b2a2f;color:#fff}
   <h3 style="margin-top:36px">Comparação completa</h3>
   <div class="scroll">{{table}}</div>
   <p style="margin-top:14px">{{table_note}}</p>
+  <div class="two" style="margin-top:36px;align-items:start"><div><h3>E em histórias maiores?</h3><p>{{scale_text}}</p></div><div class="scroll">{{scale}}</div></div>
+  <h3 style="margin-top:36px">Por que o pipeline perdeu</h3>
+  <div class="cols">{{why}}</div>
 </div></section>
 
 <section class="band" id="limites"><div class="in">

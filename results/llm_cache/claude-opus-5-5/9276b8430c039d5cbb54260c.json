@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"nevoeiro\", \"subject\": \"nevoeiro/clareira/riacho\", \"message\": \"Os labels nevoeiro, clareira e riacho saltam apenas entre si e nenhum final é alcançável a partir deles.\", \"evidence\": [\"jump nevoeiro\", \"jump clareira\", \"jump riacho\"], \"alt_nodes\": [\"clareira\", \"riacho\"]}, {\"category\": \"E9\", \"node\": \"torre\", \"subject\": \"Bram\", \"message\": \"Bram morre no ramo da ponte, mas a torre o apresenta vivo empurrando o portão, assumindo apenas o ramo do desfiladeiro.\", \"evidence\": [\"A ponte foi embora com os cavaleiros e com ele.\", \"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\"]}]}",
+ "output_tokens": 296,
+ "input_tokens": 3630,
+ "cli_cost_usd": 0.0115598,
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 7.74,
+ "date": "2026-12-17T02:25:22+00:00",
+ "cost_usd": 0.02044
+}

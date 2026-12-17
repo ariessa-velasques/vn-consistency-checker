@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E3\", \"node\": \"c01_calmaria\", \"subject\": \"Garça presa na calmaria\", \"message\": \"Os labels c01_calmaria e c01_sargaco formam um ciclo: \\\"Esperar o vento\\\" volta a c01_calmaria e c01_sargaco sempre retorna a c01_calmaria, sem caminho até algum final.\", \"evidence\": [\"c01_pi \\\"Capitã, aquela gaivota está parada no ar.\\\"\", \"\\\"Esperar o vento\\\":\", \"jump c01_calmaria\", \"jump c01_calmaria\"]}, {\"category\": \"E10\", \"node\": \"c01_rochedos\", \"subject\": \"bússola de osso\", \"message\": \"A bússola só é obtida em c01_mercado, mas o caminho pela taverna (c01_taverna) chega a c01_rochedos sem tê-la, e a prosa a usa mesmo assim.\", \"evidence\": [\"Inês abriu na palma a tampa de osso. A agulha tremeu, girou e foi acompanhando a passagem, que andava entre as pedras.\"]}, {\"category\": \"E7\", \"node\": \"c01_ilha\", \"subject\": \"Salomão\", \"message\": \"Salomão deixa o grupo no cais, rumo a Montalvo do outro lado da serra, e reaparece na ilha sem retorno narrado, em todos os caminhos que passam pelo cais.\", \"evidence\": [\"Ele apertou a mão dela, entregou a Pipo o compasso velho e subiu ao lado do carroceiro.\", \"Enquanto Pipo amarrava o bote, Salomão já tinha aberto o pergaminho sobre uma pedra\"]}, {\"category\": \"E8\", \"node\": \"c02_camarim\", \"subject\": \"Paula\", \"message\": \"Paula chora desesperada em c02_bastidores, dizendo que nunca mais quer pisar num palco, e na passagem seguinte está eufórica com o palco e as luzes, sem causa narrada.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Olha isto! Nasci para usar isto! Mal posso esperar para as luzes acenderem.\"]}, {\"category\": \"E1\", \"node\": \"c03_final_ponte\", \"subject\": \"c03_final_ponte\", \"message\": \"O final da ponte termina com return, mas nenhum caminho a partir de start chega a c03_final_ponte, pois nenhum jump ou menu leva a ele.\", \"evidence\": [\"label c03_final_ponte:\", \"return\"]}, {\"category\": \"E6\", \"node\": \"c03_estacao\", \"subject\": \"coronel Prado\", \"message\": \"O coronel Prado morre em c03_corredor, com o lençol puxado até em cima, e reaparece vivo em c03_estacao sem explicação, em todos os caminhos.\", \"evidence\": [\"Agnes fechou-lhe os olhos e puxou o lençol até em cima.\", \"O coronel Prado batia a cinza do charuto no trilho e olhava o relógio.\"]}, {\"category\": \"E10\", \"node\": \"c03_vagao_leito\", \"subject\": \"gotas para o coração (vidrinho)\", \"message\": \"O vidrinho de gotas só é obtido em c03_cabine, mas o caminho pelo vagão-restaurante chega a c03_vagao_leito sem ele, e a prosa usa as gotas mesmo assim.\", \"evidence\": [\"Agnes sustentou a nuca dela e contou doze gotas debaixo da língua.\"]}]}",
+ "output_tokens": 5595,
+ "input_tokens": 7509,
+ "cli_cost_usd": 0.0029966500000000004,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 28.55,
+ "date": "2026-12-17T02:29:51+00:00",
+ "cost_usd": 0.0035484
+}

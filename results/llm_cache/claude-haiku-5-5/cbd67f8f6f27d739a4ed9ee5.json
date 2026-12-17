@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E4\", \"node\": \"c01_intervalo\", \"subject\": \"c01_emprestou_caderno\", \"message\": \"A flag é atribuída com `$` e nunca aparece em nenhuma condição.\", \"evidence\": [\"$ c01_emprestou_caderno = True\"]}, {\"category\": \"E8\", \"node\": \"c01_patio\", \"subject\": \"Caio\", \"message\": \"Logo após Caio mandar Nina não o procurar e não querer ouvir sua voz, ele aparece no pátio reagindo com alegria e afeto, sem pedido de desculpas ou explicação.\", \"evidence\": [\"c01_c \\\"Não me procura mais. Sério. Eu não quero nem ouvir a sua voz.\\\"\", \"\\\"Caio veio correndo na minha direção, me pegou pelas mãos e me girou até eu ficar tonta.\\\"\"]}, {\"category\": \"E7\", \"node\": \"c01_formatura\", \"subject\": \"Bia\", \"message\": \"Bia se muda para Manaus de forma definitiva na despedida, que é obrigatória em todos os caminhos, e depois aparece fisicamente na formatura sem retorno narrado.\", \"evidence\": [\"\\\"O pai tinha sido transferido e a família inteira ia morar em Manaus.\\\"\", \"\\\"Bia prendeu tudo com dois grampos e me virou para o espelho.\\\"\"]}, {\"category\": \"E10\", \"node\": \"c02_cofre\", \"subject\": \"chavinha de prata\", \"message\": \"No caminho pelo escritório, Helena nunca recebeu a chavinha de Clarice, mas a usa para abrir o cofre.\", \"evidence\": [\"\\\"Helena tirou a chavinha do bolso. Duas voltas e o cofre cedeu.\\\"\"]}, {\"category\": \"E6\", \"node\": \"c02_final_clarice\", \"subject\": \"Osvaldo\", \"message\": \"Osvaldo morre durante o jantar, que todos os caminhos atravessam, e depois aparece vivo acompanhando Clarice até o carro, sem explicação.\", \"evidence\": [\"\\\"Ele bebeu, franziu a testa e tombou por cima da toalha, levando a sopeira junto.\\\"\", \"\\\"Osvaldo abriu o guarda-chuva e acompanhou a patroa até o carro, desviando das poças.\\\"\"]}, {\"category\": \"E3\", \"node\": \"c03_nevoeiro\", \"subject\": \"clareira, riacho e nevoeiro\", \"message\": \"Os labels c03_nevoeiro, c03_clareira e c03_riacho só saltam entre si, sem nenhuma saída para a torre ou para um final.\", \"evidence\": [\"jump c03_nevoeiro\", \"jump c03_clareira\", \"jump c03_clareira\"]}, {\"category\": \"E9\", \"node\": \"c03_torre\", \"subject\": \"Bram\", \"message\": \"No ramo da ponte Bram morre com ela, mas no ramo do desfiladeiro ele está vivo; a torre o trata como presente e vivo sem distinguir os caminhos.\", \"evidence\": [\"\\\"A ponte foi embora com os cavaleiros e com ele.\\\"\", \"\\\"Bram encostou o ombro no portão e empurrou até a ferrugem ceder.\\\"\"]}]}",
+ "output_tokens": 7636,
+ "input_tokens": 7278,
+ "cli_cost_usd": 0.00401427,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 35.67,
+ "date": "2026-12-17T02:29:58+00:00",
+ "cost_usd": 0.0045458
+}

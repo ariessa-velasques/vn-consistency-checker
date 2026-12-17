@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": []}",
+ "output_tokens": 1779,
+ "input_tokens": 3614,
+ "cli_cost_usd": 0.00104989,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 13.42,
+ "date": "2026-12-17T02:27:07+00:00",
+ "cost_usd": 0.0012509
+}

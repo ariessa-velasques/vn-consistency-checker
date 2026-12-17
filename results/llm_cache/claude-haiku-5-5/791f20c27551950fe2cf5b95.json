@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E8\", \"node\": \"camarim\", \"subject\": \"Paula\", \"message\": \"Após o desespero nos bastidores (lesão irreversível, \\\"Acabou\\\"), Paula aparece no camarim rodopiando feliz e ansiosa pelas luzes, sem nenhuma explicação narrada para a mudança.\", \"evidence\": [\"Acabou. Eu nunca mais quero pisar num palco.\", \"Paula rodopiava diante do espelho do camarim com o vestido vermelho, rindo do barulho da saia.\", \"Mal posso esperar para as luzes acenderem.\"]}]}",
+ "output_tokens": 2351,
+ "input_tokens": 3679,
+ "cli_cost_usd": 0.0013363499999999996,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 2,
+ "latency_s": 15.78,
+ "date": "2026-12-17T02:26:37+00:00",
+ "cost_usd": 0.0015434000000000001
+}

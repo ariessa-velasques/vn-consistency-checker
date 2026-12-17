@@ -1,0 +1,16 @@
+{
+ "text": "{\"errors\": [{\"category\": \"E1\", \"node\": \"final_irene\", \"subject\": \"final_irene\", \"message\": \"O label final_irene tem return, mas nenhum caminho a partir de start chega a ele, pois nenhum jump ou menu aponta para esse label.\", \"evidence\": [\"label final_irene:\"]}, {\"category\": \"E10\", \"node\": \"marina\", \"subject\": \"recibo da marina do Tamarindo\", \"message\": \"A prosa usa o recibo carimbado no balcão da marina, mas no caminho escolhido em cemiterio o jogador nunca passou por escritorio, onde o recibo é obtido.\", \"evidence\": [\"Norma alisou no balcão o papel carimbado, com a data virada para ele.\"]}]}",
+ "output_tokens": 1376,
+ "input_tokens": 3673,
+ "cli_cost_usd": 0.0008486,
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "backend": "claude-cli",
+ "rep": 3,
+ "latency_s": 10.88,
+ "date": "2026-12-17T02:27:01+00:00",
+ "cost_usd": 0.0010553
+}
