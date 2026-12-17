@@ -1,0 +1,22 @@
+{
+  "script": "s08_lanternas_de_julho.rpy",
+  "title": "Lanternas de julho",
+  "genre": "romance escolar",
+  "errors": [
+    {
+      "category": "E8",
+      "node": "fogueira",
+      "alt_nodes": [],
+      "subject": "Júlio",
+      "description": "Em 'cozinha_escola' Júlio chora de raiva e expulsa Sofia; em 'fogueira', logo a seguir, ele a abraça e a chama de melhor dupla, sem causa narrada."
+    },
+    {
+      "category": "E9",
+      "node": "lanternas",
+      "alt_nodes": [],
+      "subject": "Henrique",
+      "description": "Henrique se muda para Curitiba em 'rodoviaria' mas fica em 'terraco'; 'lanternas' o mostra presente na beira do rio."
+    }
+  ],
+  "intentional_non_errors": []
+}

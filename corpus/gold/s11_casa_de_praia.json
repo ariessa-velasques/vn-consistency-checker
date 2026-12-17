@@ -1,0 +1,28 @@
+{
+  "script": "s11_casa_de_praia.rpy",
+  "title": "A casa de praia",
+  "genre": "drama familiar",
+  "errors": [
+    {
+      "category": "E8",
+      "node": "sala",
+      "alt_nodes": [],
+      "subject": "Mirela",
+      "description": "Em 'sotao' Mirela descobre a vida dupla do pai, soluça e diz ter nojo dele; em 'sala', logo a seguir, beija o retrato e brinda ao melhor pai, sem causa narrada."
+    },
+    {
+      "category": "E7",
+      "node": "final_rede",
+      "alt_nodes": [],
+      "subject": "Tia Celeste",
+      "description": "Tia Celeste vai morar em Recife em 'mare' (passagem obrigatória) e aqui passa o café na casa sem retorno narrado."
+    }
+  ],
+  "intentional_non_errors": [
+    {
+      "node": "cozinha",
+      "looks_like": "E8",
+      "description": "Mirela rompe com Otávio em 'cartorio', mas aqui há pedido de perdão, conversa até o amanhecer e reconciliação narrada."
+    }
+  ]
+}

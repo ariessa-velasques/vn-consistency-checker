@@ -1,0 +1,22 @@
+{
+  "script": "s05_cegonha.rpy",
+  "title": "Cegonha",
+  "genre": "ficção científica",
+  "errors": [
+    {
+      "category": "E5",
+      "node": "reator",
+      "alt_nodes": [],
+      "subject": "codigo_reator",
+      "description": "A condição lê codigo_reator, que só é atribuída em 'ponte_comando'; pelo caminho de 'enfermaria' ela não existe."
+    },
+    {
+      "category": "E6",
+      "node": "final_pouso",
+      "alt_nodes": [],
+      "subject": "Juno",
+      "description": "Juno morre no reator em 'reator' (sinais vitais ausentes) e aqui desce a rampa na frente dos outros."
+    }
+  ],
+  "intentional_non_errors": []
+}

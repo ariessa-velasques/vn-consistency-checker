@@ -1,0 +1,28 @@
+{
+  "script": "s09_caso_bastos.rpy",
+  "title": "O caso Bastos",
+  "genre": "mistério policial",
+  "errors": [
+    {
+      "category": "E10",
+      "node": "marina",
+      "alt_nodes": [],
+      "subject": "recibo da marina",
+      "description": "Norma mostra ao vigia o papel carimbado que só encontrou em 'escritorio'; pelo caminho de 'cemiterio' ela não o tem."
+    },
+    {
+      "category": "E1",
+      "node": "final_irene",
+      "alt_nodes": [],
+      "subject": "final_irene",
+      "description": "Final com return ao qual nenhum jump leva."
+    }
+  ],
+  "intentional_non_errors": [
+    {
+      "node": "barco",
+      "looks_like": "E6",
+      "description": "Leônidas era dado como morto desde 'start'; ele forjou a própria morte e explica como."
+    }
+  ]
+}

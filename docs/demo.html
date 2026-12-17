@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisão de roteiro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#12292d;--dim:#51686c;--line:#d5e0e0;--soft:#eef5f4;--deep:#113c43;--hot:#e8503f;--blue:#257de0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+header{background:var(--deep);color:#fff;padding:18px max(4vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}
+header h1{font-size:26px;line-height:1.1;margin:0;font-weight:800}
+header a{color:#fff;margin-left:auto}
+.bar{display:flex;flex-wrap:wrap;gap:12px;padding:14px max(4vw,16px);border-bottom:1px solid var(--line);align-items:end}
+label{font-size:14px;font-weight:600;display:grid;gap:4px}
+select,button,textarea{font:inherit;font-size:16px;border:1px solid #9db3b4;border-radius:6px;background:#fff;color:var(--ink);min-height:44px;padding:8px 12px}
+select{max-width:100%}
+button{cursor:pointer;font-weight:600}
+button.go{background:var(--hot);border-color:var(--hot);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;padding:20px max(4vw,16px) 40px}
+h2{font-size:20px;margin:0 0 10px}
+.graph{overflow:auto;background:var(--soft);border-radius:8px;max-height:640px}
+.graph svg{display:block}
+.node rect{fill:#fff;stroke:#9db3b4}
+.node.end rect{stroke:var(--deep);stroke-width:2.5}
+.node.bad rect{fill:#ffe9e5;stroke:var(--hot);stroke-width:2.5}
+.node.on rect{fill:var(--deep);stroke:var(--deep)}
+.node.on text{fill:#fff}
+.node{cursor:pointer}
+.node text{font:600 13px Figtree,sans-serif;fill:var(--ink);text-anchor:middle}
+.edge{fill:none;stroke:#9db3b4;stroke-width:1.5}
+.edge.on{stroke:var(--hot);stroke-width:3}
+.card{border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:12px;cursor:pointer;background:#fff}
+.card:hover,.card.on{border-color:var(--hot)}
+.card h3{margin:0 0 4px;font-size:16px}
+.card p{margin:0 0 8px}
+.card blockquote{margin:0 0 6px;padding:6px 10px;background:var(--soft);border-radius:4px;font-size:15px}
+.card .path{font-size:14px;color:var(--dim);overflow-wrap:anywhere}
+.card.off{opacity:.6}
+.card button{margin-top:8px}
+#count{margin:0 0 12px;color:var(--dim)}
+pre{overflow:auto;background:#0f2b30;color:#e7f3f2;border-radius:8px;padding:14px;font:14px/1.55 'JetBrains Mono',monospace;max-height:420px;margin:0}
+pre span{display:block;white-space:pre}
+pre .hit{background:#7a2c23}
+#paste{grid-column:1/-1}
+#paste textarea{width:100%;min-height:220px;font:14px/1.5 'JetBrains Mono',monospace}
+#msg{color:var(--hot);font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}header a{margin-left:0}}
+</style>
+</head>
+<body>
+<header><h1>Revisão de roteiro</h1><span id="sub"></span><a href="index.html">Sobre o projeto</a></header>
+<div class="bar">
+  <label>História<select id="script"></select></label>
+  <label>Verificador<select id="mode"></select></label>
+  <button id="toggle" hidden>Colar meu script</button>
+</div>
+<main>
+  <section id="paste" hidden>
+    <label for="src">Seu script Ren'Py</label>
+    <textarea id="src" spellcheck="false"></textarea>
+    <button class="go" id="send">Verificar</button> <span id="msg" role="status"></span>
+  </section>
+  <section><h2>Caminhos da história</h2><div class="graph" id="graph"></div>
+    <h2 style="margin-top:20px">Texto da passagem <span id="where"></span></h2><pre id="text" tabindex="0"></pre></section>
+  <section><h2>Pontos para revisar</h2><p id="count"></p><div id="cards"></div></section>
+</main>
+<script src="data.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id), DATA=window.DATA||{scripts:[],modes:{}};
+const NS='http://www.w3.org/2000/svg';
+const el=(t,p={},...k)=>{const e=document.createElement(t);Object.assign(e,p);e.append(...k);return e};
+const sv=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.append(e);return e};
+let store={};try{store=JSON.parse(localStorage.getItem('proposital')||'{}')}catch{}
+let cur,run,active=null,node;
+
+for(const s of DATA.scripts)$('script').append(el('option',{value:s.id,textContent:s.title}));
+for(const m in DATA.modes)$('mode').append(el('option',{value:m,textContent:DATA.modes[m]}));
+if(DATA.modes.few_shot)$('mode').value='few_shot';
+if(DATA.start)$('script').value=DATA.start;
+
+function layout(g){
+  const depth={[g.start]:0},q=[g.start];
+  while(q.length){const n=q.shift();for(const e of g.edges)if(e.from===n&&g.nodes[e.to]&&!(e.to in depth)){depth[e.to]=depth[n]+1;q.push(e.to)}}
+  const max=Math.max(0,...Object.values(depth));
+  const rows=[];for(const n in g.nodes){const d=depth[n]??max+1;(rows[d]??=[]).push(n)}
+  return rows.filter(Boolean);
+}
+function draw(){
+  const g=cur.graph,rows=layout(g),W=150,H=38,GX=18,GY=52,wide=Math.max(...rows.map(r=>r.length));
+  const w=Math.max(wide*(W+GX)+40,320),h=rows.length*(H+GY)+10,pos={};
+  rows.forEach((r,y)=>r.forEach((n,x)=>pos[n]={x:w/2+(x-(r.length-1)/2)*(W+GX),y:20+y*(H+GY)+H/2,d:y}));
+  const s=sv('svg',{width:w,height:h,viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':'Grafo de passagens'});
+  const path=active?.path||[],on=new Set(path.slice(1).map((n,i)=>path[i]+'>'+n));
+  const df=sv('defs',{},s);
+  for(const [id,c] of [['a','#9db3b4'],['b','#e8503f']]){const m=sv('marker',{id,viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:7,markerHeight:7,orient:'auto',markerUnits:'userSpaceOnUse'},df);sv('path',{d:'M0 0 8 4 0 8z',fill:c},m)}
+  const seen=new Set();
+  for(const e of [...g.edges].sort((a,b)=>on.has(a.from+'>'+a.to)-on.has(b.from+'>'+b.to))){
+    const a=pos[e.from],b=pos[e.to],k=e.from+'>'+e.to;if(!b||seen.has(k))continue;seen.add(k);
+    let d;
+    if(b.d===a.d+1)d=`M${a.x} ${a.y+H/2}C${a.x} ${a.y+H/2+26} ${b.x} ${b.y-H/2-28} ${b.x} ${b.y-H/2-1}`;
+    else{const side=(a.x+b.x)/2>=w/2?1:-1,ox=side>0?Math.min(w-6,Math.max(a.x,b.x)+W/2+26):Math.max(6,Math.min(a.x,b.x)-W/2-26);
+      d=`M${a.x+side*W/2} ${a.y}C${ox} ${a.y} ${ox} ${b.y} ${b.x+side*(W/2+1)} ${b.y}`}
+    sv('path',{d,class:'edge'+(on.has(k)?' on':''),'marker-end':`url(#${on.has(k)?'b':'a'})`},s);
+  }
+  const bad=new Set(run.alerts.filter(a=>!off(a)).map(a=>a.node));
+  for(const n in pos){
+    const p=pos[n],t=sv('g',{class:'node'+(g.nodes[n].is_ending?' end':'')+(bad.has(n)?' bad':'')+(n===node?' on':''),tabindex:0,role:'button'},s);
+    sv('rect',{x:p.x-W/2,y:p.y-H/2,width:W,height:H,rx:6},t);
+    sv('text',{x:p.x,y:p.y+4.5},t).textContent=n.length>19?n.slice(0,18)+'…':n;
+    sv('title',{},t).textContent=n+(g.nodes[n].is_ending?' (final)':'');
+    t.onclick=()=>{node=n;active=null;render()};t.onkeydown=e=>{if(e.key==='Enter')t.onclick()};
+  }
+  $('graph').replaceChildren(s);
+}
+const key=a=>cur.id+'|'+a.id, off=a=>!!store[key(a)];
+function text(){
+  $('where').textContent=node?`“${node}”`:'';
+  const ev=(active?.evidence||[]).map(x=>x.toLowerCase());
+  const lines=(cur.graph.nodes[node]?.text||'').split('\n');
+  $('text').replaceChildren(...lines.map(l=>el('span',{textContent:l||' ',className:ev.some(x=>x&&l.toLowerCase().includes(x))?'hit':''})));
+}
+function cards(){
+  const a=run.alerts,left=a.filter(x=>!off(x)).length;
+  $('count').textContent=a.length?`${left} em aberto, ${a.length-left} marcado(s) como proposital.`:'Nenhuma inconsistência encontrada por este verificador.';
+  $('cards').replaceChildren(...a.map(x=>{
+    const c=el('article',{className:'card'+(off(x)?' off':'')+(active===x?' on':'')},
+      el('h3',{textContent:DATA.categories[x.category]}),el('p',{textContent:x.message}),
+      ...x.evidence.map(e=>el('blockquote',{textContent:'“'+e+'”'})),
+      el('div',{className:'path',textContent:x.path.length?'Caminho: '+x.path.join(' → '):''}));
+    const b=el('button',{textContent:off(x)?'Reabrir':'Foi proposital'});
+    b.onclick=e=>{e.stopPropagation();off(x)?delete store[key(x)]:store[key(x)]=1;try{localStorage.setItem('proposital',JSON.stringify(store))}catch{}render()};
+    c.append(b);c.onclick=()=>{active=x;node=cur.graph.nodes[x.node]?x.node:node;render()};return c}));
+}
+function render(){draw();cards();text()}
+function pick(){
+  cur=DATA.scripts.find(s=>s.id===$('script').value);if(!cur)return;
+  run=cur.runs[$('mode').value]||{alerts:[]};
+  $('sub').textContent=cur.genre||'';active=run.alerts[0]||null;node=active?.node||cur.graph.start;render();
+}
+$('script').onchange=$('mode').onchange=()=>{$('paste').hidden=true;pick()};
+pick();
+// a verificação de scripts colados só existe no servidor local (python -m src.web)
+if(['localhost','127.0.0.1'].includes(location.hostname))fetch('/api/ping').then(r=>{if(r.ok)$('toggle').hidden=false}).catch(()=>{});
+$('toggle').onclick=()=>{$('paste').hidden=!$('paste').hidden;$('src').focus()};
+$('send').onclick=async()=>{
+  $('msg').textContent='Lendo as passagens…';$('send').disabled=true;
+  try{
+    const r=await fetch('/api/check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source:$('src').value,mode:$('mode').value})});
+    const j=await r.json();if(!r.ok)throw Error(j.error);
+    cur={id:'colado',title:'Meu script',graph:j.graph,runs:{}};run=j;active=j.alerts[0]||null;node=active?.node||j.graph.start;$('sub').textContent='script colado';$('msg').textContent='';render();
+  }catch(e){$('msg').textContent=e.message}
+  $('send').disabled=false;
+};
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "script": "s03_coroa_de_cinzas.rpy",
+  "title": "A coroa de cinzas",
+  "genre": "fantasia",
+  "errors": [
+    {
+      "category": "E9",
+      "node": "torre",
+      "alt_nodes": [],
+      "subject": "Bram",
+      "description": "Bram morre em 'ponte' (Iara o enterra sob pedras) mas sobrevive em 'desfiladeiro'; 'torre' o mostra vivo, empurrando o portão."
+    },
+    {
+      "category": "E3",
+      "node": "nevoeiro",
+      "alt_nodes": [
+        "clareira",
+        "riacho"
+      ],
+      "subject": "nevoeiro/clareira/riacho",
+      "description": "Os três labels da mata só saltam entre si; nenhum final é alcançável a partir deles."
+    }
+  ],
+  "intentional_non_errors": []
+}

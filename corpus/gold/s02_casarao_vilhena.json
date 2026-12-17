@@ -1,0 +1,22 @@
+{
+  "script": "s02_casarao_vilhena.rpy",
+  "title": "O casarão dos Vilhena",
+  "genre": "mistério",
+  "errors": [
+    {
+      "category": "E10",
+      "node": "cofre",
+      "alt_nodes": [],
+      "subject": "chavinha de prata",
+      "description": "Helena abre o cofre com a chave que Clarice só entrega em 'sala'; pelo caminho de 'escritorio' ela nunca a recebeu."
+    },
+    {
+      "category": "E6",
+      "node": "final_clarice",
+      "alt_nodes": [],
+      "subject": "Osvaldo",
+      "description": "Osvaldo morre à mesa em 'jantar' (passagem obrigatória) e aqui abre o guarda-chuva e acompanha Clarice até o carro."
+    }
+  ],
+  "intentional_non_errors": []
+}

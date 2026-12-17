@@ -1,0 +1,29 @@
+{
+  "script": "s01_ultima_fileira.rpy",
+  "title": "A última fileira",
+  "genre": "romance escolar",
+  "errors": [
+    {
+      "category": "E4",
+      "node": "intervalo",
+      "alt_nodes": [],
+      "subject": "emprestou_caderno",
+      "description": "A flag emprestou_caderno é atribuída em 'intervalo' e nunca é lida em condição alguma."
+    },
+    {
+      "category": "E8",
+      "node": "patio",
+      "alt_nodes": [],
+      "subject": "Caio",
+      "description": "Em 'corredor' Caio se sente traído e não quer mais ouvir a voz de Nina; em 'patio', logo a seguir, ele a puxa para dançar, sem nenhuma causa narrada."
+    },
+    {
+      "category": "E7",
+      "node": "formatura",
+      "alt_nodes": [],
+      "subject": "Bia",
+      "description": "Bia se muda com a família para Manaus em 'despedida' (passagem obrigatória) e está presente na formatura sem retorno narrado."
+    }
+  ],
+  "intentional_non_errors": []
+}

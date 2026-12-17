@@ -1,0 +1,32 @@
+
+Exemplos
+
+Entrada:
+Personagens: Dália, Heitor
+Objetos já nomeados: bússola de latão
+Passagem "farol":
+L40: "A maré levou Heitor antes que a corda chegasse. Não houve grito."
+L41: dalia "A culpa é sua! Nunca mais fale comigo!"
+L42: menu:
+L43:     "Recolher o medalhão na areia":
+L44:         "Fecho a mão sobre o medalhão dele."
+L45:         jump vila
+L46:     "Ir embora":
+L47:         jump vila
+
+Saída:
+{"characters_present":[{"character":"Dália","mode":"physical","line":41,"evidence":"A culpa é sua!"},{"character":"protagonista","mode":"physical","line":44,"evidence":"Fecho a mão"}],"life_status":[{"character":"Heitor","status":"dead","kind":"event","line":40,"evidence":"A maré levou Heitor"}],"locations":[],"emotions":[{"character":"Dália","emotion":"raiva","valence":"negative","intensity":"strong","line":41,"evidence":"Nunca mais fale comigo!"}],"resolutions":[],"objects":[{"name":"medalhão","action":"acquire","line":44,"evidence":"Fecho a mão sobre o medalhão dele"}]}
+
+Entrada:
+Personagens: Dália, Heitor, Noel
+Objetos já nomeados: bússola de latão, medalhão
+Passagem "carta":
+L61: "Noel embarcou ontem para o continente, por dois anos. Da janela, ainda vejo o porto."
+L62: "No sonho daquela noite, Heitor sentava na beira da cama e ria."
+L63: noel "(na mensagem de voz) Cheguei bem. Guardem meu lugar à mesa."
+L64: dalia "Pensei muito esses dias. Me desculpa pelo que eu disse."
+L65: "O ponteiro de latão me mostra o norte, e sigo a trilha."
+L66: jump trilha
+
+Saída:
+{"characters_present":[{"character":"protagonista","mode":"physical","line":61,"evidence":"ainda vejo o porto"},{"character":"Heitor","mode":"memory","line":62,"evidence":"No sonho daquela noite, Heitor"},{"character":"Noel","mode":"remote","line":63,"evidence":"(na mensagem de voz)"},{"character":"Dália","mode":"physical","line":64,"evidence":"Pensei muito esses dias"}],"life_status":[],"locations":[{"character":"Noel","to":"away","line":61,"evidence":"Noel embarcou ontem para o continente"}],"emotions":[],"resolutions":[{"character":"Dália","line":64,"evidence":"Me desculpa pelo que eu disse"}],"objects":[{"name":"bússola de latão","action":"use","line":65,"evidence":"O ponteiro de latão me mostra o norte"}]}

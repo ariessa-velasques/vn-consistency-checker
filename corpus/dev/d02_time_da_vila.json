@@ -1,0 +1,22 @@
+{
+  "script": "d02_time_da_vila.rpy",
+  "title": "Time da Vila",
+  "genre": "esporte",
+  "errors": [
+    {
+      "category": "E8",
+      "node": "churrasco",
+      "alt_nodes": [],
+      "subject": "Tati",
+      "description": "Em 'prorrogacao' Tati treme de medo e não quer mais ficar no gol; em 'churrasco', logo a seguir, pede chutes mais fortes às gargalhadas, sem causa narrada."
+    },
+    {
+      "category": "E7",
+      "node": "final_jogo",
+      "alt_nodes": [],
+      "subject": "Kelly",
+      "description": "Kelly se muda para Goiânia em 'vestiario' (passagem obrigatória) e aqui defende o gol da Vila sem retorno narrado."
+    }
+  ],
+  "intentional_non_errors": []
+}

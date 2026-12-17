@@ -1,0 +1,22 @@
+{
+  "script": "s12_colonia_de_areia.rpy",
+  "title": "Colônia de areia",
+  "genre": "ficção científica",
+  "errors": [
+    {
+      "category": "E9",
+      "node": "assembleia",
+      "alt_nodes": [],
+      "subject": "Ravi",
+      "description": "Ravi é resgatado vivo em 'comporta' e morre em 'espera'; 'assembleia' o trata como morto em qualquer caso."
+    },
+    {
+      "category": "E5",
+      "node": "votacao",
+      "alt_nodes": [],
+      "subject": "naomi_aliada",
+      "description": "A opção de menu lê naomi_aliada, variável que nunca é definida no script."
+    }
+  ],
+  "intentional_non_errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "script": "s14_pedra_funda.rpy",
+  "title": "Pedra Funda",
+  "genre": "terror",
+  "errors": [
+    {
+      "category": "E4",
+      "node": "cabana",
+      "alt_nodes": [
+        "mirante"
+      ],
+      "subject": "ouviu_assobio",
+      "description": "A flag ouviu_assobio é atribuída em 'cabana' e em 'mirante' e nunca é lida em condição alguma."
+    },
+    {
+      "category": "E9",
+      "node": "trilha",
+      "alt_nodes": [],
+      "subject": "Tomé",
+      "description": "Tomé se afoga em 'lago' mas continua vivo em 'cabana'; 'trilha' o mostra andando à frente do grupo."
+    },
+    {
+      "category": "E6",
+      "node": "capela",
+      "alt_nodes": [],
+      "subject": "Valter",
+      "description": "Valter cai do mirante e morre em 'mirante' (passagem obrigatória) e aqui arrasta o banco contra a porta."
+    }
+  ],
+  "intentional_non_errors": []
+}

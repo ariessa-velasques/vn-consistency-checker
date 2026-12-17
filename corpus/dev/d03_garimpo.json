@@ -1,0 +1,21 @@
+{
+  "script": "d03_garimpo.rpy",
+  "title": "Garimpo",
+  "genre": "histórico",
+  "errors": [
+    {
+      "category": "E9",
+      "node": "barranco",
+      "alt_nodes": [],
+      "subject": "Damião",
+      "description": "Damião morre soterrado em 'galeria' mas continua vivo em 'escora'; 'barranco' o mostra garimpando."
+    }
+  ],
+  "intentional_non_errors": [
+    {
+      "node": "venda",
+      "looks_like": "E7",
+      "description": "Firmino, que foi para Belém antes do início da história, fala por telefone."
+    }
+  ]
+}

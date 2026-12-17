@@ -1,0 +1,35 @@
+{
+  "script": "s18_noturno_da_serra.rpy",
+  "title": "O noturno da serra",
+  "genre": "mistério",
+  "errors": [
+    {
+      "category": "E10",
+      "node": "vagao_leito",
+      "alt_nodes": [],
+      "subject": "gotas para o coração",
+      "description": "Agnes medica Miriam com as gotas que só guardou em 'cabine'; pelo caminho de 'restaurante' ela não as tem."
+    },
+    {
+      "category": "E6",
+      "node": "estacao",
+      "alt_nodes": [],
+      "subject": "Coronel Prado",
+      "description": "O coronel é encontrado morto em 'corredor' (passagem obrigatória) e aqui fuma charuto na fila da contagem."
+    },
+    {
+      "category": "E1",
+      "node": "final_ponte",
+      "alt_nodes": [],
+      "subject": "final_ponte",
+      "description": "Final com return ao qual nenhum jump leva."
+    }
+  ],
+  "intentional_non_errors": [
+    {
+      "node": "bagageiro",
+      "looks_like": "E6",
+      "description": "A voz do coronel morto vem de uma gravação feita na véspera."
+    }
+  ]
+}

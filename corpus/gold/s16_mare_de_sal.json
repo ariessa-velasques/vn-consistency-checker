@@ -1,0 +1,31 @@
+{
+  "script": "s16_mare_de_sal.rpy",
+  "title": "Maré de sal",
+  "genre": "fantasia",
+  "errors": [
+    {
+      "category": "E3",
+      "node": "calmaria",
+      "alt_nodes": [
+        "sargaco"
+      ],
+      "subject": "calmaria/sargaco",
+      "description": "'calmaria' e 'sargaco' só saltam entre si (e 'calmaria' para si mesma); nenhum final é alcançável a partir deles."
+    },
+    {
+      "category": "E10",
+      "node": "rochedos",
+      "alt_nodes": [],
+      "subject": "bússola de osso",
+      "description": "Inês se guia pela bússola de osso que só comprou em 'mercado'; pelo caminho de 'taverna' ela não a tem."
+    },
+    {
+      "category": "E7",
+      "node": "ilha",
+      "alt_nodes": [],
+      "subject": "Salomão",
+      "description": "Salomão deixa o navio em 'cais' (passagem obrigatória) para lecionar em Montalvo e aqui desenha a praia de Orun sem ter voltado a bordo."
+    }
+  ],
+  "intentional_non_errors": []
+}

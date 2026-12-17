@@ -1,0 +1,33 @@
+{
+  "script": "s07_casa_treze.rpy",
+  "title": "Casa treze",
+  "genre": "terror",
+  "errors": [
+    {
+      "category": "E2",
+      "node": "porta_fundos",
+      "alt_nodes": [],
+      "subject": "quintal_de_tras",
+      "description": "A opção 'Pular a janela' salta para 'quintal_de_tras', label que não existe."
+    },
+    {
+      "category": "E10",
+      "node": "escada",
+      "alt_nodes": [],
+      "subject": "medalha de São Bento",
+      "description": "Lia ergue a medalha ('a prata benta') que só pegou em 'sotao'; pelo caminho de 'cozinha' ela não a tem."
+    }
+  ],
+  "intentional_non_errors": [
+    {
+      "node": "corredor",
+      "looks_like": "E6",
+      "description": "Vó Zulmira morreu antes do início da história e aparece como fantasma, assumido pelo texto."
+    },
+    {
+      "node": "conversa",
+      "looks_like": "E6",
+      "description": "O fantasma da avó conversa e confirma que morreu."
+    }
+  ]
+}

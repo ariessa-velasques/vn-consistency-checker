@@ -1,0 +1,28 @@
+{
+  "script": "d01_circo_mirabel.rpy",
+  "title": "Circo Mirabel",
+  "genre": "drama",
+  "errors": [
+    {
+      "category": "E10",
+      "node": "noite",
+      "alt_nodes": [],
+      "subject": "apito do domador",
+      "description": "Pedrito sopra o apito que só recebeu em 'bilheteria'; pelo caminho de 'jaula' ele não o tem."
+    },
+    {
+      "category": "E6",
+      "node": "estrada_nova",
+      "alt_nodes": [],
+      "subject": "Zilá",
+      "description": "Zilá morre em 'picadeiro' (passagem obrigatória) e aqui recebe os ingressos na entrada do circo."
+    }
+  ],
+  "intentional_non_errors": [
+    {
+      "node": "trailer",
+      "looks_like": "E6",
+      "description": "Zilá aparece e fala apenas numa fita de vídeo antiga."
+    }
+  ]
+}

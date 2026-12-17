@@ -1,0 +1,28 @@
+{
+  "script": "s13_republica.rpy",
+  "title": "República",
+  "genre": "cotidiano",
+  "errors": [],
+  "intentional_non_errors": [
+    {
+      "node": "conserto",
+      "looks_like": "E8",
+      "description": "Bel e Murilo brigam feio em 'despensa'; aqui passam dois dias, há explicação e pedido de desculpas dos dois lados."
+    },
+    {
+      "node": "carta",
+      "looks_like": "E7",
+      "description": "Jô, que se mudou para Florianópolis em 'start', fala por carta."
+    },
+    {
+      "node": "cochilo",
+      "looks_like": "E7",
+      "description": "Jô aparece sentada no sofá, mas é um sonho de Bel."
+    },
+    {
+      "node": "final_portao",
+      "looks_like": "E7",
+      "description": "Jô está presente, mas o texto narra a viagem de volta e a semana de folga."
+    }
+  ]
+}
