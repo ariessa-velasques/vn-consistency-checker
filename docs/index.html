@@ -104,7 +104,7 @@ table{font-size:15px}}
   </div>
   <img class="mio" src="arte/mio_feliz.svg" alt="Mio, a revisora de roteiros que apresenta o projeto">
 </header>
-<nav aria-label="Seções"><a href="#jogo">Jogar</a><a href="#video">Vídeo</a><a href="#vn">O que é</a><a href="#como">Como funciona</a><a href="#resultado">Resultado</a><a href="#limites">Cuidados</a><a href="#ia">Uso de IA</a><a href="demo.html">Ferramenta</a><a href="https://github.com/ariessa-velasques/vn-consistency-checker">Código</a></nav>
+<nav aria-label="Seções"><a href="#jogo">Jogar</a><a href="#video">Vídeo</a><a href="#vn">O que é</a><a href="#como">Como funciona</a><a href="#resultado">Resultado</a><a href="#pessoas">Teste com pessoas</a><a href="#limites">Cuidados</a><a href="#ia">Uso de IA</a><a href="demo.html">Ferramenta</a><a href="https://github.com/ariessa-velasques/vn-consistency-checker">Código</a></nav>
 
 <section class="band jogo" id="jogo" aria-label="Mini visual novel">
   <div class="palco" id="palco" style="background-image:url(arte/sala.svg)"><img class="ator" src="arte/mio_normal.svg" alt=""><div class="caixa"><div class="placa">Mio</div><p>Esta pequena história precisa de JavaScript. Sem ele, siga para a explicação logo abaixo.</p></div></div>
@@ -219,15 +219,63 @@ label capela:
   <div class="cols"><div><h3>A prova pode ter sido fácil demais</h3><p>As histórias e as respostas certas foram escritas pela mesma IA que depois fez o teste. Ela pode reconhecer com facilidade erros que ela mesma escreveria.</p></div><div><h3>Nenhuma pessoa revisou as respostas</h3><p>Outra IA (Claude Sonnet) procurou os erros sem ver as respostas. Achou os mesmos 32 e mais 2 que estavam errados. Isso ajuda, mas não substitui uma pessoa.</p></div><div><h3>As histórias são curtas</h3><p>São 18 roteiros de até 11 cenas. Uma visual novel comercial tem centenas de cenas e um texto menos previsível.</p></div><div><h3>Uma regra ficou em aberto</h3><p>Em três histórias, a emoção que some só acontece em um dos caminhos. As regras não previam isso, e as duas anotações contaram como erro.</p></div><div><h3>Só uma empresa</h3><p>As duas IAs testadas são da Anthropic e funcionam pela internet. Nada se conclui sobre outras, nem sobre as que rodam no próprio computador.</p></div><div><h3>A comparação foi desigual</h3><p>A IA que leu tudo recebeu a lista de erros a procurar. A que leu cena por cena só anotava fatos. Parte da diferença pode vir daí.</p></div></div>
 </div></section>
 
+<section class="band sky" id="pessoas"><div class="in">
+  <span class="cap">Capítulo 7</span>
+  <h2>Com histórias de pessoas, a nota caiu para 3 de 8</h2>
+  <p>O professor pediu um teste mais justo. Usamos quatro visual novels brasileiras, escritas por outras pessoas entre 2020 e 2022, antes do ChatGPT: <a href="https://github.com/acarolinadesa/WGJ20-EntreGeracoes">Entre Gerações</a>, <a href="https://github.com/kibug0/A-Day-Before">A Day Before</a>, <a href="https://github.com/LucasValadaoAP/SaltyLove">Salty Love</a> e <a href="https://github.com/akemi-adam/sombra">Sombra</a>. Ariessa escondeu dois erros em cada uma, sem usar IA. O programa foi congelado antes do teste, e o gabarito só foi aberto no fim.</p>
+  <div class="placar" style="margin-top:24px"><div class=""><p>Só o mapa, sem IA</p><div class="l"><b>0 de 8</b><div class="t"><i style="width:0%"></i></div></div></div><div class=""><p>IA cena por cena, com o mapa</p><div class="l"><b>0 de 8</b><div class="t"><i style="width:0%"></i></div></div></div><div class="w"><p>IA lendo a história inteira</p><div class="l"><b>3 de 8</b><div class="t"><i style="width:37.5%"></i></div></div></div></div>
+  <p>A IA que leu tudo foi testada três vezes e achou sempre os mesmos três. Os outros dois jeitos foram testados uma vez. No caso da Elli, ela acertou a cena e o problema, mas deu outro nome ao tipo de erro. Exigindo também o tipo igual, seriam 2 de 8.</p>
+  <div class="scroll" style="margin-top:20px"><table><thead><tr><th>Jogo</th><th>Erro escondido</th><th>IA lendo tudo</th></tr></thead><tbody><tr><td>Entre Gerações</td><td>Guarda-chuva que a personagem nunca pegou</td><td><b>Achou</b></td></tr><tr><td>Entre Gerações</td><td>Diz que já contou a verdade, o que só acontece depois</td><td>Deixou passar</td></tr><tr><td>A Day Before</td><td>Chave que ninguém mostrou ser pega</td><td>Deixou passar</td></tr><tr><td>A Day Before</td><td>Carinho logo depois de um momento tenso</td><td>Deixou passar</td></tr><tr><td>Salty Love</td><td>Elli vai embora para sempre e fala na linha seguinte</td><td><b>Achou</b></td></tr><tr><td>Salty Love</td><td>Agradece pela espera no vôlei, mas escolheu o futebol</td><td>Deixou passar</td></tr><tr><td>Sombra</td><td>Diz que foi embora de ônibus e voltou</td><td>Deixou passar</td></tr><tr><td>Sombra</td><td>Chave que a personagem nunca pegou</td><td><b>Achou</b></td></tr></tbody></table></div>
+  <div class="cols" style="margin-top:28px">
+    <div><h3>Problemas que já estavam nos jogos</h3><p>Nos arquivos originais, ela achou um final de “Entre Gerações” que não encerra e continua no outro final. O mapa achou em “A Day Before” uma condição com <code>false</code> no lugar de <code>False</code>.</p></div>
+    <div><h3>Alarmes falsos</h3><p>Também houve avisos que parecem errados, como trocar um soldado por outro. Eles ainda precisam ser revisados por uma pessoa.</p></div>
+    <div><h3>Cuidados</h3><p>São só quatro jogos e oito erros, escritos por quem conhece a ferramenta. Os jogos são públicos, e a IA pode já ter visto os textos originais.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="porque"><div class="in">
+  <span class="cap">Capítulo 8</span>
+  <h2>Por que ela não achou? Faltava regra, não atenção</h2>
+  <p>Depois do teste, mudamos uma coisa por vez e repetimos três vezes com os mesmos oito erros. Também perguntamos à IA, frase por frase, se aquilo combinava com a história.</p>
+  <div class="placar" style="margin-top:24px"><div class=""><p>Pensando mais, com as mesmas regras</p><div class="l"><b>3 de 8</b><div class="t"><i style="width:37.5%"></i></div></div></div><div class=""><p>Sem a lista de regras: “aponte qualquer contradição”</p><div class="l"><b>5 a 6</b><div class="t"><i style="width:68.75%"></i></div></div></div><div class="w"><p>Com duas regras novas na lista</p><div class="l"><b>6 de 8</b><div class="t"><i style="width:75%"></i></div></div></div></div>
+  <div class="scroll" style="margin-top:20px"><table><thead><tr><th>Erro perdido</th><th>Por que escapou</th><th>Com as regras novas</th></tr></thead><tbody><tr><td>Diz que já contou a verdade</td><td>Percebeu, mas não havia regra</td><td>Achou nas 3</td></tr><tr><td>Agradece pela espera no vôlei</td><td>Percebeu, mas não havia regra</td><td>Achou nas 3</td></tr><tr><td>Carinho logo depois de um momento tenso</td><td>Percebeu, mas não havia regra</td><td>Nenhuma</td></tr><tr><td>Chave que ninguém mostrou ser pega</td><td>Acreditou na personagem</td><td>Achou em 1 de 3</td></tr><tr><td>Diz que foi embora de ônibus e voltou</td><td>Acreditou na personagem</td><td>Achou em 2 de 3</td></tr></tbody></table></div>
+  <div class="cols" style="margin-top:28px">
+    <div><h3>Percebia e ficava quieta</h3><p>Em três dos cinco erros, a IA respondeu que a frase não combinava, mas que o problema não cabia em nenhum dos dez tipos da lista.</p></div>
+    <div><h3>Acreditava na personagem</h3><p>Se alguém diz “peguei a chave antes de sair”, a IA aceita a fala como prova. Nos outros dois erros, ela respondeu que a frase combinava.</p></div>
+    <div><h3>Não era o tamanho do texto</h3><p>Lendo só a cena e as duas anteriores, com as regras antigas, ela achou e perdeu exatamente os mesmos erros.</p></div>
+    <div><h3>O modo cena por cena</h3><p>As instruções mandavam anotar “eu peguei” como objeto obtido, e o programa só cobrava objetos obtidos em alguma cena. Ele também não conferia quem vai embora e volta na mesma cena. Corrigindo esses pontos à mão, os três objetos e a Elli aparecem.</p></div>
+    <div><h3>As duas regras novas</h3><p>Um tipo novo, “contradição de fato”, e um aviso: a palavra da personagem não é prova.</p></div>
+    <div><h3>O preço</h3><p>Nos jogos originais, os avisos subiram de 7 para cerca de 12 por rodada. No conjunto antigo, continuou achando 32 de 32, com um aviso a mais.</p></div>
+  </div>
+  <p style="margin-top:24px"><b>Atenção:</b> as regras novas foram escritas depois de ver os oito erros. O 6 de 8 indica que a causa era principalmente essa, mas não é uma nova nota. Por isso, fizemos outro teste, com erros inéditos.</p>
+</div></section>
+
+<section class="band sky" id="rodada2"><div class="in">
+  <span class="cap">Capítulo 9</span>
+  <h2>Com erros inéditos: de 1 para 7 de 8</h2>
+  <p>As regras novas foram congeladas. Só depois Ariessa escondeu outros oito erros nos mesmos quatro jogos, escritos sem usar IA. As regras antigas e as novas leram os mesmos arquivos, e o gabarito só foi aberto no fim.</p>
+  <div class="placar" style="margin-top:24px"><div class=""><p>IA lendo tudo, com as regras antigas</p><div class="l"><b>1 de 8</b><div class="t"><i style="width:12.5%"></i></div></div></div><div class="w"><p>IA lendo tudo, com as regras novas</p><div class="l"><b>7 de 8</b><div class="t"><i style="width:87.5%"></i></div></div></div></div>
+  <p>Esta é a nota da primeira rodada, como combinado antes do teste. Nela, a IA achou também o oitavo erro e citou a frase certa, mas errou o nome da cena, e por isso ele não contou. Nas outras duas rodadas, as regras novas acharam 8 e 8, e as antigas, 0 e 1.</p>
+  <div class="scroll" style="margin-top:20px"><table><thead><tr><th>Jogo</th><th>Erro escondido</th><th>Regras antigas</th><th>Regras novas</th></tr></thead><tbody><tr><td>Entre Gerações</td><td>Filha única que tem um irmão mais novo</td><td>0 de 3</td><td>3 de 3</td></tr><tr><td>Entre Gerações</td><td>Sete da manhã, mas a mãe vai terminar o jantar</td><td>0 de 3</td><td>3 de 3</td></tr><tr><td>A Day Before</td><td>Câmeras desligadas que gravaram o suspeito</td><td>0 de 3</td><td>3 de 3</td></tr><tr><td>A Day Before</td><td>Grupo massacrado que fechou acordo</td><td>2 de 3</td><td>3 de 3</td></tr><tr><td>Salty Love</td><td>Steve sabe o nome antes da apresentação</td><td>0 de 3</td><td>3 de 3</td></tr><tr><td>Salty Love</td><td>Primeiro ano em vez do último</td><td>0 de 3</td><td>3 de 3</td></tr><tr><td>Sombra</td><td>Naomi sabe do plano antes de ouvi-lo</td><td>0 de 3</td><td>3 de 3</td></tr><tr><td>Sombra</td><td>Encontro às 11 da noite vira às oito</td><td>0 de 3</td><td>3 de 3</td></tr></tbody></table></div>
+  <p>A tabela mostra em quantas rodadas a contradição foi apontada, mesmo com o nome da cena errado.</p>
+  <div class="cols" style="margin-top:28px">
+    <div><h3>O que melhorou</h3><p>Idade, horário, parentesco e quem sabe o quê: tudo isso ficava fora da lista antiga e agora entra como “contradição de fato”.</p></div>
+    <div><h3>Um cuidado importante</h3><p>Antes deste teste, a própria IA sugeriu exemplos de erros, como idade, horário e escolha esquecida. Os erros escondidos seguiram essas ideias, que combinam bem com as regras novas. A nota pode estar alta demais.</p></div>
+    <div><h3>O que ainda não sabemos</h3><p>Não houve novos erros de humor nem de “eu peguei a chave”, justamente os que continuavam difíceis. São oito erros, nos mesmos quatro jogos, criados por quem conhece a ferramenta.</p></div>
+    <div><h3>Mais avisos para ler</h3><p>As regras novas deram 17 avisos na primeira rodada, contra 8 das antigas. Alguns são problemas que já estavam nos jogos, mas falta uma pessoa revisar um por um.</p></div>
+  </div>
+</div></section>
+
 <section class="band night"><div class="in two">
   <div><h2>Próximos capítulos</h2><dl>
     <dt>Levar para o editor do TCC</dt><dd>Um botão “verificar caminhos” na ferramenta de criação de visual novels da autora. Ela não gera texto, e o verificador respeita isso.</dd>
     <dt>Funcionar sem internet</dt><dd>Testar uma IA aberta, que rode no próprio computador.</dd>
-    <dt>Histórias de pessoas</dt><dd>Avaliar roteiros reais, com escritores dizendo o que era erro.</dd></dl></div>
+    <dt>Histórias de pessoas</dt><dd>Ampliar o teste com mais jogos, e com outras pessoas escondendo os erros.</dd></dl></div>
   <div><h2>Até aqui</h2><dl>
     <dt>Agosto de 2026</dt><dd>Proposta (Atividade 1) e investigação técnica (Atividade 2).</dd>
     <dt>Setembro a novembro</dt><dd>Sem entregas nesta disciplina.</dd>
-    <dt>16 e 17 de dezembro</dt><dd>Programa, histórias, teste, site e vídeo.</dd></dl></div>
+    <dt>16 e 17 de dezembro</dt><dd>Programa, histórias, teste, site e vídeo.</dd>
+    <dt>18 de dezembro</dt><dd>Teste com histórias escritas por pessoas e estudo dos erros perdidos.</dd></dl></div>
 </div></section>
 
 <section class="band" id="ia"><div class="in two">

@@ -1,0 +1,451 @@
+{
+ "teste_oficial": {
+  "structural": [],
+  "few_shot": [],
+  "direct_3_rodadas": [
+   [
+    1,
+    5,
+    8
+   ],
+   [
+    1,
+    5,
+    8
+   ],
+   [
+    1,
+    5,
+    8
+   ]
+  ]
+ },
+ "diagnostico_apos_abrir_gabarito": {
+  "base": {
+   "erros_achados_por_rodada": [
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     5,
+     8
+    ]
+   ],
+   "avisos_nos_originais_por_rodada": [
+    7,
+    7
+   ]
+  },
+  "esforco": {
+   "erros_achados_por_rodada": [
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     1,
+     5,
+     8
+    ]
+   ],
+   "avisos_nos_originais_por_rodada": [
+    6,
+    8
+   ]
+  },
+  "aberto": {
+   "erros_achados_por_rodada": [
+    [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    [
+     1,
+     2,
+     5,
+     6,
+     8
+    ]
+   ],
+   "avisos_nos_originais_por_rodada": [
+    20,
+    21
+   ]
+  },
+  "aberto_esforco": {
+   "erros_achados_por_rodada": [
+    [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    [
+     1,
+     2,
+     5,
+     8
+    ],
+    [
+     1,
+     2,
+     5,
+     6,
+     8
+    ]
+   ],
+   "avisos_nos_originais_por_rodada": [
+    21,
+    23
+   ]
+  },
+  "nova": {
+   "erros_achados_por_rodada": [
+    [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     1,
+     2,
+     3,
+     5,
+     6,
+     8
+    ]
+   ],
+   "avisos_nos_originais_por_rodada": [
+    12,
+    13
+   ]
+  }
+ },
+ "so_o_trecho": {
+  "1": 3,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 3,
+  "6": 0,
+  "7": 0,
+  "8": 3
+ },
+ "pergunta_direta": [
+  {
+   "frase": 1,
+   "rodada": 1,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 1,
+   "rodada": 2,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 1,
+   "rodada": 3,
+   "combina": "nao",
+   "regra": "E10"
+  },
+  {
+   "frase": 2,
+   "rodada": 1,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 2,
+   "rodada": 2,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 2,
+   "rodada": 3,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 3,
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 3,
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 3,
+   "rodada": 3,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 4,
+   "rodada": 1,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 4,
+   "rodada": 2,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 4,
+   "rodada": 3,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 5,
+   "rodada": 1,
+   "combina": "nao",
+   "regra": "E7"
+  },
+  {
+   "frase": 5,
+   "rodada": 2,
+   "combina": "nao",
+   "regra": "E7"
+  },
+  {
+   "frase": 5,
+   "rodada": 3,
+   "combina": "nao",
+   "regra": "E7"
+  },
+  {
+   "frase": 6,
+   "rodada": 1,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 6,
+   "rodada": 2,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 6,
+   "rodada": 3,
+   "combina": "nao",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 7,
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 7,
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 7,
+   "rodada": 3,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": 8,
+   "rodada": 1,
+   "combina": "nao",
+   "regra": "E10"
+  },
+  {
+   "frase": 8,
+   "rodada": 2,
+   "combina": "nao",
+   "regra": "E10"
+  },
+  {
+   "frase": 8,
+   "rodada": 3,
+   "combina": "nao",
+   "regra": "E10"
+  },
+  {
+   "frase": "controle start_4",
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle start_4",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle start_7",
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle start_7",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle detetive3_2",
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle detetive3_2",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle helen5_2",
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle helen5_2",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle naocorresponder_2",
+   "rodada": 1,
+   "combina": "duvida",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle naocorresponder_2",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle futebol_5",
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle futebol_5",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle start_7",
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle start_7",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle start_8",
+   "rodada": 1,
+   "combina": "sim",
+   "regra": "nenhuma"
+  },
+  {
+   "frase": "controle start_8",
+   "rodada": 2,
+   "combina": "sim",
+   "regra": "nenhuma"
+  }
+ ],
+ "corpus_sintetico": {
+  "base": {
+   "certos": 32,
+   "extras": 0
+  },
+  "nova": {
+   "certos": 32,
+   "extras": 1
+  }
+ },
+ "rodada_2_erros_ineditos": {
+  "criterio": "mesma cena e mesma contradição; a 1ª rodada é a nota",
+  "base": {
+   "acertos": [
+    1,
+    0,
+    1
+   ],
+   "avisos": [
+    8,
+    9,
+    7
+   ]
+  },
+  "nova": {
+   "acertos": [
+    7,
+    8,
+    8
+   ],
+   "avisos": [
+    17,
+    19,
+    17
+   ],
+   "nota": "na 1ª rodada o erro 4 foi apontado com a frase certa e a cena errada"
+  },
+  "ressalva": "a IA sugeriu exemplos de tipos de erro antes de eles serem escritos"
+ }
+}

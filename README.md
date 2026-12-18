@@ -27,6 +27,22 @@ A hipótese era que o grafo com extração cena por cena seria melhor. Não foi:
 
 **Ressalva importante:** o corpus foi escrito por IA, com o mesmo modelo avaliado, e ainda não teve revisão humana. As demais limitações estão no site.
 
+### Teste com histórias de pessoas
+
+Quatro visual novels brasileiras publicadas entre 2020 e 2022 (Entre Gerações, A Day Before, Salty Love e Sombra), com 8 erros escondidos pela autora, sem IA. O código foi fixado antes, na tag `congelado-teste-humano`.
+
+| Sistema | Erros encontrados |
+|---|---|
+| Baseline estrutural | 0 de 8 |
+| Grafo + LLM few-shot | 0 de 8 |
+| LLM direto, roteiro inteiro | 3 de 8 (os mesmos em 3 rodadas) |
+
+**Por que 5 escaparam.** Em 3, o modelo percebia a contradição, mas ela não cabia em E1–E10. Em 2, ele aceitava a fala da personagem como prova. Esforço maior e trechos menores não mudaram o resultado (3 de 8). Com o tipo "contradição de fato" e a regra "a fala não é prova", achou 6 de 8 nas 3 rodadas, e manteve 32 de 32 no corpus sintético, com mais avisos nos jogos originais (de 7 para cerca de 12). Essas regras foram escritas depois de ver os erros, por isso houve uma segunda rodada.
+
+**Segunda rodada, com 8 erros inéditos, escritos pela autora sem IA, e regras congeladas antes.** Regras antigas: 1 de 8. Regras novas: 7 de 8 (nas repetições, 0 e 1 contra 8 e 8). Os avisos subiram de 8 para 17. Ressalva: antes de os erros serem escritos, a IA sugeriu exemplos de tipos (idade, horário, escolha esquecida) que combinam com as regras novas, e a nota pode estar otimista. As regras novas ainda são um experimento e não entraram na ferramenta. Os números estão em `results/teste_humano.json`.
+
+O resultado do corpus sintético não se repetiu. Os jogos não têm licença aberta, por isso os textos não estão neste repositório. Para preparar um roteiro real: `python -m src.importar original.rpy simples.rpy`. Detalhes no [site](https://ariessa-velasques.github.io/vn-consistency-checker/#pessoas).
+
 ## Instalação
 
 Python 3.11 ou mais recente.
